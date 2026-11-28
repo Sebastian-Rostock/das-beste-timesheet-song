@@ -19,7 +19,6 @@ Palette: radiant dawn gold, deep storm-cloud indigo, dark crimson, marble ivory,
 Mid-ground center-right: an antique brass-and-stone summit compass monument embedded in the rock ridge, its illuminated central dial displaying a minimalist coffee-cup emblem and the numerals "7.8" clearly in glowing gold digits.
 Typography composited cleanly over the image: large title "Das beste Timesheet" across the top, classical monumental serif, crisp ivory white with a blazing gold-halo glow. Below it, smaller subtitle "Masterpiece" in thin letterspaced caps. Bottom-right: a slightly tilted gold-foil heraldic crest badge "LET'S GO!" in bold italic caps, and just beneath it, smaller and semi-transparent, "AGAIN?".
 Mood: legendary, awe-inspiring, breathless triumph after the storm, soaring vocal apotheosis. Epic warm-gold and storm-blue cinematic grade.
-epic cinematic orchestral anthem, Thomas Bergersen style, symphonic dark orchestration, driving orchestral strings ostinato, epic orchestral percussion, powerful sustained brass swells, soaring french horns, grand cantabile choir background, layered symphonic vocal harmonies, bel canto emotional singing style, slow legendary orchestral crescendo
 ```
 
 ---

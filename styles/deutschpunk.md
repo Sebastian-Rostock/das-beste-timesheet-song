@@ -17,7 +17,6 @@ Palette: raw red, bone white, black, dirty denim blue, flyer-paper yellow; blown
 Mid-ground center-right: a huge hand-painted bass drum head turned to camera, white with a crude black coffee-cup motif, the numerals "7.8" sprayed clearly inside in red stencil, edges taped and dented.
 Typography composited cleanly over the image: large title "Das beste Timesheet" across the top, chunky punk stencil sans with a hard black outline and photocopy edges, bone white with red glow. Below it, smaller subtitle "Masterpiece" in thin letterspaced caps. Bottom-right: a slightly tilted button-badge "LET'S GO!" in bold caps, and just beneath it, smaller and semi-transparent, "AGAIN?".
 Mood: rowdy, fast, gleefully anarchic, three-chord euphoria. Harsh flash light, blown highlights, gritty high-contrast grade.
-german punk rock, 90s pop punk, energetic rock, melodic punk, fast drums, overdrive electric guitar, punchy bass, male vocals, fun energetic mood, raw production style
 ```
 
 ---
