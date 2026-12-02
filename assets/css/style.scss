@@ -1,0 +1,10 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.highlight pre code {
+  white-space: break-spaces !important;
+  word-wrap: break-word !important;
+  overflow-x: visible !important;
+}
