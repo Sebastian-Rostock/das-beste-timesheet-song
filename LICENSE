@@ -1,26 +1,28 @@
 Copyright (c) 2026 Sebastian Rostock
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
-Vollständiger Lizenztext: https://creativecommons.org
+Vollständiger Lizenztext: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de
 
-Sie dürfen das Material gerne teilen, kopieren und weiterverbreiten, solange dies unter den Bedingungen der CC BY-NC-SA 4.0 geschieht (Namensnennung, Nicht-kommerziell, Weitergabe unter gleichen Bedingungen).
+Sie dürfen meine eigenen schöpferischen Anteile (Songtexte, Interpretationen, Style-/Image-Prompts sowie die modularen ComfyUI-Workflows) gerne teilen, kopieren, anpassen und weiterverbreiten, solange dies unter den Bedingungen der CC BY-NC-SA 4.0 geschieht (Namensnennung, Nicht-kommerziell, Weitergabe unter gleichen Bedingungen).
 
-----------------------------------------------------------------------  
+----------------------------------------------------------------------
 
 ERWEITERTE NUTZUNGSRECHTE & AUSNAHMEN (PERMISSIONS):
 
-Um den kreativen Austausch in der Community zu fördern, gelten für meine eigenen schöpferischen Anteile (Songtexte, Geschichten und Prompts) folgende ausdrückliche Ausnahmen von der Non-Commercial-Beschränkung:
+Um den kreativen Austausch in der Community und im Arbeitsalltag zu fördern, gelten für meine eigenen Anteile sowie die lokal mit ACE-Step 1.5 generierten Tracks folgende ausdrückliche Ausnahmen von der Non-Commercial-Beschränkung:
 
-1. Nutzung durch die Spiele-Entwickler:  
-Den Entwicklern von "Once Human" (Starry Studio / NetEase Games sowie verbundenen Unternehmen) wird das zeitlich und örtlich unbeschränkte, kostenlose Recht eingeräumt, diesen Song, die Texte und die damit verbundenen Geschichten ganz oder teilweise in das offizielle Spiel zu integrieren, für offizielles Marketing zu nutzen oder auf offiziellen Kanälen zu veröffentlichen.
+1. Nutzung durch Content Creator, Streamer & Kollegen:
+Kollegen, Streamer und Content Creator dürfen die Texte, ComfyUI-Workflows sowie die lokal generierten Tracks für interne Präsentationen, nicht-kommerzielle Projekte, Videos, Streams oder Podcasts verwenden – auch wenn diese Kanäle monetarisiert sind (z.B. durch Werbung oder Abonnements auf YouTube/Twitch). Eine kurze Namensnennung (Sebastian Rostock) oder Verlinkung zum Repository ist erwünscht.
 
-2. Nutzung durch Content Creator (Hintergrundmusik):  
-Andere Spieler, Streamer und Content Creator dürfen diesen Song als Hintergrundmusik für ihre Videos, Streams oder Podcasts verwenden – auch wenn diese Kanäle monetarisiert sind (z.B. durch Werbung oder Abonnements auf YouTube/Twitch).  
-Verboten bleibt jedoch der reine, direkte Weiterverkauf des Songs oder der Texte (z.B. das Hochladen des Songs auf Spotify/Apple Music, um damit Streaming-Einnahmen zu generieren, oder der Verkauf der Geschichten als E-Book).
+2. Nicht gestattet:
+Verboten bleibt der direkte kommerzielle Weiterverkauf der Songs, Texte, Bilder oder Workflows (z.B. das Hochladen der Tracks auf Spotify/Apple Music zur Generierung von Streaming-Einnahmen oder der Verkauf der Workflows als kostenpflichtiges Paket).
 
-----------------------------------------------------------------------  
+----------------------------------------------------------------------
 
-Hinweis zu Markenrechten und KI:  
-- "Once Human" sowie alle damit verbundenen Charaktere, Orte und Lore sind eingetragene Marken und Eigentum von Starry Studio / NetEase Games. Dies ist ein unkommerzielles Fan-Projekt.  
-- Die selbst verfassten Songtexte, Geschichten und Prompt-Konzepte sind das geistige Eigentum von Sebastian Rostock.  
-- Die Vertonung und Bilder wurden unter Zuhilfenahme von KI-Werkzeugen (u.a. Suno, ACE-Step 1.5, GPT Image 1.5) erstellt. Die Verwertungsrechte der Audiospuren und Bilder richten sich zusätzlich nach den Nutzungsbedingungen des jeweiligen KI-Anbieters.
+HINWEISE ZU KI-INHALTEN UND MARKENRECHTEN:
+
+- KI-generierte Inhalte (Ausnahme von der CC-Lizenz):
+  Die lokal mit ACE-Step 1.5 erzeugten Audio-Tracks sowie die mit GPT-Image generierten Cover-Arts und Banner sind von der CC-Lizenz ausgenommen. Daran bestehen keine über die Nutzungsbedingungen der jeweiligen Anbieter hinausgehenden Rechte; Rechte Dritter bleiben unberührt.
+
+- Marken- und Namensrechte (Fraunhofer & SAP):
+  Dies ist ein inoffizielles, privates und nicht-kommerzielles Spaß-Projekt ohne Verbindung zu den genannten Organisationen. Alle Rechte an den Marken und Bezeichnungen "Fraunhofer" (Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.) sowie "SAP" / "SAP CATS" liegen ausschließlich bei den jeweiligen Rechteinhabern. Die Nennung erfolgt rein beschreibend.

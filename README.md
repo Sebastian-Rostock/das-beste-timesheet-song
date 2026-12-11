@@ -44,32 +44,14 @@ Dieser Song ist ein **privates, liebevolles Spaß-Projekt** aus dem ganz normale
 
 ## Lizenz, Urheberrecht & Markenhinweise
 
-### 1. Eigene Texte, Prompts & ComfyUI-Workflows
+### 1. Eigene Inhalte (Texte, Prompts & ComfyUI-Workflows)
+Songtexte, Interpretationen, Style-/Image-Prompts sowie die modularen ComfyUI-Workflows stammen von **Sebastian Rostock** und stehen – soweit urheberrechtlich geschützt – unter der Lizenz **[Creative Commons BY-NC-SA 4.0](LICENSE)** (für nicht geschützte Bestandteile gilt dies als einfache Nutzungserlaubnis zu denselben Bedingungen).
 
-Songtext, Interpretationen, Style-/Image-Prompts sowie die modularen ComfyUI-Workflows stammen von **Sebastian Rostock**. Soweit daran Urheberrechte bestehen, lizenziere ich sie unter [Creative Commons BY-NC-SA 4.0](LICENSE). Für Bestandteile, die keinen Urheberrechtsschutz genießen, gilt dies als einfache Nutzungserlaubnis zu denselben Bedingungen.
+* **Erlaubt (Community & Creator):** Teilen, Nutzen und Anpassen der Texte, Workflows sowie der lokal gerenderten Audio-Tracks für nicht-kommerzielle Projekte, Präsentationen, Streams oder YouTube-Videos (auch auf monetarisierten Kanälen) bei Namensnennung.
+* **Nicht gestattet:** Kommerzieller Verkauf oder eigene Releases (z. B. auf Spotify oder als kostenpflichtiges Paket).
 
-**Nicht von dieser Lizenz umfasst sind:**
+### 2. KI-generierte Inhalte (Audio & Bilder)
+Von der CC-Lizenz ausgenommen sind die lokal mit **ACE-Step 1.5** erzeugten Audio-Tracks sowie die mit **GPT-Image** generierten Cover-Arts. Daran bestehen keine über die Nutzungsbedingungen der jeweiligen Anbieter hinausgehenden Rechte; Rechte Dritter bleiben unberührt.
 
-* die lokal mit ACE-Step generierten Audio-Tracks,
-* die mit KI-Werkzeugen erzeugten Bilder (Cover-Arts, Banner),
-* sämtliche geschützten Namen, Marken und Bezeichnungen Dritter.
-
-Für diese Bestandteile kann und will ich keine Rechte einräumen. Rechte Dritter bleiben unberührt.
-
-### 2. Community-Nutzung
-
-* **Kollegen, Streamer & Content Creator:** Ihr dürft meine eigenen Texte, die ComfyUI-Workflows sowie die lokal mit ACE-Step generierten Tracks im Rahmen nicht-kommerzieller Projekte, interner Präsentationen, YouTube-Videos oder Streams gerne teilen und nutzen – auch auf monetarisierten Kanälen. Eine kurze Namensnennung oder Verlinkung freut mich. **Diese Erlaubnis bezieht sich ausschließlich auf meine eigenen Beiträge.**
-* **Nicht gestattet:** Der direkte kommerzielle Weiterverkauf der Songs, Texte, Bilder oder Workflows (z. B. als eigener Release auf Spotify oder als kostenpflichtiges Paket).
-
-### 3. Hinweis zu KI-Inhalten
-
-* **Audio (lokal):** Die Tracks wurden lokal mit dem Open-Source-Modell **ACE-Step 1.5** über **ComfyUI** generiert und sind von der CC-Lizenz ausgenommen. Rechte Dritter bleiben vorbehalten.
-* **Bilder:** Die Cover-Arts und Banner wurden mit **GPT-Image** erstellt. Sie dienen ausschließlich der nicht-kommerziellen Illustration dieses Projekts und sind ebenfalls von der CC-Lizenz ausgenommen; an den generierten Bildern bestehen keine über die Nutzungsbedingungen des Anbieters hinausgehenden Rechte.
-
-### 4. Marken- und Namensrechte (*Fraunhofer* & *SAP*)
-
-Dies ist ein **inoffizielles, privates und nicht-kommerzielles Spaß-Projekt** eines Mitarbeiters. Es steht in keiner offiziellen Verbindung zu den genannten Organisationen und stellt weder eine offizielle Veröffentlichung noch eine Stellungnahme dar.
-
-Alle Rechte an den Marken und Bezeichnungen **Fraunhofer** (Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.) sowie **SAP** / **SAP CATS** liegen ausschließlich bei den jeweiligen Rechteinhabern. Die Nennung erfolgt ausschließlich beschreibend im Rahmen dieses humoristischen Alltags-Projekts.
-
-*Fraunhofer*, *SAP* und zugehörige Marken sind Eigentum der jeweiligen Inhaber.
+### 3. Marken- und Namensrechte
+Dies ist ein **inoffizielles, privates Spaß-Projekt** ohne Verbindung zu den genannten Organisationen. Alle Rechte an **Fraunhofer** sowie **SAP / SAP CATS** liegen ausschließlich bei den jeweiligen Rechteinhabern; die Nennung erfolgt rein beschreibend.
