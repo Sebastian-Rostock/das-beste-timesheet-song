@@ -4,65 +4,65 @@
 
 ````text
 [intro]
-  Hey-Yeah!
-  Es ist mal wieder so weit. (Oh, It's on!)
-  Loggin, Buchen, Freigeben, Sichern!
-  (Yeah!) Let's go! (Again?)
+Hey-Yeah!
+Es ist mal wieder so weit. (Oh, It's on!)
+Loggin, Buchen, Freigeben, Sichern!
+(Yeah!) Let's go! (Again?)
 
 [verse 1]
-  Morgens halb-neun, der Kaffee ist heiß.
-  Ich logge mich ein, Timesheet ist noch weiß!
-  Die Smartcard am Start, das System ist bereit.
-  Essahpee Ketts, die absolu-te Wahrheit!
+Morgens halb-neun, der Kaffee ist heiß.
+Ich logge mich ein, Timesheet ist noch weiß!
+Die Smartcard am Start, das System ist bereit.
+Essahpee Ketts, die absolu-te Wahrheit!
 
-  Projekte sind groß, die Vision ist so klar.
-  Stunden im System sind mein einziger Star!
-  Projekt Nummern tippen, im Akkord Takt.
-  Ich trag' die Arbeitszeit... exakt ab!
+Projekte sind groß, die Vision ist so klar.
+Stunden im System sind mein einziger Star!
+Projekt Nummern tippen, im Akkord Takt.
+Ich trag' die Arbeitszeit... exakt ab!
 
 [chorus 1]
-  (Hey! Hey-ho!) Füll das Blatt aus!
-  (Hey! Hey-ho!) Lass die Zeit raus!
-  Die Stunden fließen, der Tag ist vollbracht.
-  Ich hab' das Timesheet... per-fekt gemacht!
+(Hey! Hey-ho!) Füll das Blatt aus!
+(Hey! Hey-ho!) Lass die Zeit raus!
+Die Stunden fließen, der Tag ist vollbracht.
+Ich hab' das Timesheet... per-fekt gemacht!
 
-  Die Sieben Komma Acht auf der Bahn.
-  Die Mändie freut sich, alles nach Plan!
-  Fraunhofer rockt, wir machen es wahr.
-  Das beste Timesheet... Im ganzen Jahr!
+Die Sieben Komma Acht auf der Bahn.
+Die Mändie freut sich, alles nach Plan!
+Fraunhofer rockt, wir machen es wahr.
+Das beste Timesheet... Im ganzen Jahr!
 
 [verse 2]
-  Taskfors Projekt, die Deadline im Blick.
-  Klick in die Maske, trag' alles schick!
-  Kostenstelle check, Pee-esspee Element,
-  Bis jeder Manager, die Zahlen hier kennt!
+Taskfors Projekt, die Deadline im Blick.
+Klick in die Maske, trag' alles schick!
+Kostenstelle check, Pee-esspee Element,
+Bis jeder Manager, die Zahlen hier kennt!
 
-  Von Drehsden bis München, wir forsch'n am Limit.
-  Jede Minute im System ist vermittelt!
-  Ich buche die Reise, ich buche das Team.
-  Mein Zeiterfassungs-Song ist jetzt mein Supreme!
+Von Drehsden bis München, wir forsch'n am Limit.
+Jede Minute im System ist vermittelt!
+Ich buche die Reise, ich buche das Team.
+Mein Zeiterfassungs-Song ist jetzt mein Supreme!
 
 [bridge]
-  Kein Übertrag, alles genau ein-gereicht.
-  Mein größtes Ziel, ist heut' end-lich erreicht!
-  Die Frei-gabe steht.
-  Und ab geht's!
+Kein Übertrag, alles genau ein-gereicht.
+Mein größtes Ziel, ist heut' end-lich erreicht!
+Die Frei-gabe steht.
+Und ab geht's!
 
 [chorus 2]
-  (Hey! Hey-ho!) Füll das Blatt aus!
-  (Hey! Hey-ho!) Lass die Zeit raus!
-  Die Stunden fließen, das Werk ist vollbracht!
-  Ich hab' das Timesheet... le-gen-där gemacht!
+(Hey! Hey-ho!) Füll das Blatt aus!
+(Hey! Hey-ho!) Lass die Zeit raus!
+Die Stunden fließen, das Werk ist vollbracht!
+Ich hab' das Timesheet... le-gen-där gemacht!
 
-  Yeah, Sieben Komma Acht auf der Bahn.
-  Yeah, Mändie tanzt jetzt, die Freigabe kam!
-  Fraunhofer rockt, wir machen es wahr.
-  Das beste Timesheet... Im ganzen Jahr!
+Yeah, Sieben Komma Acht auf der Bahn.
+Yeah, Mändie tanzt jetzt, die Freigabe kam!
+Fraunhofer rockt, wir machen es wahr.
+Das beste Timesheet... Im ganzen Jahr!
 
 [outro]
-  Sieben Komma Acht. (Yeah!)
-  Alles perfekt gemacht! (Masterpiece!) 
-  Log out! (We're done!)
+Sieben Komma Acht. (Yeah!)
+Alles perfekt gemacht! (Masterpiece!) 
+Log out! (We're done!)
 
 [end]
 ````

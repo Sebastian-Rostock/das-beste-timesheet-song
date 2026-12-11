@@ -1,12 +1,12 @@
 ## Songtext
 
-### Intro
+#### Intro
 Hey-Yeah!  
 Es ist mal wieder so weit. *(Oh, it's on!)*  
 Login, Buchen, Freigeben, Sichern!  
 *(Yeah!)* Let's go! *(Again?)*
 
-### Verse 1
+#### Verse 1
 Morgens halb neun, der Kaffee ist heiß.  
 Ich logge mich ein, Timesheet ist noch weiß!  
 Die Smartcard am Start, das System ist bereit.  
@@ -17,7 +17,7 @@ Stunden im System sind mein einziger Star!
 Projektnummern tippen im Akkordtakt.  
 Ich trag' die Arbeitszeit... exakt ab!
 
-### Chorus 1
+#### Chorus 1
 *(Hey! Hey-ho!)* Füll das Blatt aus!  
 *(Hey! Hey-ho!)* Lass die Zeit raus!  
 Die Stunden fließen, der Tag ist vollbracht.  
@@ -28,24 +28,24 @@ Die Mandy freut sich, alles nach Plan!
 Fraunhofer rockt, wir machen es wahr.  
 Das beste Timesheet... im ganzen Jahr!
 
-### Verse 2
+#### Verse 2
 Taskforce-Projekt, die Deadline im Blick.  
 Klick in die Maske, trag' alles schick!  
 Kostenstelle check, PSP-Element,  
 bis jeder Manager die Zahlen hier kennt!
 
-Von Dresden bis München, wir forschen am Limit.  
+Von Dresden bis München, wir forsch'n am Limit.  
 Jede Minute im System ist vermittelt!  
 Ich buche die Reise, ich buche das Team.  
 Mein Zeiterfassungs-Song ist jetzt mein Supreme!
 
-### Bridge
+#### Bridge
 Kein Übertrag, alles genau eingereicht.  
 Mein größtes Ziel ist heut' endlich erreicht!  
 Die Freigabe steht.  
 Und ab geht's!
 
-### Chorus 2
+#### Chorus 2
 *(Hey! Hey-ho!)* Füll das Blatt aus!  
 *(Hey! Hey-ho!)* Lass die Zeit raus!  
 Die Stunden fließen, das Werk ist vollbracht!  
@@ -56,7 +56,7 @@ Yeah, Mandy tanzt jetzt, die Freigabe kam!
 Fraunhofer rockt, wir machen es wahr.  
 Das beste Timesheet... im ganzen Jahr!
 
-### Outro
+#### Outro
 7,8. *(Yeah!)*  
 Alles perfekt gemacht! *(Masterpiece!)*  
 Log out! *(We're done!)*
