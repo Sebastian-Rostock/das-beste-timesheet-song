@@ -1,3 +1,7 @@
+# Das beste Timesheet – 7,8
+
+*Text & Konzept: Sebastian Rostock · In kreativer Zusammenarbeit mit Google Gemini.*
+
 ## Songtext
 
 #### Intro
@@ -62,5 +66,7 @@ Alles perfekt gemacht! *(Masterpiece!)*
 Log out! *(We're done!)*
 
 ---
+
+Textlizenz: [CC BY-NC-SA 4.0](../LICENSE) (siehe [Lizenz- und KI-Hinweise](../README.md#lizenz-urheberrecht--markenhinweise)).
 
 Hier geht es weiter zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext als Prompt](lyrics_prompt.md) oder zurück zum [➜ Hauptdokument](../README.md).
