@@ -4,7 +4,9 @@ Alle Varianten dieses Songs wurden lokal mit **ACE-Step 1.5 in ComfyUI** gerende
 
 **Tipp für ComfyUI-Nutzer:** Alle veröffentlichten MP3-Dateien enthalten die vollständigen Workflow-Metadaten. Du kannst jede Audiodatei einfach per **Drag-and-Drop in ComfyUI** ziehen, um exakt diese Variante inklusive aller Parameter zu laden.
 
-**Cover-Art & das *CATS*-Wortspiel:** Passend zum Zeiterfassungssystem **SAP CATS** zeigen die Cover-Arts (genau wie die monatlichen Erinnerungs-E-Mails) **Kätzchen**, generiert mit **GPT-Image**.
+**Cover-Art & das *CATS*-Wortspiel:** Passend zum Zeiterfassungssystem **SAP CATS** zeigen die Cover-Arts (genau wie die monatlichen Erinnerungs-E-Mails) **Kätzchen**, generiert mit **GPT-Image**. Unterschiedliche Kätzchen stellen sich in wechselnden Kostümen derselben Mission.
+
+<img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> [➜ Hinter den Kulissen: der Kostümfundus](../backstage/README.md)
 
 ---
 

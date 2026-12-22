@@ -1,0 +1,15 @@
+Bitte erstelle auf Grundlage des beigefügten Kostüm-Prompts ein Bild des Kostüms für den Backstage-Kostümfundus unseres CATS-Projekts.
+
+Das beigefügte Cover und das Charakter-Asset sind die verbindlichen visuellen Referenzen für Schnitt, Farben, Materialien, Nähte und sämtliche charakteristischen Details des Kostüms.
+
+Es handelt sich ausdrücklich um dasselbe Kostüm, das das Kätzchen auf dem Cover trägt, nicht um eine neue Interpretation.
+
+Das Kostüm befindet sich ohne seinen Darsteller im Fundus. Die Präsentation erfolgt entsprechend dem Kostüm-Prompt.
+
+Achte besonders auf die glaubwürdigen Größenverhältnisse eines für anthropomorphe Kätzchen angefertigten Kostüms.
+
+Der Kleiderbügel besitzt zwei harmonisch in seine Konstruktion integrierte Katzenohren. Die Funktion als Kleiderbügel bleibt vollständig erhalten.
+
+Bei Abweichungen zwischen dem allgemeinen visuellen Kanon und dem motivspezifischen Kostüm-Prompt hat der Kostüm-Prompt Vorrang.
+
+Bitte generiere jetzt das Kostüm-Asset.

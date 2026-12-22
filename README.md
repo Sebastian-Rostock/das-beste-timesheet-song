@@ -1,4 +1,3 @@
-
 ![](styles/covers/preview_2.webp)
 
 Der Song **Das beste Timesheet – 7,8** ist eine augenzwinkernde Stadion-Hymne auf eines der unscheinbarsten, aber wichtigsten Rituale im Forschungs- und Büroalltag: die **monatliche Zeiterfassung** in SAP CATS. 
@@ -39,6 +38,17 @@ Dieser Song ist ein **privates, liebevolles Spaß-Projekt** aus dem ganz normale
   * [➜ Songtext als Prompt](lyrics/lyrics_prompt.md) – *Die phonetisch angepasste Version für die Audio-Generierung.*
 
 * [➜ Musikrichtungen](styles/styles.md) – *Alle Stile, Cover und Workflows.*
+
+---
+
+## Hinter den Kulissen – Das CATS-Universum
+
+Unterschiedliche Kätzchen, unterschiedliche Kostüme, unterschiedliche musikalische Welten – und doch immer dieselbe Mission: das perfekte Timesheet. Genau wie ihre menschlichen Vorbilder dürfen (und müssen) die kleinen Helden ihr ganz persönliches Meisterwerk vollbringen.
+
+Was geschieht mit ihren Kostümen und Requisiten, wenn die Mission erfüllt ist?
+
+* <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [➜ Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
+* <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [➜ CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
 
 ---
 

@@ -1,0 +1,15 @@
+Bitte erstelle auf Grundlage der beigefügten Typografie-Spezifikation eine eigenständig verwendbare SVG-Textebene für unser CATS-Projekt.
+
+Das beigefügte Cover dient als visuelle Referenz für Schriftcharakter, Neigung, Proportionen, Farbverläufe, Konturen und Leuchteffekte.
+
+Setze die vorgegebenen Texte exakt und vollständig um.
+
+Verwende native SVG-Elemente, editierbare Texte, Vektorpfade, Farbverläufe und geeignete SVG-Filter.
+
+Keine eingebetteten Rasterbilder.
+
+Trenne die einzelnen typografischen Elemente in sinnvoll benannte SVG-Gruppen, damit sie später unabhängig positioniert, skaliert und animiert werden können.
+
+Berücksichtige die spätere Verwendung innerhalb eines interaktiven SVG-Ensembles.
+
+Liefere eine vollständige, eigenständig verwendbare SVG-Datei.

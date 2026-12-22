@@ -1,0 +1,13 @@
+Bitte erstelle auf Grundlage des beigefügten Requisiten-Prompts ein eigenständig verwendbares Requisiten-Asset für unser CATS-Projekt.
+
+Das beigefügte Cover und gegebenenfalls das Charakter-Asset dienen als verbindliche visuelle Referenzen für Form, Farben, Materialien, Oberflächenstruktur und charakteristische Designelemente der Requisite.
+
+Es handelt sich um dieselbe Requisite wie auf dem Cover, nicht um ein neues Design.
+
+Das Objekt soll vollständig sichtbar und entsprechend dem Requisiten-Prompt ausgerichtet sein.
+
+Keine Kätzchen, keine Pfoten, keine Halterungen, keine Umgebung und keine zusätzliche Typografie.
+
+Transparenter Hintergrund mit echtem Alphakanal. Kein eingebrannter Bodenschatten. Charakteristische Leuchteffekte des Objekts dürfen erhalten bleiben, sofern sie sich sauber in andere Bildkompositionen integrieren lassen.
+
+Bitte generiere jetzt das Requisiten-Asset.

@@ -1,0 +1,13 @@
+Bitte erstelle auf Grundlage des beigefügten Charakter-Prompts ein freigestelltes Charakter-Asset für unser interaktives SVG-Ensemble.
+
+Das beigefügte Coverbild ist die verbindliche visuelle Referenz für das individuelle Kätzchen, sein Fell, seine Körperproportionen, sein Kostüm, seine Schuhe und seine Smartcard.
+
+Es handelt sich ausdrücklich um dasselbe Kätzchen in demselben Kostüm wie auf dem Cover, jedoch in der im Charakter-Prompt beschriebenen Perspektive und Körperhaltung.
+
+Die Kameraperspektive des Covers muss nicht übernommen werden.
+
+Das Kätzchen soll vollständig sichtbar sein, einschließlich Ohren, Pfoten, Schuhen, Schwanz und Smartcard.
+
+Keine Umgebung, keine Typografie, kein Bodenschatten. Transparenter Hintergrund mit echtem Alphakanal.
+
+Bitte generiere jetzt das Charakter-Asset.

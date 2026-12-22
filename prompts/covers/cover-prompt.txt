@@ -1,0 +1,5 @@
+Bitte generiere ein eigenständiges Albumcover auf Grundlage des beigefügten Bildprompts und des visuellen Kanons.
+
+Die musikalische Stimmung und die künstlerische Wirkung stehen im Vordergrund. Nutze den gestalterischen Freiraum des Prompts.
+
+Bitte rendere jetzt das Bild.

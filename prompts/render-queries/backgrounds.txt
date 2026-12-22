@@ -1,0 +1,15 @@
+Bitte erstelle auf Grundlage des beigefügten Hintergrund-Prompts eine eigenständig verwendbare Hintergrundkulisse für unser interaktives SVG-Ensemble.
+
+Das beigefügte Cover dient als verbindliche Referenz für die visuelle Welt, Architektur, Farbpalette, Lichtstimmung, Materialien und Atmosphäre.
+
+Die Komposition darf entsprechend dem Hintergrund-Prompt angepasst und erweitert werden, damit ausreichend Platz für separat platzierte Charakter-Assets entsteht.
+
+Die Kulisse soll auch ohne die später hinzugefügten Charaktere räumlich vollständig und glaubwürdig wirken.
+
+Keine Kätzchen, keine Darsteller, keine separat vorgesehenen Vordergrund-Requisiten und keine Albumtypografie.
+
+Berücksichtige die vorgesehene Bodenebene und Beleuchtungsrichtung für die spätere Integration der Charakter-Assets.
+
+Bei Abweichungen zwischen dem allgemeinen visuellen Kanon und dem motivspezifischen Hintergrund-Prompt hat der Hintergrund-Prompt Vorrang.
+
+Bitte generiere jetzt das Hintergrund-Asset.
