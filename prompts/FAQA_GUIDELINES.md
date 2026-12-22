@@ -281,6 +281,22 @@ Die publizierte Dateigröße eines Kätzchens muss in einem angemessenen Verhäl
 
 Die Transparenz ist zu bewahren. Die Euphorie darf nicht wegkomprimiert werden.
 
+## § 20 – Musikalische Bühnenautonomie
+
+Jede musikalische Welt muss unabhängig von ihren jeweiligen Nachbarwelten kompositorisch verwendbar sein. Bühnenhintergründe sind auf geeignete Perspektive, Bodenebene, Beleuchtung und ausreichende seitliche Bildreserven zu prüfen. Die für den vorgesehenen Einsatz erforderlichen Beschnitt- und Fokuszustände dürfen keine störenden Bildlücken oder Verzerrungen erzeugen.
+
+Stilgrenzen und atmosphärische Übergänge sind in der Zielkomposition zu prüfen. Eine neu hinzukommende Musikrichtung darf nicht ohne sachlichen Grund die Neuproduktion bereits freigegebener Bühnenwelten erzwingen.
+
+Die Ausdehnung einer musikalischen Welt bei erhöhter Aufmerksamkeit stellt keine unzulässige territoriale Expansion dar.
+
+## § 21 – Typografische Ausdrucksfähigkeit
+
+Genrespezifische Expressionen sind auf korrekte Schreibweise, musikalische Identität, Lesbarkeit und eigenständige Positionierbarkeit zu prüfen. Bei freigestellten Schriftzügen gelten die Anforderungen an den Alphakanal einschließlich der Leuchtränder. Die Prüfung erfolgt auch in der vorgesehenen Darstellungsgröße.
+
+LET'S GO! und AGAIN? dürfen unterschiedliche emotionale Körpersprache aufweisen, sofern ihre gestalterische Verwandtschaft gewahrt bleibt.
+
+Auch ein Fragezeichen darf vor der nächsten Monatsabrechnung zusammenzucken.
+
 ## Grundsatz der hinreichenden Miau-Qualität
 
 Ein Asset gilt als freigabefähig, wenn es seine beabsichtigte Wirkung entfaltet, die wesentlichen gestalterischen Anforderungen erfüllt und keine offensichtlich störenden Fehler aufweist.

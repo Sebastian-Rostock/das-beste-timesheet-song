@@ -74,12 +74,24 @@ The CATS universe is a shared cinematic universe, not a uniform rendering preset
 Komplette 1:1-Cover sind eigenständige, filmisch beleuchtete Kunstwerke inklusive individueller Typografie und Umgebung. Das Banner benötigt dagegen separate, wiederverwendbare Assets: Ganzkörperfigur im Kostüm, leere Szenen, Kostüm auf Bügel, Smartcard, Typografie. Die Banner-Figuren dürfen alle unterschiedliche Kätzchen sein.
 
 - Figuren: vollständige Silhouette, transparente PNG-Quelle, etwas Rand, keine gebackenen Grundschatten, keine Texte, Licht von links oben, Blickrichtung zur Kamera oder leicht zur Bühnenmitte. Einheitliche Augenhöhe/Perspektive als Ausgangspunkt; reale Größenunterschiede bleiben erlaubt.
-- Bühnenhintergründe: ohne Figuren und Titel, definierte Horizontlinie; bei Bedarf zusammenhängende Farbübergänge.
-- Typografie: als editierbare SVG-Texte oder Kurven, abhängig von Schriftrechten und Portabilität; Text nicht in die Figuren hineinrendern.
+- Bühnenhintergründe: eigenständige musikalische Welten ohne Figuren und Titel, mit geeigneter Bodenebene und seitlichen Kompositionsreserven. Übergänge entstehen primär in der SVG-Komposition.
+- Typografie: gemeinsame Titel und funktionale Texte vorzugsweise als editierbare SVG-Texte oder Kurven; genrespezifische Expressionen dürfen als freigestellte Rasterkunst entstehen. Text nicht in die Figuren hineinrendern.
 - Schatten, Spotlight und Effekte: auf separaten SVG-Ebenen; Hover/Fokus dezent und ohne Layoutsprung, Tastatur-/Touch-Bedienung sowie reduzierte Bewegung berücksichtigen.
 - Vor der Freigabe: Pfoten, Ohren, Schwanz und Fellkanten prüfen; Text exakt lesen; finale Assets gegen ihre Referenzen abgleichen.
 
 Die freie Cover-Produktion (Phase A) beginnt mit den musikalischen Style-Tags und einem eigenständigen Prompt, ohne historische Bildreferenzen. Erst ein neu ausgewählter und ausdrücklich als Referenz freigegebener Cover-Master begründet die verbindliche Designkontinuität für die zugehörigen modularen Assets (Phase B). Referenzen gelten nur für die Merkmale, für die sie ausdrücklich freigegeben sind.
+
+## Musical Worlds & Typographic Voices
+
+Every kitten brings its own world. Attention makes that world grow.
+
+Die musikalischen Welten behalten ihre individuelle Atmosphäre auch innerhalb einer gemeinsamen Bühne. Aufmerksamkeit darf der jeweiligen Welt mehr Raum geben, ohne die anderen musikalischen Identitäten aufzulösen.
+
+Typography is not merely textual information. It is the visual voice of each musical interpretation.
+
+LET'S GO! vermittelt den individuellen Triumph; AGAIN? kann als zeitlich nachgelagerte, augenzwinkernde Erkenntnis der wiederkehrenden Mission erscheinen. Beide Expressionen dürfen dieselbe gestalterische DNA mit unterschiedlicher emotionaler Körpersprache verbinden. Der Genre-Name ist kein verpflichtender sichtbarer Schriftzug: Das Gefühl steht im Vordergrund.
+
+Die technische Umsetzung ist in der [SVG Architecture](../SVG_ARCHITECTURE.md) beschrieben.
 
 ## Emotional Fidelity over Visual Fidelity
 

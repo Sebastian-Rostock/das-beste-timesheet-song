@@ -127,7 +127,7 @@ Use an independent render query to identify the task, attachments, reference sco
 6. Define, generate and approve the character asset from the approved cover; adapt camera perspective and pose to the banner. Record individual details not visible in the cover.
 7. Generate and approve costume and prop assets using the cover and, where helpful, the approved character asset.
 8. Generate background assets and check compatibility with the stage composition.
-9. Produce editable SVG typography.
+9. Produce independent typographic expressions where required; use editable SVG or transparent raster assets according to their purpose.
 10. Assemble composite artwork and interactive presentations.
 11. Perform final quality assurance.
 12. Release approved publication assets.
@@ -176,6 +176,10 @@ Avoid embedded characters and separately managed foreground elements.
 
 Album typography shall remain independent of background artwork.
 
+Produce each musical world as an independent, full-bleed rectangular environment, with sufficient lateral scenery for cropping and expansion. A 4:5 portrait composition is an initial working option, not a mandatory format. Keep the foreground suitable for character placement and coordinate the ground plane, perspective and lighting with the approved character.
+
+Do not bake diagonal boundaries, neighboring genres or mandatory transparent edge fades into the background master. The SVG controls visible width, inclination and soft transitions. Optional transition assets may be produced later for specific artistic needs. See [SVG Architecture](../SVG_ARCHITECTURE.md).
+
 ## 11. Prop Assets
 
 Props shall preserve their approved appearance across all related assets.
@@ -188,7 +192,9 @@ Smartcard illumination shall remain visually convincing without compromising the
 
 ## 12. Typography & SVG Production
 
-Typography intended for modular or interactive use should be implemented as editable vector graphics.
+Shared titles, interface labels and other functional typography should preferably be implemented as editable vector graphics. Genre-specific expressive lettering may instead be generated as transparent raster artwork when this better conveys the musical identity.
+
+Produce LET'S GO! and AGAIN? as independently compositable expressions, with exact wording, coherent visual identity and distinct emotional gestures. Use approved references within their scope. The genre name is optional as visible artwork; retain an accessible textual identification in the presentation.
 
 Use native SVG elements, vector paths, gradients and filters where appropriate.
 
@@ -215,11 +221,14 @@ Recommended formats:
 | Original rendering | Original lossless format, where available |
 | Transparent character and prop assets | PNG |
 | Optimized publication artwork | WebP |
-| Icons and typography | SVG |
+| Icons and functional typography | SVG |
+| Expressive raster typography | Original master; WebP with alpha for publication |
 | Layered image composition | XCF |
 | Production specifications | Markdown |
 
 Never overwrite an approved master with a processed publication derivative.
+
+Derive publication assets from the best available master, not from repeatedly recompressed derivatives. Select resolution and compression according to the maximum intended display size, focus enlargement and device pixel density. Preserve genuine alpha where required and inspect soft edges against the actual stage. Optimize only after the composition establishes its needs; no fixed pixel dimensions or quality settings are mandatory.
 
 ## 14. Versioning & Traceability
 

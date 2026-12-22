@@ -12,6 +12,7 @@ Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente en
 | [Cover Prompt Generator](COVER_PROMPT_GENERATOR.md) | Musikalische Style-Tags in einen eigenständigen Bildprompt übersetzen |
 | [Cover-Template](COVER_TEMPLATE.md) | Optionale Struktur für den neuen Cover-Prompt |
 | [Asset Review Template](ASSET_REVIEW_TEMPLATE.md) | Abnahme und Dokumentation der jeweiligen Produktionsstufe |
+| [SVG Architecture](../SVG_ARCHITECTURE.md) | Modulare Bühne, Stilgrenzen, Fokus und Interaktion |
 
 ## Der Produktionsprozess
 
@@ -26,25 +27,25 @@ Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente en
 
 ### Phase B – Modular Production
 
-Der neu freigegebene Cover-Master ist die verbindliche Designreferenz für die zugehörigen Assets. Erst jetzt werden Charakter, Kostüm und Requisiten im Detail definiert. Kulissen und Typografie werden für die Komposition unabhängig entwickelt. Nur benötigte modulare Assets werden produziert.
+Der neu freigegebene Cover-Master ist die verbindliche Designreferenz für die zugehörigen Assets. Erst jetzt werden Charakter, Kostüm und Requisiten im Detail definiert. Kulissen werden als eigenständige musikalische Welten entwickelt; ihre Grenzen entstehen im SVG. Genrespezifische Typografie vermittelt die individuelle Stimme des Kätzchens durch separat animierbare Expressionen. Nur benötigte modulare Assets werden produziert.
 
 Die Render-Queries definieren für jeden Asset-Typ die Auftragsanweisung, Anhänge, Referenz-Geltungsbereiche und das Ausgabeformat. Sie sind von den motivspezifischen Bildprompts getrennt und können im vorgesehenen Unterverzeichnis `render-queries/` geführt werden.
 
 ## Retro-Synth-Wave – Referenzimplementierung
 
-Retro-Synth-Wave war die erste veröffentlichte musikalische Version. Nach der ersten Erprobung von Cover- und Charakter-Renderings beginnt nun eine neue, eigenständige private Cover-Produktion.
+Retro-Synth-Wave war die erste veröffentlichte musikalische Version und dient als Pilot für die neue private Produktionslinie und die modulare SVG-Bühne.
 
 | Zweck | Stand / Dokument |
 |---|---|
-| Historische Cover-Prompts | Vorherige Versionen im Verzeichnis `covers/`; Entwicklungsdokumentation, keine aktiven Referenzen |
-| Neuer Cover-Prompt | In Phase A aus den musikalischen Style-Tags zu entwickeln |
-| Freigestelltes Kätzchen | [Character Asset – bisheriger Entwurf](characters/retro_synth_wave.md) |
-| Kostüm am Bügel | [Wardrobe Asset – bisheriger Entwurf](costumes/retro_synth_wave.md) |
-| Bühnenhintergrund | [Background Asset – bisheriger Entwurf](backgrounds/retro_synth_wave.md) |
-| Smartcard | [Prop Asset – bisheriger Entwurf](props/retro_synth_wave.md) |
-| Typografie | [Typography – bisheriger Entwurf](typography/retro_synth_wave.md) |
+| Historische Cover-Prompts | Entwicklungsdokumentation, keine aktiven Referenzen |
+| [Neuer Cover-Prompt](covers/retro_synth_wave.md) | Phase A: Motiv ausgewählt |
+| [Character Asset](characters/retro_synth_wave.md) | Variante 1 künstlerisch ausgewählt |
+| [Wardrobe Asset](costumes/retro_synth_wave.md) | Variante 1 künstlerisch ausgewählt |
+| [Typography](typography/retro_synth_wave.md) | LET'S GO! Variante 2 und AGAIN? Variante 1 künstlerisch ausgewählt |
+| [Prop Asset](props/retro_synth_wave.md) | Produktion noch offen |
+| [Background Asset](backgrounds/retro_synth_wave.md) | Produktion noch offen |
 
-Die bisherigen modularen Prompt-Entwürfe sind keine freigegebenen Produktionsspezifikationen der neuen Linie. Sie werden erst nach Auswahl des neuen Cover-Masters auf dessen konkretes Design angepasst. Historische Dateien bleiben getrennt erhalten, soweit ihre Verwendung geklärt ist.
+Die Übersicht dokumentiert die bisherigen künstlerischen Entscheidungen, nicht den Abschluss sämtlicher technischer Prüfungen oder Nutzungsfreigaben. Referenz- und Publikationsfreigaben sind gemäß FAQA separat zu dokumentieren. Historische Dateien bleiben getrennt erhalten, soweit ihre Verwendung geklärt ist.
 
 [Zur Musikrichtung](../styles/retro_synth_wave.md) · [Zum Hauptprojekt](../README.md)
 

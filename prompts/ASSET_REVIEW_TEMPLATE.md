@@ -51,6 +51,19 @@ For each criterion, record PASS, FAIL, N/A or PENDING (e.g. annotate the checkbo
 - [ ] Compatible lighting and perspective
 - [ ] Unmodified master preserved
 
+## Modular Background & Typography Review
+
+Apply only to relevant assets; defer integration checks until the target composition exists and record them as PENDING.
+
+- [ ] Background: independent musical world, no embedded characters or album typography
+- [ ] Background: sufficient lateral scenery for intended crop and focus expansion
+- [ ] Background: ground plane, lighting and perspective compatible with character
+- [ ] Typography: exact expression, musical identity and legibility at target size
+- [ ] Typography: independently positionable expressions with coherent visual relationship
+- [ ] Raster typography: genuine alpha and acceptable glow edges on target backgrounds
+- [ ] Publication derivative: appropriate resolution, compression and preserved alpha where required
+- [ ] Stage integration: boundaries, transitions and focus states free of disturbing gaps or distortion
+
 ## Reference Hygiene
 
 - [ ] Phase A: independent text-only rendering, no historical/workplace images (or N/A)
