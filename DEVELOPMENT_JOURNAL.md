@@ -1,0 +1,442 @@
+# Development Journal
+## Das beste Timesheet – 7,8
+
+*Ein Entwicklungsjournal über generative Kunst, musikalische Interpretation, emotionale Dramaturgie und die erstaunlichen Möglichkeiten der monatlichen Zeiterfassung.*
+
+---
+
+## 1. Zweck dieses Journals
+
+Dieses Journal dokumentiert nicht primär, **was** im Projekt entstanden ist, sondern **was wir bei seiner Entstehung gelernt haben**.
+
+Es bewahrt Beobachtungen, gestalterische Entscheidungen, Experimente, Irrwege und Erkenntnisse aus der Zusammenarbeit zwischen Mensch und künstlicher Intelligenz.
+
+Im Gegensatz zum Visual Canon, den Production Guidelines und den FAQA Guidelines besitzt dieses Dokument keinen normativen Charakter.
+
+Erkenntnisse dürfen sich weiterentwickeln. Frühere Überzeugungen dürfen durch neue Erfahrungen relativiert werden. Nicht jede Idee muss umgesetzt werden.
+
+Das Projekt ist zugleich Kunstwerk, Spielwiese und experimentelles Lernfeld für multimodale Gestaltung.
+
+## 2. From Keywords to Creative Direction
+
+### Von Stichworten zur kreativen Regie
+
+Die ursprüngliche Bildgenerierung basierte auf vergleichsweise einfachen Prompts, die Motivbeschreibungen mit musikalischen Style-Tags kombinierten.
+
+Mit zunehmender Erfahrung entwickelte sich daraus eine differenziertere Arbeitsweise:
+
+- Stichwortbasierte Prompts
+- Narrative Bildbeschreibungen
+- Bildgestützte Referenzproduktion
+- Kombination mehrerer Referenzen mit unterschiedlichen Aufgaben
+- Dokumentierte gestalterische Grundsätze
+- Modularisierte Asset-Produktion
+- Übergreifende kreative Regie
+
+Die Aufgabe des Menschen verschiebt sich dabei zunehmend von der Beschreibung eines gewünschten Bildes zur Gestaltung eines kreativen Rahmens.
+
+Innerhalb dieses Rahmens darf das generative Modell eigenständige künstlerische Entscheidungen treffen.
+
+Die Qualität entsteht nicht ausschließlich durch präzisere Anweisungen, sondern auch durch bewusst eingeräumte Interpretationsfreiheit.
+
+## 3. Emotional Fidelity over Visual Fidelity
+
+### Emotionale statt ausschließlich visueller Übereinstimmung
+
+Ein Bild muss nicht jedes Detail einer ursprünglichen Vorstellung reproduzieren, um deren emotionale Identität zu bewahren.
+
+Entscheidend ist vielmehr, ob die beabsichtigte Wirkung beim Betrachter entsteht.
+
+Die verschiedenen musikalischen Interpretationen von *Das beste Timesheet* besitzen unterschiedliche Melodien, Betonungen, Arrangements und Gesangsinterpretationen. Dennoch bleibt die emotionale Identität der jeweiligen Musikrichtung erkennbar.
+
+Dasselbe Prinzip lässt sich auf die Bildproduktion übertragen.
+
+Ein Cover darf eine unerwartete Pose, eine andere Komposition oder neue gestalterische Details enthalten, sofern diese die musikalische Identität überzeugend ausdrücken.
+
+> Preserve the emotional identity. Allow the individual interpretation.
+
+Emotionale Übereinstimmung ist keine Rechtfertigung für beliebige Abweichungen. Sie ist jedoch ein wesentliches Auswahlkriterium, wenn mehrere künstlerisch überzeugende Ergebnisse vorliegen.
+
+## 4. A Shared Canon, Individual Characters
+
+### Nicht das Kätzchen ist die Konstante, sondern die Mission
+
+Im Verlauf der Cover-Produktion entstand die Erkenntnis, dass die verschiedenen Darstellerinnen und Darsteller nicht als dieselbe Figur verstanden werden müssen.
+
+Jedes Kätzchen besitzt seine eigene Persönlichkeit, seine eigene Ausdrucksweise und seine eigene musikalische Welt.
+
+Die gemeinsame Identität entsteht durch die Mission:
+
+**BUCHEN – FREIGEBEN – SICHERN**
+
+Daraus entwickelte sich die Vorstellung eines Ensembles mit gemeinsamem Kostümfundus, Requisitenabteilung und einer monatlich wiederkehrenden Aufgabe.
+
+Die Kostüme können weitergegeben werden. Die Mission bleibt bestehen. Der Triumph gehört dem jeweiligen Kätzchen.
+
+> Different cats. Different costumes. Same mission.
+
+Diese Entscheidung ermöglicht gestalterische Vielfalt, ohne die Zusammengehörigkeit des Projekts aufzugeben.
+
+## 5. Reference Contamination
+
+### Referenzen sind nicht neutral
+
+Bei der iterativen Bildgenerierung zeigte sich, dass unerwünschte Eigenschaften eines Bildes durch dessen erneute Verwendung als Referenz erhalten bleiben oder sogar verstärkt werden können.
+
+Beobachtete Beispiele waren unnatürliche Augen, anatomische Auffälligkeiten und unerwünschte atmosphärische Eigenschaften.
+
+Solche Merkmale können als gestalterische Attraktoren verstanden werden: Das Modell orientiert sich weiterhin an Eigenschaften, die eigentlich korrigiert werden sollten.
+
+Eine verwandte Beobachtung entstand bei der Wiederverwendung von Prompts. Atmosphärische Elemente eines Cyberpunk-Motivs tauchten in musikalischen Welten auf, in denen sie keine gestalterische Funktion erfüllten.
+
+Nicht jede Eigenschaft einer erfolgreichen Vorlage gehört deshalb zum gemeinsamen Kanon.
+
+Daraus entstand eine bewusstere Referenzhygiene:
+
+- Fehlgeschlagene Renderings dürfen archiviert werden, ohne als Produktionsreferenzen zu dienen.
+- Referenzen erhalten einen ausdrücklich definierten Geltungsbereich.
+- Unabhängige Neugenerierungen können sinnvoller sein als wiederholte Korrekturversuche.
+- Genreübergreifende Identität und genrespezifische Gestaltung werden getrennt.
+
+Die Entscheidung für eine Referenz ist bereits eine kreative Entscheidung.
+
+## 6. The Evolution of the Visual Canon
+
+### Gemeinsame Bildsprache ohne gestalterische Gleichförmigkeit
+
+Als gemeinsame visuelle Grundlage etablierte sich **Semi-realistic cinematic CGI**.
+
+Dieser Begriff bezeichnet keine starre Rendering-Vorschrift, sondern einen gestalterischen Rahmen.
+
+Die Figuren sollen glaubwürdig, ausdrucksstark und sympathisch wirken, ohne in fotorealistische Tierdarstellungen oder überzeichnete Cartoon-Ästhetik abzugleiten.
+
+Innerhalb dieses Rahmens dürfen die musikalischen Welten unterschiedliche Materialien, Lichtstimmungen, Farbpaletten und Grade der Stilisierung besitzen.
+
+Ein verträumtes Electropop-Kätzchen darf anders aussehen als ein heroischer Darsteller aus dem Symphonic Epic Pop.
+
+Ein gemeinsamer Kanon bedeutet keine standardisierte Emotionalität.
+
+## 7. From Cover Art to Modular Production
+
+### Vom fertigen Bild zur komponierbaren Bühne
+
+Die Cover-Artworks entwickelten sich von eigenständigen Illustrationen zu Ausgangspunkten einer modularen Produktion.
+
+Ein freigegebenes Cover definiert zunächst die künstlerische Interpretation einer Musikrichtung.
+
+Anschließend können daraus eigenständige Assets abgeleitet werden:
+
+- Charakter
+- Kostüm
+- Requisiten
+- Hintergrund
+- Expressive Typografie
+
+Die kreative Freiheit ist bei der Cover-Produktion besonders wertvoll. Bei der anschließenden Asset-Produktion gewinnt dagegen die Kontinuität bereits getroffener gestalterischer Entscheidungen an Bedeutung.
+
+Diese Unterscheidung führte zur Trennung zwischen Creative Production und Modular Production.
+
+Die modulare Produktion eröffnet Möglichkeiten, die ein einzelnes fertiges Bild nicht besitzt: Bewegung, Interaktion, unterschiedliche Kompositionen und eine eigenständige visuelle Dramaturgie.
+
+## 8. The Retro Synth Wave Pilot
+
+### Ein erstes vollständiges Produktionsexperiment
+
+Für Retro Synth Wave wurden zwei unabhängig entwickelte Cover-Prompts mit jeweils zwei Renderings erprobt.
+
+Die Auswahl fiel auf die Variante B2.
+
+Ausschlaggebend war insbesondere die ausgelassene, glamouröse und optimistische Ausstrahlung der Darstellerin.
+
+Die Kombination aus Retro-Synth-Wave-Ästhetik, popmusikalischer Euphorie und K-Pop-Glamour erwies sich als überzeugende visuelle Interpretation.
+
+Bei der anschließenden Charakterproduktion wurde Variante 1 ausgewählt. Die voluminöse Frisur, die wehenden Bänder und die lebendige Körpersprache unterstützten die emotionale Wirkung.
+
+Die Kostümproduktion zeigte wiederum, dass verschiedene Renderings unterschiedliche Detailqualitäten besitzen können, ohne dass sich daraus zwangsläufig die Notwendigkeit ergibt, ein weiteres Rendering mit sämtlichen vermeintlich besten Eigenschaften zu erzeugen.
+
+Die Auswahlentscheidungen des Piloten machten deutlich, dass die emotionale Gesamtwirkung häufig wichtiger ist als die isolierte Optimierung einzelner Details.
+
+## 9. The Principle of Sufficient Miau Quality
+
+### Der Grundsatz der hinreichenden Miau-Qualität
+
+Generative Produktion ermöglicht eine nahezu unbegrenzte Anzahl weiterer Varianten.
+
+Damit entsteht die Versuchung, ein bereits überzeugendes Ergebnis immer weiter zu optimieren.
+
+Nicht jede theoretisch mögliche Verbesserung rechtfertigt jedoch eine weitere Produktionsiteration.
+
+Bei der Bewertung eines Assets ist zwischen funktionalen Mängeln, relevanten Konsistenzproblemen und rein kosmetischen Abweichungen zu unterscheiden.
+
+Ein Asset darf freigegeben werden, wenn es seine beabsichtigte Wirkung erfüllt, die wesentlichen Anforderungen einhält und keine offensichtlich störenden Fehler besitzt.
+
+Das gilt ebenso für die Musikproduktion.
+
+Ein musikalisch außergewöhnlicher Moment kann wertvoller sein als die vollständige Beseitigung kleiner textlicher Abweichungen.
+
+Eine Neugenerierung ist keine garantierte Verbesserung. Sie kann vorhandene Qualitäten ebenso vernichten wie vorhandene Fehler beseitigen.
+
+Das Projekt soll Freude bereiten. Die Qualitätssicherung dient diesem Ziel und darf nicht zu dessen Gegenteil werden.
+
+Auch die FAQA unterliegt dem Grundsatz der Verhältnismäßigkeit.
+
+## 10. From Typography to Visual Voice
+
+### Typografie als Stimme
+
+Ursprünglich war die Typografie vor allem als grafisches Informations- und Gestaltungselement vorgesehen.
+
+Im Verlauf der Konzeption des interaktiven Ensembles entstand eine andere Idee.
+
+Die typografischen Elemente sollen nicht primär erklären, welcher Musikrichtung ein Kätzchen angehört. Sie sollen ausdrücken, wie sich dieses Kätzchen in seiner musikalischen Welt äußert.
+
+Die beiden zentralen Ausrufe sind:
+
+**LET'S GO!**
+
+**AGAIN?**
+
+Während der erste Ausruf Begeisterung und Entschlossenheit ausdrückt, verweist der zweite auf die unvermeidliche Wiederkehr der monatlichen Mission.
+
+Bei Retro Synth Wave wurde für LET'S GO! eine besonders dynamische, euphorische Variante ausgewählt.
+
+Für AGAIN? fiel die Entscheidung auf eine stärker zusammengezogene, beinahe zusammengezuckte Gestaltung.
+
+Die Typografie schien sich selbst vor der nächsten Zeiterfassung drücken zu wollen.
+
+Damit wurde deutlich, dass selbst unbewegte Schrift eine erkennbare Körpersprache besitzen kann.
+
+> Typography is not merely textual information. It is the visual voice of each musical interpretation.
+
+## 11. Musical Selection and Individual Interpretation
+
+### Musikalische Freigabe nach emotionaler Wirkung
+
+Für die verschiedenen Musikrichtungen existieren mehrere unabhängig generierte Tracks.
+
+Die Melodien, Betonungen und musikalischen Details unterscheiden sich. Die emotionale Identität des jeweiligen Genres bleibt jedoch erhalten.
+
+### Retro Synth Wave
+
+Aus vier musikalischen Varianten wurde Variante 1 bevorzugt.
+
+Das entscheidende Auswahlkriterium war eine High Note am Ende der Bridge, deren musikalische Energie in den Beginn des folgenden Chorus mitgenommen wird.
+
+Dieser Moment erzeugt eine besondere emotionale Kontinuität zwischen den beiden Abschnitten.
+
+Kleinere Textabweichungen sind in allen vier Varianten vorhanden und können separat dokumentiert werden.
+
+Sie stellen nicht automatisch einen Grund zur Neugenerierung dar.
+
+### Symphonic Epic Pop
+
+Eine besonders eindrucksvolle musikalische Interpretation entsteht durch die emotionale Steigerung des Sängers zu einem heroischen Höhepunkt, unterstützt durch einen Chor im Chorus.
+
+Ein außergewöhnlicher dramaturgischer Moment ist eine Generalpause von ungefähr 1,8 Sekunden im zweiten Chorus, unmittelbar vor der Textpassage:
+
+**LEGENDÄR GEMACHT.**
+
+Die zuvor aufgebaute musikalische Energie erzeugt eine Erwartung, die durch die plötzliche Stille verstärkt wird.
+
+Die Stille ist hier nicht die Abwesenheit musikalischer Gestaltung, sondern selbst ein Gestaltungsmittel.
+
+### Erkenntnis
+
+Musikalische Qualität entsteht nicht ausschließlich durch die korrekte Umsetzung einer Vorgabe.
+
+Sie kann gerade in den ungeplanten Besonderheiten einer individuellen Interpretation liegen.
+
+Diese Besonderheiten zu erkennen und zu bewahren, ist ein wesentlicher Teil der kreativen Regie.
+
+## 12. The Musical Worlds
+
+### Eigenständige Welten statt fest verbauter Übergänge
+
+Bei der Planung des interaktiven SVG-Ensembles entstand zunächst die Frage, wie benachbarte musikalische Hintergründe ineinander übergehen könnten.
+
+Denkbar waren vorbereitete diagonale Bildränder, transparente Übergänge oder eigens erzeugte Übergangsassets zwischen zwei Musikrichtungen.
+
+Diese Ansätze hätten jedoch Abhängigkeiten zwischen den einzelnen Hintergrundbildern erzeugt.
+
+Stattdessen wurde das Prinzip eigenständiger, vollständiger Hintergrundbilder entwickelt.
+
+Die sichtbare Geometrie, die Neigung der Begrenzungen und die Übergänge werden erst bei der Komposition durch SVG-Masken bestimmt.
+
+Dadurch bleiben die musikalischen Welten unabhängig voneinander produzierbar, austauschbar und erweiterbar.
+
+Bei der Fokussierung eines Kätzchens kann sich dessen sichtbare Welt vergrößern.
+
+> Jedes Kätzchen bringt seine eigene Welt mit. Wer ihm Aufmerksamkeit schenkt, lässt diese Welt wachsen.
+
+Die Interaktion erhält damit eine Bedeutung, die über eine gewöhnliche Vergrößerungsanimation hinausgeht.
+
+## 13. The Golden Seam
+
+### Ein gemeinsamer goldener Rahmen
+
+Als zukünftige gestalterische Erweiterung entstand die Idee einer leicht geneigten, organisch geschwungenen goldenen Begrenzung zwischen den musikalischen Welten.
+
+Diese Begrenzung könnte zugleich dekoratives Element und geometrische Grundlage der benachbarten SVG-Masken sein.
+
+Die sichtbare Ornamentik und die Bildbegrenzungen würden dadurch synchron bewegt.
+
+Der goldene Rahmen wäre kein Bestandteil der einzelnen Hintergrundbilder, sondern ein übergreifendes Element der gemeinsamen visuellen Identität.
+
+Die Idee befindet sich noch im konzeptionellen Stadium.
+
+> The musical worlds may differ. Every masterpiece deserves a golden frame.
+
+## 14. Emotional Coherence across Media
+
+### Die gegenseitige Bedeutungsverstärkung verschiedener Medien
+
+Eine übergreifende Erkenntnis aus der Arbeit an musikalischen Gesamtkunstwerken ist, dass unterschiedliche Ausdrucksmedien ihre Wirkung nicht lediglich addieren.
+
+Sie können gegenseitig ihre Bedeutung verändern.
+
+Wird vor dem Hören eines Songs eine Geschichte gelesen, entsteht beim Leser bereits eine innere Welt aus Vorstellungen, Beziehungen, Erwartungen und emotionalen Zusammenhängen.
+
+Die anschließende Musik trifft auf diesen vorbereiteten inneren Zustand.
+
+Eine Melodie, eine Gesangspassage oder eine einzelne Textzeile kann dadurch eine emotionale Bedeutung erhalten, die über ihre isolierte Wirkung hinausgeht.
+
+Auch die Interpretation desselben Songs aus mehreren Perspektiven kann dessen Bedeutung für den Hörer erweitern, ohne dass der Song selbst verändert werden muss.
+
+Die unterschiedlichen Medien besitzen dabei eigene Ausdrucksmöglichkeiten:
+
+| Medium | Gestalterischer Beitrag |
+|---|---|
+| Geschichte | Bedeutung und emotionaler Kontext |
+| Liedtext | Sprachliche Verdichtung |
+| Musik | Zeitliche Entwicklung der Emotion |
+| Gesang | Verkörperung einer emotionalen Perspektive |
+| Bild | Sichtbare Gestalt der inneren Welt |
+| Typografie | Individueller visueller Ausdruck |
+| Interaktion | Aktive Beteiligung des Betrachters |
+| Stille | Erwartung und Raum für inneres Erleben |
+
+Das Ziel besteht nicht darin, dieselbe Information möglichst häufig über verschiedene Kanäle zu wiederholen.
+
+Vielmehr sollen sich die Ausdrucksformen ergänzen und gegenseitig bereichern.
+
+> Each medium contributes its own expressive qualities to a shared emotional experience.
+
+Das Timesheet-Projekt dient als spielerisches Experimentierfeld für diese Form multimodaler Gestaltung.
+
+Sein emotionaler Anspruch muss nicht mit dem eines umfangreichen narrativen Gesamtkunstwerks vergleichbar sein.
+
+Auch Freude, Humor, Niedlichkeit und spielerisches Pathos sind eigenständige und wertvolle emotionale Erfahrungen.
+
+## 15. Interaction as Emotional Dramaturgy
+
+### Interaktion als Teil der Inszenierung
+
+Das geplante SVG-Ensemble eröffnet die Möglichkeit, nicht nur Bilder, sondern auch deren zeitliche Präsentation zu gestalten.
+
+Eine mögliche dramaturgische Abfolge besteht aus:
+
+1. Aufmerksamkeit für ein Kätzchen
+2. Visuelle Annäherung
+3. Entfaltung seiner musikalischen Welt
+4. Ausdruck von Begeisterung durch LET'S GO!
+5. Ein kurzer Moment der Erwartung
+6. Humorvolle Auflösung durch AGAIN?
+
+Die verschiedenen Musikrichtungen müssen dabei nicht dieselbe zeitliche Choreografie besitzen.
+
+Ein heroisches Kätzchen darf sich Zeit für seinen Auftritt nehmen. Eine euphorische Pop-Darstellerin darf beinahe aus ihrem Rahmen springen.
+
+Die Musikrichtung kann somit nicht nur das Aussehen, sondern auch das Verhalten einer visuellen Inszenierung bestimmen.
+
+Die konkrete technische und gestalterische Umsetzung bleibt Gegenstand zukünftiger Experimente.
+
+## 16. The Observer and the Creative Director
+
+### Die Bedeutung des unbefangenen Betrachtens
+
+Während der Produktion wechseln sich analytische und emotionale Betrachtungsweisen ab.
+
+Der Creative Director beurteilt Komposition, Anatomie, Konsistenz, Referenztreue und technische Eigenschaften.
+
+Der unbefangene Betrachter sieht möglicherweise einfach ein Kätzchen und denkt:
+
+*Ach, wie süüüüüß ist die denn!*
+
+Auch diese Reaktion ist ein wertvolles Ergebnis.
+
+Sie zeigt, dass die gestalterischen Entscheidungen eine unmittelbare emotionale Wirkung entfalten können, ohne dass der Betrachter ihre technischen Grundlagen kennen muss.
+
+Nicht jede Qualität eines Kunstwerks muss bewusst analysiert werden, um wirksam zu sein.
+
+Die technische Prüfung und das emotionale Erleben ergänzen einander. Keines von beiden ersetzt das andere.
+
+## 17. Technical Proportionality
+
+### Die Würde eines Kätzchens ist unabhängig von seiner Pixelanzahl
+
+Bei der Vorbereitung der modularen Assets für das SVG-Ensemble wurde die Unterscheidung zwischen Produktionsmaster und Publikationsversion zunehmend wichtig.
+
+Das WebP-Format ermöglicht auch bei transparenten Assets eine erhebliche Reduzierung der Dateigröße.
+
+Die benötigte Auflösung eines veröffentlichten Assets sollte sich an seiner tatsächlichen Bildschirmpräsenz und der maximal vorgesehenen Vergrößerung orientieren.
+
+Die Optimierung erfolgt deshalb sinnvollerweise auf Grundlage der späteren Bühnenkomposition.
+
+Aus dieser Erkenntnis entstand § 19 der FAQA Guidelines zur datentechnischen Verhältnismäßigkeit.
+
+Die Originale bleiben erhalten.
+
+Die Transparenz ist zu bewahren.
+
+Die Euphorie darf nicht wegkomprimiert werden.
+
+## 18. Seriousness as a Creative Device
+
+### Mit größtmöglicher Ernsthaftigkeit
+
+Ein wesentlicher Teil des Humors dieses Projekts entsteht aus dem Kontrast zwischen der Alltäglichkeit seiner Aufgabe und der Ernsthaftigkeit ihrer Inszenierung.
+
+Die monatliche Zeiterfassung wird mit den Ausdrucksmitteln epischer Musik, hochwertiger Bildproduktion, institutionalisierter Qualitätssicherung und dokumentierter Designrichtlinien behandelt.
+
+Die Entstehung der CATICONS, des Chief Feline Design Officer und der Feline Asset Quality Assurance ist Ausdruck dieses Prinzips.
+
+Der Humor muss nicht ständig erklärt werden.
+
+Er entsteht gerade dadurch, dass die fiktiven Institutionen ihre Aufgaben mit bemerkenswerter Konsequenz wahrnehmen.
+
+Gleichzeitig erfüllen die entstandenen Richtlinien tatsächliche gestalterische und technische Funktionen.
+
+Spielerische Ernsthaftigkeit und methodische Sorgfalt schließen sich nicht aus.
+
+## 19. An Ongoing Experiment
+
+Dieses Journal ist nicht abgeschlossen.
+
+Das Projekt entwickelt sich durch Experimente, Beobachtungen und die gemeinsame Reflexion ihrer Ergebnisse weiter.
+
+Offene Untersuchungsfelder sind unter anderem:
+
+- Genrespezifische visuelle Dramaturgie
+- Emotionale Wechselwirkungen zwischen Musik und Bild
+- Zeitliche Gestaltung interaktiver Szenen
+- Eigenständige typografische Ausdrucksformen
+- Modulare musikalische Welten
+- Der Golden Seam als gemeinsames Gestaltungselement
+- Die Balance zwischen kreativer Freiheit und gestalterischer Kontinuität
+- Die Übertragbarkeit der gewonnenen Erkenntnisse auf andere künstlerische Projekte
+
+Nicht jede Untersuchung benötigt ein erfolgreiches Ergebnis.
+
+Auch die Erkenntnis, dass eine Idee nicht funktioniert, ist ein Ergebnis.
+
+---
+
+*Das beste Timesheet ist ein Meisterwerk.*
+
+*Die Entwicklung des Meisterwerks ist ein Experiment.*
+
+*Das Experiment soll Freude bereiten.*
+
+**Mit größtmöglicher Ernsthaftigkeit.**
+
+**MIAU.**

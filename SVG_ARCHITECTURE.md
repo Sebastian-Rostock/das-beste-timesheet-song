@@ -60,3 +60,19 @@ Test neutral and focused states, boundary overlap, narrow and wide layouts, inse
 See [Visual Canon](prompts/VISUAL_CANON.md), [Production Guidelines](prompts/PRODUCTION_GUIDELINES.md) and [FAQA](prompts/FAQA_GUIDELINES.md).
 
 **Different cats. Different worlds. Same mission. MIAU.**
+
+## 9. Future Design Exploration — The Golden Seam
+
+An optional decorative boundary system may visually connect the individual musical worlds through a shared golden ornamental frame.
+
+- Slightly inclined, organically curved boundaries.
+- Warm champagne-gold tones with restrained ornamental highlights and sparkles.
+- A shared geometric path defining both adjacent image masks and the visible ornament.
+- Synchronized movement of masks and ornament during character focus.
+- Subtle, optional light animations.
+- Genre-independent visual identity.
+- No additional dependencies between individual background assets.
+
+The Golden Seam is a future design exploration, not a mandatory production requirement. Its implementation shall not require modifications to existing background master assets.
+
+*The musical worlds may differ. Every masterpiece deserves a golden frame.*
