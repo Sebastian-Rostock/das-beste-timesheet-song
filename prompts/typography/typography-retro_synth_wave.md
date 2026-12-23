@@ -20,9 +20,16 @@ Do not reproduce the entire album cover or include the character itself.
 
 Combine sophisticated 1980s synth-pop typography with contemporary K-pop glamour.
 
-Use expressive retro-futuristic lettering, elegant chrome-like highlights, iridescent magenta, violet and electric cyan accents, and restrained neon illumination.
+Use expressive retro-futuristic lettering, elegant chrome-like highlights, iridescent materials and restrained neon illumination.
 
-The lettering should feel energetic, nostalgic, playful and emotionally uplifting.
+Both expressions shall share a recognizable typographic identity while developing distinct emotional characteristics and dominant color palettes.
+
+- **LET'S GO!** — predominantly vibrant magenta, pink and violet, with electric cyan accents. Expansive, energetic and euphoric.
+- **AGAIN?** — predominantly electric cyan, ice-blue and deep indigo, with restrained magenta reflections. Hesitant, compressed and playfully reluctant.
+
+Create a harmonious visual relationship through shared materials, lettering characteristics and rendering style rather than identical coloration or emotional gestures.
+
+The two expressions should feel like different emotional moments within the same musical performance.
 
 ## Primary Expression — LET'S GO!
 
@@ -38,11 +45,21 @@ This is the visual equivalent of the soaring chorus.
 
 Exact text: "AGAIN?"
 
-Express affectionate surprise and playful resignation at the recurring monthly mission.
+Express affectionate surprise, humorous reluctance and playful resignation at the recurring monthly mission.
 
-Use a lighter, slightly more questioning typographic gesture.
+Preserve the retro-futuristic typographic identity of the primary expression while establishing a visibly distinct emotional and chromatic character.
 
-Preserve the visual relationship with the primary expression while allowing a distinct emotional character.
+- Electric cyan, soft ice-blue and deep indigo as dominant colors.
+- Restrained magenta reflections to maintain the visual relationship with LET'S GO!
+- Slightly crouched, vertically compressed lettering.
+- A subtly converging, hesitant typographic gesture.
+- Softer highlights and less triumphant illumination.
+
+The expression should appear as if the lettering itself were trying to avoid the next monthly timesheet.
+
+Convey affectionate embarrassment rather than fear, sadness or defeat.
+
+Preserve excellent legibility without excessive deformation.
 
 ## Technical Requirements
 
