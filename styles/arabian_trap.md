@@ -1,24 +1,42 @@
-## Arabian Trap
+# Arabian Trap
 
-#### Tracks & Workflow
-
-* [➜ Track 1 anhören](../audio/arabian_trap_1.mp3)
-* [➜ Track 2 anhören](../audio/arabian_trap_2.mp3)
-* [➜ ComfyUI-Workflow](../workflows/arabian_trap.json)
-
-#### Genre-Cover & Bild-Prompt
+*Die zweite veröffentlichte musikalische Dimension – zwischen goldener Pracht und treibendem Beat.*
 
 ![Cover – Arabian Trap](covers/arabian_trap.webp)
 
-```text
-SCENE: An extreme wide, high-angle shot from the high arches of a luxurious, ultra-modern Middle Eastern desert lounge overlooking a starlit oasis at night, camera positioned high and far back. Square 1:1 modern arabic pop single cover, photorealistic cinematic still, high-energy trap fusion aesthetic, shot on 35mm, crisp anamorphic horizontal golden flares, sharp contrast, fine film grain. Plush velvet seating areas, geometric marble floors, and glass-walled terraces overlooking sand dunes far below.
-A photorealistic small anthropomorphic kitten girl — petite and youthful, rounded fluffy kitten head with anatomically believable structure, large oversized ears with soft inner fur tufts catching the warm light, very soft plush short sand-colored fur — stands on top of a polished black marble balustrade in the lower left corner of the frame, the mirror-clear surface beneath her reflecting the ambient lights in sharp specular streaks. She wears a slick, high-energy modern streetwear outfit featuring an oversized silk bomber jacket with golden geometric embroidery, tech-wear straps, and modern gold jewelry charms attached to her collar, physically accurate fabric drape. Her body is seen in a three-quarter rear view from behind. Her head is turned back over her shoulder toward the camera in a charming three-quarter view, both large expressive eyes catching the light, mouth open in a charismatic, playful shouting cheer, whiskers fanned, a joyful squint. She is posed in pure euphoric excitement — mid-leap on tiptoes with a sharp, bouncy trap-dance energy, back arched, ears perked straight up, tail whipping upward in an energetic curl, a subtle shimmer of golden glitter particles caught in her fur by the motion. Her RIGHT arm is stretched fully vertical above her head, presenting a SMARTCARD heroically aloft in her paw like a rare key — an opulent matte-black card with intricate gold Maqam-pattern filigree and a blindingly bright amber-glowing electronic chip, casting hard practical light on her paw, forearm, jawline, and the surrounding night air. Her LEFT arm lags behind, bent at the elbow at half height, paw open.
-Palette: modern luxury pop — deep midnight indigo shadows, vibrant gold, rich amber, sand-warm horizon glow, sharp turquoise accents. Glowing holographic Arabic-inspired geometric light projections on the far palace walls spell out a three-step sequence, staggered in depth from near to far: "BUCHEN" largest and closest, "FREIGEBEN" mid-distance, "SICHERN" smallest and deepest toward the desert haze. Sharp, condensed geometric caps with subtle calligraphic lines.
-Mid-ground center-right: a beautifully crafted, modern electronic Oud instrument resting on a stand; its digital tuning display screen embedded in the wood clearly displays the numerals "7.8" in crisp, luminous gold vector characters.
-Typography composited cleanly over the image: large title "Das beste Timesheet" across the top, modern sharp serif with fine hairlines, ivory white with a rich gold outer glow. Below it, smaller subtitle "Masterpiece" in thin letterspaced caps. Bottom-right: a slightly tilted golden-seal style badge "LET'S GO!" in bold caps, and just beneath it, smaller and semi-transparent, "AGAIN?".
-Mood: charismatic, playful, high-energy desert luxury euphoria. Vibrant amber bloom, sharp modern contrast, polished high-gloss pop grade.
-```
+## Das Meisterwerk im goldenen Takt
+
+Die Smartcard leuchtet in Gold. Über der nächtlichen Stadt spannen sich Lichterbögen, während der nächste Beat einsetzt. Ziel: 7,8.
+
+Schnelle, hypnotische Darbuka- und Tabla-Rhythmen treffen auf treibende Trap-Drums, einen tiefen Subbass und eine eingängige, von arabischen Klangfarben und dem Maqam Hijaz geprägte Synthesizer-Melodie. Eine junge Männerstimme trägt den Song mit spielerischem Nachdruck; in Intro, Refrain und Bridge kommt eine zarte Frauenstimme hinzu. Der euphorische Pop-Hook verbindet beide musikalischen Welten.
+
+Das neue Cover greift diese Energie auf: ein jubelndes Kätzchen in einem violett-goldenen Bühnenkostüm, mit erhobener Smartcard und einladender Geste. Die Trommel am Bildrand verbindet die sichtbare Inszenierung mit dem hörbaren Rhythmus. Alltägliche Zeitbuchung, inszeniert als triumphaler Auftritt.
+
+## Musik & Songtext
+
+- <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> **[Track 1](../audio/arabian_trap_1.mp3)** · [Track 2](../audio/arabian_trap_2.mp3)
+- <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
+
+Die beiden veröffentlichten Varianten teilen dieselbe musikalische Identität und lassen den Song in unterschiedlichen melodischen und rhythmischen Ausprägungen erklingen.
+
+Kleine Abweichungen zwischen gesungenem und vorgesehenem Text können in den generierten Varianten vorkommen.
+
+## Produktion & Making-of
+
+- <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/arabian_trap.md)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/arabian_trap.md)
+- <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/arabian_trap.json)
+
+Arabian Trap war die zweite veröffentlichte musikalische Version. Nach Retro-Synth-Wave wurde auch diese Welt mit eigenen Figuren, Kostümen, Requisiten, Kulissen und typografischen Expressionen für die gemeinsame Bühne ausgearbeitet.
+
+## Hinter den Kulissen
+
+[<img src="../assets/costumes/arabian_trap.webp" width="260" alt="Das violett-goldene Arabian-Trap-Kostüm im Fundus">](../backstage/arabian_trap.md)
+
+Wie wird aus einer Smartcard eine goldene Trophäe? Was hat die Trommel mit der Musik zu tun? Und welches Schuhwerk verleiht einem Kätzchen die erforderliche Standfestigkeit im Beat?
+
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/arabian_trap.md)** – Figur, Kostüm, Requisiten, Bühnenbild, typografische Expressionen und die zugehörigen Bildprompts.
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)

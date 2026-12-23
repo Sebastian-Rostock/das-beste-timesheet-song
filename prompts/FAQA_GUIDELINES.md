@@ -314,11 +314,22 @@ Bei der technischen Prüfung sind transparente Bildbereiche, Textkodierung und Z
 
 Eine unsichtbare Abweichung ist nicht automatisch ein kritischer Mangel. Maßgeblich sind ihre Auswirkungen auf die vorgesehene Nutzung und die Verhältnismäßigkeit der Korrektur gemäß § 17.
 
-## Grundsatz der hinreichenden Miau-Qualität
+## § 23 – Grundsatz der hinreichenden Miau-Qualität
 
 Ein Asset gilt als freigabefähig, wenn es seine beabsichtigte Wirkung entfaltet, die wesentlichen gestalterischen Anforderungen erfüllt und keine offensichtlich störenden Fehler aufweist.
 
 Die bloße Existenz einer theoretischen Verbesserungsmöglichkeit begründet keine Pflicht zur Nachbearbeitung.
+
+## § 24 – Bewertung von Assets im Verwendungskontext
+
+Hintergrundbilder sollen sowohl eigenständig als auch
+innerhalb ihrer vorgesehenen Gesamtkomposition
+beurteilt werden.
+
+Stimmige Beleuchtung, glaubwürdiger Bodenkontakt,
+räumliche Tiefe, die visuelle Präsenz der Figur und
+die Lesbarkeit der Typografie haben Vorrang vor der
+spektakulären Wirkung des isoliert betrachteten Bildes.
 
 ---
 
