@@ -312,7 +312,7 @@ production-related laughter are explicitly encouraged.
 Occasional goosebumps do not require separate
 approval by Feline Art & Quality Assurance.
 
-## § 21 — Creative Direction and Render Prompt Preservation
+## 21. Creative Direction and Render Prompt Preservation
 
 Creative direction and executable render prompts
 represent distinct levels of asset specification.
@@ -329,6 +329,52 @@ Approved render prompts retain the canonical asset name.
 
 Historical assets are not required to provide
 retrospectively reconstructed production documents.
+
+## 22. Knowledge Continuity and Single Source of Truth
+
+The project repository preserves not only its creative
+outputs but also the knowledge required to continue
+their development.
+
+Documentation should enable both human collaborators
+and AI-assisted production systems to understand the
+established creative identity, production methods,
+technical architecture and relevant design decisions.
+
+- Maintain a single authoritative source for each rule,
+  convention and design principle.
+- Reference existing definitions rather than duplicating them.
+- Preserve creative intent alongside technical implementation.
+- Distinguish approved standards from experimental ideas.
+- Document meaningful decisions and their rationale.
+- Avoid relying on undocumented conversational context.
+
+A new collaborator should be able to continue production
+without having participated in the project's previous
+development sessions.
+
+Documentation is a means of preserving knowledge,
+enabling collaboration and maintaining creative continuity.
+
+## 23. Exploration Before Consolidation
+
+Early prototypes prioritize the validation of creative
+intent, functional behavior and user experience.
+
+Implementation details may remain provisional while
+the desired behavior is still being explored.
+
+Once the intended experience has been validated,
+the implementation should be consolidated through
+appropriate architectural review, refactoring,
+documentation and testing.
+
+Essential architectural constraints, security and
+data integrity must nevertheless be respected
+throughout development.
+
+The purpose of a prototype is to discover what
+should be built before perfecting how it is built.
 
 ---
 
