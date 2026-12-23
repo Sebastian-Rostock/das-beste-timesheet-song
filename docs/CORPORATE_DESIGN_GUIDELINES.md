@@ -294,6 +294,12 @@ Die Sprachwahl dient der Wissensvermittlung, nicht der Erzeugung zusätzlicher D
 
 Die Feline Language Compliance gilt unabhängig von der Muttersprache des jeweiligen Kätzchens.
 
+## § 21 – Die Welt jenseits der sichtbaren Bühne
+
+Eine musikalische Welt darf über ihren aktuell sichtbaren Ausschnitt hinaus ausgestaltet sein. Die Erweiterung ihres Wirkungsbereichs kann weitere Figuren, Requisiten und szenische Elemente sichtbar machen, ohne deren räumliche Position verändern zu müssen.
+
+Die zeitweilige Unsichtbarkeit einer Darstellerin stellt keine Einschränkung ihrer Existenzberechtigung dar.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*
