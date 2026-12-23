@@ -1,6 +1,6 @@
 # CATS — Feline Asset Quality Assurance
 
-## FAQA Guidelines v7.8
+## FAQA-Richtlinien v7.8
 
 *Richtlinien zur künstlerischen und technischen Abnahme katzenbezogener Produktionsmittel*
 

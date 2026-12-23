@@ -2,6 +2,8 @@
 
 Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente entwickelt. Sie übersetzen die musikalische Identität in eine eigenständige Bildidee. Banner-Assets, Kostüme und Requisiten werden bei Bedarf separat produziert und für die SVG-Bühne bzw. Backstage-Galerie wiederverwendet. Die freigegebenen Bilddateien liegen unter assets/, Albumcover und Thumbnails weiterhin unter styles/.
 
+Die Richtlinien und Manuals erklären den Ablauf auf Deutsch; die ausführbaren Prompt-Generatoren, genrebezogenen Bild- und Musikprompts sowie Render-Queries bleiben auf Englisch. Ein konkretes englisches Prompt-Feld kann unverändert aus einem Generator übernommen werden.
+
 ## Grundlagen
 
 | Dokument | Aufgabe |
@@ -11,8 +13,8 @@ Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente en
 | [FAQA-Richtlinien](FAQA_GUIDELINES.md) | Künstlerische und technische Qualitätssicherung mit größtmöglicher Ernsthaftigkeit |
 | [Cover Prompt Generator](COVER_PROMPT_GENERATOR.md) | Musikalische Style-Tags in einen eigenständigen Bildprompt übersetzen |
 | [Cover-Template](COVER_TEMPLATE.md) | Optionale Struktur für den neuen Cover-Prompt |
-| [Asset Review Template](ASSET_REVIEW_TEMPLATE.md) | Abnahme und Dokumentation der jeweiligen Produktionsstufe |
-| [SVG Architecture](../ensemble/SVG_ARCHITECTURE.md) | Modulare Bühne, Stilgrenzen, Fokus und Interaktion |
+| [Asset-Prüfprotokoll](ASSET_REVIEW_TEMPLATE.md) | Abnahme und Dokumentation der jeweiligen Produktionsstufe |
+| [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) | Modulare Bühne, Stilgrenzen, Fokus und Interaktion |
 
 ## Der Produktionsprozess
 

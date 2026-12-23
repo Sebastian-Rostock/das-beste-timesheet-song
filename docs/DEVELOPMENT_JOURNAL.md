@@ -1,4 +1,4 @@
-# Development Journal
+# Entwicklungsjournal
 ## Das beste Timesheet – 7,8
 
 *Ein Entwicklungsjournal über generative Kunst, musikalische Interpretation, emotionale Dramaturgie und die erstaunlichen Möglichkeiten der monatlichen Zeiterfassung.*
@@ -17,9 +17,7 @@ Erkenntnisse dürfen sich weiterentwickeln. Frühere Überzeugungen dürfen durc
 
 Das Projekt ist zugleich Kunstwerk, Spielwiese und experimentelles Lernfeld für multimodale Gestaltung.
 
-## 2. From Keywords to Creative Direction
-
-### Von Stichworten zur kreativen Regie
+## 2. Von Stichworten zur kreativen Regie
 
 Die ursprüngliche Bildgenerierung basierte auf vergleichsweise einfachen Prompts, die Motivbeschreibungen mit musikalischen Style-Tags kombinierten.
 
@@ -39,9 +37,7 @@ Innerhalb dieses Rahmens darf das generative Modell eigenständige künstlerisch
 
 Die Qualität entsteht nicht ausschließlich durch präzisere Anweisungen, sondern auch durch bewusst eingeräumte Interpretationsfreiheit.
 
-## 3. Emotional Fidelity over Visual Fidelity
-
-### Emotionale statt ausschließlich visueller Übereinstimmung
+## 3. Emotionale statt ausschließlich visueller Übereinstimmung
 
 Ein Bild muss nicht jedes Detail einer ursprünglichen Vorstellung reproduzieren, um deren emotionale Identität zu bewahren.
 
@@ -57,9 +53,7 @@ Ein Cover darf eine unerwartete Pose, eine andere Komposition oder neue gestalte
 
 Emotionale Übereinstimmung ist keine Rechtfertigung für beliebige Abweichungen. Sie ist jedoch ein wesentliches Auswahlkriterium, wenn mehrere künstlerisch überzeugende Ergebnisse vorliegen.
 
-## 4. A Shared Canon, Individual Characters
-
-### Nicht das Kätzchen ist die Konstante, sondern die Mission
+## 4. Nicht das Kätzchen ist die Konstante, sondern die Mission
 
 Im Verlauf der Cover-Produktion entstand die Erkenntnis, dass die verschiedenen Darstellerinnen und Darsteller nicht als dieselbe Figur verstanden werden müssen.
 
@@ -77,9 +71,7 @@ Die Kostüme können weitergegeben werden. Die Mission bleibt bestehen. Der Triu
 
 Diese Entscheidung ermöglicht gestalterische Vielfalt, ohne die Zusammengehörigkeit des Projekts aufzugeben.
 
-## 5. Reference Contamination
-
-### Referenzen sind nicht neutral
+## 5. Referenzen sind nicht neutral
 
 Bei der iterativen Bildgenerierung zeigte sich, dass unerwünschte Eigenschaften eines Bildes durch dessen erneute Verwendung als Referenz erhalten bleiben oder sogar verstärkt werden können.
 
@@ -100,9 +92,7 @@ Daraus entstand eine bewusstere Referenzhygiene:
 
 Die Entscheidung für eine Referenz ist bereits eine kreative Entscheidung.
 
-## 6. The Evolution of the Visual Canon
-
-### Gemeinsame Bildsprache ohne gestalterische Gleichförmigkeit
+## 6. Gemeinsame Bildsprache ohne gestalterische Gleichförmigkeit
 
 Als gemeinsame visuelle Grundlage etablierte sich **Semi-realistic cinematic CGI**.
 
@@ -116,9 +106,7 @@ Ein verträumtes Electropop-Kätzchen darf anders aussehen als ein heroischer Da
 
 Ein gemeinsamer Kanon bedeutet keine standardisierte Emotionalität.
 
-## 7. From Cover Art to Modular Production
-
-### Vom fertigen Bild zur komponierbaren Bühne
+## 7. Vom fertigen Bild zur komponierbaren Bühne
 
 Die Cover-Artworks entwickelten sich von eigenständigen Illustrationen zu Ausgangspunkten einer modularen Produktion.
 
@@ -138,9 +126,7 @@ Diese Unterscheidung führte zur Trennung zwischen Creative Production und Modul
 
 Die modulare Produktion eröffnet Möglichkeiten, die ein einzelnes fertiges Bild nicht besitzt: Bewegung, Interaktion, unterschiedliche Kompositionen und eine eigenständige visuelle Dramaturgie.
 
-## 8. The Retro Synth Wave Pilot
-
-### Ein erstes vollständiges Produktionsexperiment
+## 8. Ein erstes vollständiges Produktionsexperiment
 
 Für Retro Synth Wave wurden zwei unabhängig entwickelte Cover-Prompts mit jeweils zwei Renderings erprobt.
 
@@ -156,9 +142,7 @@ Die Kostümproduktion zeigte wiederum, dass verschiedene Renderings unterschiedl
 
 Die Auswahlentscheidungen des Piloten machten deutlich, dass die emotionale Gesamtwirkung häufig wichtiger ist als die isolierte Optimierung einzelner Details.
 
-## 9. The Principle of Sufficient Miau Quality
-
-### Der Grundsatz der hinreichenden Miau-Qualität
+## 9. Der Grundsatz der hinreichenden Miau-Qualität
 
 Generative Produktion ermöglicht eine nahezu unbegrenzte Anzahl weiterer Varianten.
 
@@ -180,9 +164,7 @@ Das Projekt soll Freude bereiten. Die Qualitätssicherung dient diesem Ziel und 
 
 Auch die FAQA unterliegt dem Grundsatz der Verhältnismäßigkeit.
 
-## 10. From Typography to Visual Voice
-
-### Typografie als Stimme
+## 10. Typografie als Stimme
 
 Ursprünglich war die Typografie vor allem als grafisches Informations- und Gestaltungselement vorgesehen.
 
@@ -208,9 +190,7 @@ Damit wurde deutlich, dass selbst unbewegte Schrift eine erkennbare Körpersprac
 
 > Typography is not merely textual information. It is the visual voice of each musical interpretation.
 
-## 11. Musical Selection and Individual Interpretation
-
-### Musikalische Freigabe nach emotionaler Wirkung
+## 11. Musikalische Freigabe nach emotionaler Wirkung
 
 Für die verschiedenen Musikrichtungen existieren mehrere unabhängig generierte Tracks.
 
@@ -248,9 +228,7 @@ Sie kann gerade in den ungeplanten Besonderheiten einer individuellen Interpreta
 
 Diese Besonderheiten zu erkennen und zu bewahren, ist ein wesentlicher Teil der kreativen Regie.
 
-## 12. The Musical Worlds
-
-### Eigenständige Welten statt fest verbauter Übergänge
+## 12. Eigenständige Welten statt fest verbauter Übergänge
 
 Bei der Planung des interaktiven SVG-Ensembles entstand zunächst die Frage, wie benachbarte musikalische Hintergründe ineinander übergehen könnten.
 
@@ -270,9 +248,7 @@ Bei der Fokussierung eines Kätzchens kann sich dessen sichtbare Welt vergröße
 
 Die Interaktion erhält damit eine Bedeutung, die über eine gewöhnliche Vergrößerungsanimation hinausgeht.
 
-## 13. The Golden Seam
-
-### Ein gemeinsamer goldener Rahmen
+## 13. Ein gemeinsamer goldener Rahmen
 
 Als zukünftige gestalterische Erweiterung entstand die Idee einer leicht geneigten, organisch geschwungenen goldenen Begrenzung zwischen den musikalischen Welten.
 
@@ -286,9 +262,7 @@ Die Idee befindet sich noch im konzeptionellen Stadium.
 
 > The musical worlds may differ. Every masterpiece deserves a golden frame.
 
-## 14. Emotional Coherence across Media
-
-### Die gegenseitige Bedeutungsverstärkung verschiedener Medien
+## 14. Die gegenseitige Bedeutungsverstärkung verschiedener Medien
 
 Eine übergreifende Erkenntnis aus der Arbeit an musikalischen Gesamtkunstwerken ist, dass unterschiedliche Ausdrucksmedien ihre Wirkung nicht lediglich addieren.
 
@@ -327,9 +301,7 @@ Sein emotionaler Anspruch muss nicht mit dem eines umfangreichen narrativen Gesa
 
 Auch Freude, Humor, Niedlichkeit und spielerisches Pathos sind eigenständige und wertvolle emotionale Erfahrungen.
 
-## 15. Interaction as Emotional Dramaturgy
-
-### Interaktion als Teil der Inszenierung
+## 15. Interaktion als Teil der Inszenierung
 
 Das geplante SVG-Ensemble eröffnet die Möglichkeit, nicht nur Bilder, sondern auch deren zeitliche Präsentation zu gestalten.
 
@@ -350,9 +322,7 @@ Die Musikrichtung kann somit nicht nur das Aussehen, sondern auch das Verhalten 
 
 Die konkrete technische und gestalterische Umsetzung bleibt Gegenstand zukünftiger Experimente.
 
-## 16. The Observer and the Creative Director
-
-### Die Bedeutung des unbefangenen Betrachtens
+## 16. Die Bedeutung des unbefangenen Betrachtens
 
 Während der Produktion wechseln sich analytische und emotionale Betrachtungsweisen ab.
 
@@ -370,9 +340,7 @@ Nicht jede Qualität eines Kunstwerks muss bewusst analysiert werden, um wirksam
 
 Die technische Prüfung und das emotionale Erleben ergänzen einander. Keines von beiden ersetzt das andere.
 
-## 17. Technical Proportionality
-
-### Die Würde eines Kätzchens ist unabhängig von seiner Pixelanzahl
+## 17. Die Würde eines Kätzchens ist unabhängig von seiner Pixelanzahl
 
 Bei der Vorbereitung der modularen Assets für das SVG-Ensemble wurde die Unterscheidung zwischen Produktionsmaster und Publikationsversion zunehmend wichtig.
 
@@ -390,9 +358,7 @@ Die Transparenz ist zu bewahren.
 
 Die Euphorie darf nicht wegkomprimiert werden.
 
-## 18. Seriousness as a Creative Device
-
-### Mit größtmöglicher Ernsthaftigkeit
+## 18. Mit größtmöglicher Ernsthaftigkeit
 
 Ein wesentlicher Teil des Humors dieses Projekts entsteht aus dem Kontrast zwischen der Alltäglichkeit seiner Aufgabe und der Ernsthaftigkeit ihrer Inszenierung.
 
@@ -408,7 +374,7 @@ Gleichzeitig erfüllen die entstandenen Richtlinien tatsächliche gestalterische
 
 Spielerische Ernsthaftigkeit und methodische Sorgfalt schließen sich nicht aus.
 
-## 19. An Ongoing Experiment
+## 19. Ein fortlaufendes Experiment
 
 Dieses Journal ist nicht abgeschlossen.
 
@@ -456,6 +422,48 @@ und treffende Formulierung:
 Nicht jeder Mehrwert eines Projekts muss von Anfang an
 beabsichtigt gewesen sein. Manchmal ist gerade der Weg
 dorthin die wertvollste Entdeckung.
+
+## 21. Kontrast und Bewegung als Ausdruckskanäle
+
+Beim Zusammenspiel von Retro Synth Wave und Arabian Trap
+wurde deutlich, dass die Wirkung eines Assets nicht allein
+von seiner Gestaltung abhängt. Ein dunkler violetter Schriftzug
+kann vor einer ebenso dunklen Umgebung einen hellen Lichtsaum
+benötigen, während ein goldener Schriftzug durch einen dunklen
+Kontrastschatten besser lesbar wird.
+
+In Prototyp 04.1 wurden die Effekte deshalb getrennt pro
+Figur und Schriftzug geführt. Der gemeinsame Standortbezug
+von Figur und Boden, die Geometrie und das Timing blieben
+erhalten. Die statischen Ansichten und Geometrietests bestätigten
+die technische Umsetzung; die Wirkung der Animation im Browser
+ist weiter zu beurteilen.
+
+Damit stellte sich eine weitere Frage: Warum sollten sich
+musikalische Welten nicht auch in ihrem Bewegungsverhalten
+unterscheiden? Ein Deutschpunk-Auftritt könnte kürzer und
+impulsiver inszeniert werden als eine verträumte Musikwelt.
+
+Die entstehende Bühnenarchitektur soll solche Unterschiede
+durch Konfiguration ermöglichen. Die konkreten Parameter
+bleiben zunächst Gegenstand der Erkundung.
+
+Jeder wahrnehmbare Kanal und jede Interaktion tragen dazu
+bei, was im Menschen beim Lesen, Hören und Sehen ankommt.
+
+## 22. Sprache als Zugang zum gemeinsamen Wissen
+
+Die Dokumentation entwickelte sich zunächst in einer Mischung
+aus Deutsch und Englisch. Im Gespräch entstand die Entscheidung,
+für Menschen bestimmte Dokumente grundsätzlich auf Deutsch zu
+führen, ohne die bereits bewährten englischen Musik- und
+Bildprompts oder technischen Bezeichner zu verändern.
+
+Dabei geht es nicht um eine zusätzliche Übersetzungsbürokratie,
+sondern um Verständlichkeit und Wissenskontinuität. Auch
+Kolleginnen und Kollegen sollen die Erkenntnisse ohne
+vermeidbare sprachliche Hürden nachvollziehen und auf ihre
+eigenen Projekte übertragen können.
 
 ---
 

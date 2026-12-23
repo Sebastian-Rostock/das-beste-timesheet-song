@@ -11,63 +11,63 @@
 - 7,8 ist die Zahl des Triumphs; in deutschen Titeln und Texten mit Komma. Das historische digitale Retro-LED-Display darf bewusst 7.8 zeigen.
 - Das augenzwinkernde Pathos ist liebevolle Selbstmotivation, kein Spott über Beschäftigte oder Verwaltung.
 
-## Core Visual Style — Semi-realistic cinematic CGI
+## Gemeinsame Bildsprache — Semi-realistic cinematic CGI
 
-The CATS universe features appealing, individually designed anthropomorphic feline protagonists. The shared visual language combines the emotional expressiveness of cinematic animated characters with believable fur, textiles, materials and lighting.
+Das CATS-Universum zeigt ansprechende, individuell gestaltete anthropomorphe Katzenfiguren. Die gemeinsame Bildsprache verbindet die emotionale Ausdruckskraft filmischer Animationsfiguren mit glaubwürdigem Fell, Textilien, Materialien und Licht.
 
-Characters are intentionally stylized rather than strictly photorealistic.
+Figuren sind bewusst stilisiert statt streng fotorealistisch.
 
-- Slightly oversized heads and expressive feline ears.
-- Soft, appealing facial geometry and gently stylized muzzles.
-- Large, naturally expressive eyes when visible.
-- Soft, detailed fur with believable shading and species-appropriate anatomy adapted to upright character movement.
-- Cinematic depth, physically believable materials and expressive but role-appropriate body language.
+- Leicht vergrößerte Köpfe und ausdrucksstarke Katzenohren.
+- Weiche, ansprechende Gesichtsformen und sanft stilisierte Schnauzen.
+- Große, natürlich ausdrucksstarke Augen, wenn sie sichtbar sind.
+- Weiches, detailliertes Fell mit glaubwürdiger Schattierung und artgerechter, an die aufrechte Figurenbewegung angepasster Anatomie.
+- Filmische Tiefe, physikalisch glaubwürdige Materialien und ausdrucksstarke, rollengerechte Körpersprache.
 
-Avoid literal animal photography, hyperrealistic or uncanny feline faces, an excessive emphasis on teeth or individual fur strands, and the impression of real animals dressed in human clothing. Also avoid overly simplified cartoons, plastic toy aesthetics and extreme caricature.
+Wörtliche Tierfotografie, hyperrealistische oder befremdliche Katzengesichter, übermäßige Betonung von Zähnen oder einzelnen Fellhaaren sowie den Eindruck echter Tiere in menschlicher Kleidung vermeiden. Ebenso übermäßig vereinfachte Cartoons, Plastikspielzeugästhetik und extreme Karikaturen vermeiden.
 
-The degree of stylization is determined by the musical world. Realistic material rendering does not require strictly photorealistic character anatomy.
+Der Grad der Stilisierung wird von der Musikwelt bestimmt. Realistische Materialdarstellung erfordert keine streng fotorealistische Figurenanatomie.
 
 ## Die Variablen
 
 Die Kätzchen sind individuelle anthropomorphe Filmfiguren mit glaubwürdiger, bewusst stilisierter Anatomie, weichem Fell und Kostümen, die der jeweiligen musikalischen Welt entsprechen. Individuelle Gesten, Temperamente und Perspektiven sind ausdrücklich erwünscht. Ein erhobenes Smartcard-Motiv ist ein ikonisches Leitmotiv, kein Pflichtbild. Die Emotion kann sich ebenso durch Körperhaltung, Silhouette und Atmosphäre ausdrücken; eine sichtbare Mimik ist nicht erforderlich.
 
-## Feline Eyes & Expression
+## Katzenaugen und Ausdruck
 
-- Natural, softly colored feline irises.
-- Friendly, warm and approachable gaze.
-- Naturally rounded, moderately dilated pupils.
-- Soft, realistic catchlights.
-- No glowing, fluorescent or metallic irises.
-- No intimidating or predatory stare.
-- Individual eye color is defined in the respective character specification once the character is established. During exploratory cover production, eye color may be chosen freely within these guidelines.
-- These requirements apply when the eyes are visible. Do not turn a character toward the viewer merely to display its eyes or facial expression.
+- Natürliche, sanft gefärbte Katzeniriden.
+- Freundlicher, warmer und zugänglicher Blick.
+- Natürlich gerundete, mäßig geweitete Pupillen.
+- Weiche, realistische Lichtreflexe in den Augen.
+- Keine leuchtenden, fluoreszierenden oder metallischen Iriden.
+- Kein einschüchternder oder raubtierhafter Blick.
+- Die individuelle Augenfarbe wird nach Festlegung der jeweiligen Figur in deren Spezifikation definiert. Bei der explorativen Cover-Produktion darf sie innerhalb dieser Richtlinien frei gewählt werden.
+- Diese Anforderungen gelten bei sichtbaren Augen. Eine Figur nicht allein zur Darstellung ihrer Augen oder Mimik dem Betrachter zuwenden.
 
-## Musical Style & Artistic Freedom
+## Musikrichtung und künstlerische Freiheit
 
-Semi-realistic cinematic CGI constitutes the shared visual foundation of the CATS universe, not a rigid rendering preset.
+Semi-realistic cinematic CGI bildet das gemeinsame visuelle Fundament des CATS-Universums, keine starre Rendering-Voreinstellung.
 
-Each musical style may develop its own distinctive artistic treatment, including variations in:
+Jede Musikrichtung darf eine unverwechselbare künstlerische Behandlung entwickeln, einschließlich Varianten bei:
 
-- Degree of character stylization.
-- Fur softness and grooming.
-- Color palette and saturation.
-- Lighting and atmospheric effects.
-- Material representation.
-- Film grain and photographic treatment.
-- Painterly and watercolor-like qualities.
-- Environmental realism and abstraction.
+- Grad der Figurenstilisierung.
+- Weichheit und Gestaltung des Fells.
+- Farbpalette und Sättigung.
+- Beleuchtung und atmosphärischen Effekten.
+- Materialdarstellung.
+- Filmkorn und fotografischer Anmutung.
+- Malerischen und aquarellartigen Eigenschaften.
+- Realismus und Abstraktion der Umgebung.
 
-The visual treatment should reflect the emotional and musical identity of the respective composition.
+Die visuelle Behandlung soll die emotionale und musikalische Identität der jeweiligen Komposition widerspiegeln.
 
-Dreamlike musical styles may employ soft pastel palettes, diffuse lighting, exceptionally fluffy characters and painterly backgrounds.
+Verträumte Musikrichtungen dürfen sanfte Pastellpaletten, diffuses Licht, besonders flauschige Figuren und malerische Hintergründe verwenden.
 
-Other styles may favor gritty cinematic realism, dramatic silhouettes, analog film aesthetics or highly expressive character designs.
+Andere Stile dürfen rauen filmischen Realismus, dramatische Silhouetten, analoge Filmästhetik oder besonders expressive Figurengestaltung bevorzugen.
 
-Preserve the emotional identity of each musical style, not the literal composition or appearance of historical artwork. Historical covers may be consulted for project history where appropriate; new cover prompts must be capable of independent generation without them. Derive weather, lighting, clothing, architecture and other visual features from the current musical style. Do not inherit unrelated genre-specific traits.
+Die emotionale Identität jeder Musikrichtung bewahren, nicht die wörtliche Komposition oder Erscheinung historischer Bildkunst. Historische Cover können gegebenenfalls für die Projektgeschichte herangezogen werden; neue Cover-Prompts müssen eine unabhängige Erzeugung ohne diese ermöglichen. Wetter, Licht, Kleidung, Architektur und andere visuelle Merkmale aus der aktuellen Musikrichtung ableiten. Keine genretypischen Merkmale unbeteiligter Stile übernehmen.
 
-Visual consistency shall not be achieved at the expense of artistic diversity.
+Visuelle Konsistenz darf nicht zulasten künstlerischer Vielfalt gehen.
 
-The CATS universe is a shared cinematic universe, not a uniform rendering preset.
+Das CATS-Universum ist ein gemeinsames filmisches Universum, keine einheitliche Rendering-Voreinstellung.
 
 ## Cover und modulare Assets
 
@@ -81,36 +81,36 @@ Komplette 1:1-Cover sind eigenständige, filmisch beleuchtete Kunstwerke inklusi
 
 Die freie Cover-Produktion (Phase A) beginnt mit den musikalischen Style-Tags und einem eigenständigen Prompt, ohne historische Bildreferenzen. Erst ein neu ausgewählter und ausdrücklich als Referenz freigegebener Cover-Master begründet die verbindliche Designkontinuität für die zugehörigen modularen Assets (Phase B). Referenzen gelten nur für die Merkmale, für die sie ausdrücklich freigegeben sind.
 
-## Musical Worlds & Typographic Voices
+## Musikalische Welten und typografische Stimmen
 
-Every kitten brings its own world. Attention makes that world grow.
+Jedes Kätzchen bringt seine eigene Welt mit. Aufmerksamkeit lässt diese Welt wachsen.
 
 Die musikalischen Welten behalten ihre individuelle Atmosphäre auch innerhalb einer gemeinsamen Bühne. Aufmerksamkeit darf der jeweiligen Welt mehr Raum geben, ohne die anderen musikalischen Identitäten aufzulösen.
 
-Typography is not merely textual information. It is the visual voice of each musical interpretation.
+Typografie ist nicht nur Textinformation. Sie ist die visuelle Stimme jeder musikalischen Interpretation.
 
 LET'S GO! vermittelt den individuellen Triumph; AGAIN? kann als zeitlich nachgelagerte, augenzwinkernde Erkenntnis der wiederkehrenden Mission erscheinen. Beide Expressionen dürfen dieselbe gestalterische DNA mit unterschiedlicher emotionaler Körpersprache verbinden. Der Genre-Name ist kein verpflichtender sichtbarer Schriftzug: Das Gefühl steht im Vordergrund.
 
-Die technische Umsetzung ist in der [SVG Architecture](../SVG_ARCHITECTURE.md) beschrieben.
+Die technische Umsetzung ist in der [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) beschrieben.
 
-## Emotional Fidelity over Visual Fidelity
+## Emotionale vor wörtlich visueller Übereinstimmung
 
-The primary objective of CATS artwork is to communicate the emotional identity of the music and the narrative spirit of the project.
+Primäres Ziel der CATS-Bildkunst ist es, die emotionale Identität der Musik und den erzählerischen Geist des Projekts zu vermitteln.
 
-Historical artwork represents previous artistic interpretations rather than immutable visual specifications.
+Historische Bildkunst repräsentiert frühere künstlerische Interpretationen statt unveränderlicher visueller Spezifikationen.
 
-New cover artwork may freely reinterpret composition, environment, character design, wardrobe details and cinematic treatment, provided that the musical identity and narrative spirit are preserved. Once a cover has been approved, related modular assets preserve its approved character, costume and prop design; their pose and composition may be adapted to their purpose.
+Neue Cover dürfen Komposition, Umgebung, Figurenentwurf, Kostümdetails und filmische Behandlung frei neu interpretieren, sofern die musikalische Identität und der erzählerische Geist erhalten bleiben. Nach Freigabe eines Covers wahren die zugehörigen modularen Assets dessen freigegebene Figuren-, Kostüm- und Requisitengestaltung; Pose und Komposition dürfen ihrem jeweiligen Zweck angepasst werden.
 
-Prioritize:
+Vorrang haben:
 
-- Emotional resonance over literal visual reproduction.
-- Atmosphere over unnecessary detail.
-- Character appeal over anatomical perfectionism.
-- Artistic coherence over rigid standardization.
-- Creative vitality over excessive refinement.
+- Emotionale Resonanz vor wörtlicher visueller Reproduktion.
+- Atmosphäre vor unnötigen Details.
+- Attraktivität der Figur vor anatomischem Perfektionismus.
+- Künstlerische Kohärenz vor starrer Standardisierung.
+- Kreative Lebendigkeit vor übermäßiger Verfeinerung.
 
-An artwork does not need to be technically flawless to be artistically successful. Genuine production defects, such as missing required transparency or incorrect mandatory text, still need to be addressed when they affect the intended use.
+Ein Kunstwerk muss nicht technisch makellos sein, um künstlerisch erfolgreich zu sein. Tatsächliche Produktionsmängel, etwa fehlende erforderliche Transparenz oder falscher verbindlicher Text, sind weiterhin zu beheben, wenn sie den beabsichtigten Einsatz beeinträchtigen.
 
-The viewer should feel the music before examining the image.
+Der Betrachter soll die Musik fühlen, bevor er das Bild im Detail untersucht.
 
 [Prompt-Übersicht](README.md) · [Produktionsrichtlinien](PRODUCTION_GUIDELINES.md) · [FAQA](FAQA_GUIDELINES.md)

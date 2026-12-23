@@ -1,10 +1,10 @@
-# CATS – Background Manual v7.8
+# CATS – Handbuch für Bühnenhintergründe v7.8
 
-*Phase B — Modular Musical Worlds*
+*Phase B — Modulare musikalische Welten*
 
-Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Manual steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
+Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Handbuch steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
 
-Grundlagen: [Visual Canon](../VISUAL_CANON.md) · [Production Guidelines](../PRODUCTION_GUIDELINES.md) · [FAQA Guidelines](../FAQA_GUIDELINES.md).
+Grundlagen: [Visueller Kanon](../VISUAL_CANON.md) · [Produktionsrichtlinien](../PRODUCTION_GUIDELINES.md) · [FAQA-Richtlinien](../FAQA_GUIDELINES.md).
 
 ## 1. Text-Chat – Bildprompt entwickeln
 
@@ -36,10 +36,10 @@ Den Inhalt von [`prompts/render-queries/backgrounds.txt`](../render-queries/back
 
 - Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
 - Freie Standfläche, Perspektive, Licht, Horizont und seitliche Reserven für die Expansion prüfen. Keine künstliche Alphakante, kein Rahmen.
-- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset Review Template](../ASSET_REVIEW_TEMPLATE.md) verwenden.
+- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset-Prüfprotokoll](../ASSET_REVIEW_TEMPLATE.md) verwenden.
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
 - Die optimierte, freigegebene WebP-Datei unter `assets/backgrounds/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
 
-Die Weltbegrenzung und gegebenenfalls das Goldornament werden später im SVG erzeugt. Bildformat, Kamera- und Bodenanker sowie Textpositionen werden je Genre erst bei der Komposition in `ensemble/` festgelegt (siehe [SVG Architecture](../../ensemble/SVG_ARCHITECTURE.md)).
+Die Weltbegrenzung und gegebenenfalls das Goldornament werden später im SVG erzeugt. Bildformat, Kamera- und Bodenanker sowie Textpositionen werden je Genre erst bei der Komposition in `ensemble/` festgelegt (siehe [SVG-Architektur](../../ensemble/SVG_ARCHITECTURE.md)).
 
 **MIAU.**

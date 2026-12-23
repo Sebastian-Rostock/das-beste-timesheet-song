@@ -1,100 +1,100 @@
-# FAQA — Asset Review Protocol
+# FAQA — Asset-Prüfprotokoll
 
-| Information | Value |
+| Information | Angabe |
 |---|---|
 | Asset | |
-| Musical style | |
-| Asset type | |
-| Production phase | A — Creative cover / B — Modular asset |
-| Intended use | |
-| Asset version | |
-| Prompt version | |
-| Reference assets & scope | None / approved references with their purpose |
-| Source / provenance & usage status | |
-| Generation context (model/version if known) | |
-| Review date | |
-| Reviewer | |
+| Musikrichtung | |
+| Asset-Kategorie | |
+| Produktionsphase | A — Kreatives Cover / B — Modulares Asset |
+| Vorgesehene Verwendung | |
+| Asset-Version | |
+| Prompt-Version | |
+| Referenzassets und Geltungsbereich | Keine / freigegebene Referenzen mit ihrem Zweck |
+| Quelle / Herkunft und Nutzungsstatus | |
+| Erzeugungskontext (Modell/Version, sofern bekannt) | |
+| Prüfdatum | |
+| Prüfende Person | |
 | Status | DRAFT |
 
-For each criterion, record PASS, FAIL, N/A or PENDING (e.g. annotate the checkbox line). Check completed applicable criteria only. In Phase A, continuity with historical covers is not required. In Phase B, approved design continuity and technical fitness for use are required.
+Für jedes Kriterium PASS (bestanden), FAIL (nicht bestanden), N/A (nicht anwendbar) oder PENDING (ausstehend) dokumentieren, z. B. als Ergänzung zur Checkbox. Nur abgeschlossene anwendbare Kriterien abhaken. In Phase A ist keine Kontinuität zu historischen Covern erforderlich. In Phase B sind die freigegebene Gestaltungskontinuität und die technische Eignung für den Verwendungszweck erforderlich.
 
-## Artistic Review
+## Künstlerische Prüfung
 
-- [ ] Emotional resonance and musical identity (primary artistic criterion for covers)
-- [ ] Shared visual and narrative identity
-- [ ] Approved visual direction or intentional new interpretation
-- [ ] Correct camera perspective
-- [ ] Correct pose and gaze direction
-- [ ] Consistent character identity
-- [ ] Natural and appropriate eye appearance
-- [ ] Wardrobe continuity
-- [ ] Prop continuity
-- [ ] Correct typography
+- [ ] Emotionale Resonanz und musikalische Identität (primäres künstlerisches Kriterium für Cover)
+- [ ] Gemeinsame visuelle und erzählerische Identität
+- [ ] Freigegebene visuelle Richtung oder beabsichtigte Neuinterpretation
+- [ ] Korrekte Kameraperspektive
+- [ ] Korrekte Pose und Blickrichtung
+- [ ] Konsistente Figurenidentität
+- [ ] Natürliche und angemessene Augenerscheinung
+- [ ] Kostümkontinuität
+- [ ] Requisitenkontinuität
+- [ ] Korrekte Typografie
 
-## Anatomical Review
+## Anatomische Prüfung
 
-- [ ] Correct anatomy
-- [ ] Correct number of visible limbs
-- [ ] Plausible paws and grip
-- [ ] Intact tail
-- [ ] Intact ears
-- [ ] Complete silhouette where required
+- [ ] Korrekte Anatomie
+- [ ] Korrekte Anzahl sichtbarer Gliedmaßen
+- [ ] Plausible Pfoten und Griffhaltung
+- [ ] Intakter Schwanz
+- [ ] Intakte Ohren
+- [ ] Vollständige Silhouette, sofern erforderlich
 
-## Technical Review
+## Technische Prüfung
 
-- [ ] Appropriate resolution
-- [ ] Appropriate image sharpness
-- [ ] No disturbing generation artifacts
-- [ ] Correct file format
-- [ ] Genuine alpha channel where required
-- [ ] Clean transparency boundaries
-- [ ] Compatible lighting and perspective
-- [ ] Unmodified master preserved
+- [ ] Angemessene Auflösung
+- [ ] Angemessene Bildschärfe
+- [ ] Keine störenden Erzeugungsartefakte
+- [ ] Korrektes Dateiformat
+- [ ] Echter Alphakanal, sofern erforderlich
+- [ ] Saubere Transparenzkanten
+- [ ] Kompatible Beleuchtung und Perspektive
+- [ ] Unveränderter Master erhalten
 
-## Modular Background & Typography Review
+## Prüfung modularer Hintergründe und Typografie
 
-Apply only to relevant assets; defer integration checks until the target composition exists and record them as PENDING.
+Nur auf relevante Assets anwenden; Integrationsprüfungen bis zur Zielkomposition zurückstellen und als PENDING dokumentieren.
 
-- [ ] Background: independent musical world, no embedded characters or album typography
-- [ ] Background: sufficient lateral scenery for intended crop and focus expansion
-- [ ] Background: ground plane, lighting and perspective compatible with character
-- [ ] Typography: exact expression, musical identity and legibility at target size
-- [ ] Typography: independently positionable expressions with coherent visual relationship
-- [ ] Raster typography: genuine alpha and acceptable glow edges on target backgrounds
-- [ ] Publication derivative: appropriate resolution, compression and preserved alpha where required
-- [ ] Stage integration: boundaries, transitions and focus states free of disturbing gaps or distortion
+- [ ] Hintergrund: eigenständige Musikwelt ohne eingebettete Figuren oder Albumtypografie
+- [ ] Hintergrund: ausreichende seitliche Reserven für vorgesehenen Beschnitt und Fokusexpansion
+- [ ] Hintergrund: mit der Figur vereinbare Bodenebene, Licht und Perspektive
+- [ ] Typografie: exakter Ausdruck, musikalische Identität und Lesbarkeit bei Zielgröße
+- [ ] Typografie: unabhängig positionierbare Expressionen mit zusammengehöriger Bildsprache
+- [ ] Rastertypografie: echtes Alpha und geeignete Lichtsaumkanten vor den Zielhintergründen
+- [ ] Publikationsableitung: angemessene Auflösung, Kompression und Erhalt von Alpha, sofern erforderlich
+- [ ] Bühnenintegration: Grenzen, Übergänge und Fokuszustände ohne störende Lücken oder Verzerrungen
 
-## Reference Hygiene
+## Referenzhygiene
 
-- [ ] Phase A: independent text-only rendering, no historical/workplace images (or N/A)
-- [ ] Phase B: approved references used within designated scope (or N/A)
-- [ ] No rejected reference assets used
-- [ ] Prompt and reference versions documented
-- [ ] Source / usage status documented and no unresolved material used
+- [ ] Phase A: eigenständiges Rendering ausschließlich aus Text, keine historischen Bilder (oder N/A)
+- [ ] Phase B: freigegebene Referenzen innerhalb des festgelegten Geltungsbereichs verwendet (oder N/A)
+- [ ] Keine abgelehnten Referenzassets verwendet
+- [ ] Prompt- und Referenzversionen dokumentiert
+- [ ] Herkunft und Nutzungsstatus dokumentiert; kein ungeklärtes Material verwendet
 
-## Findings
+## Feststellungen
 
-Document deviations, pending checks and required corrections here. Distinguish material production defects from optional refinements. Record why another iteration is justified, if needed.
+Abweichungen, ausstehende Prüfungen und erforderliche Korrekturen hier dokumentieren. Wesentliche Produktionsmängel von optionalen Verfeinerungen unterscheiden. Bei Bedarf begründen, warum eine weitere Iteration erforderlich ist.
 
-## Approval Decision
+## Freigabeentscheidung
 
-- [ ] IN REVIEW (artistic selection made; required checks pending)
-- [ ] APPROVED (for the stated scope)
-- [ ] REVISION REQUIRED
-- [ ] REJECTED
+- [ ] IN REVIEW (künstlerische Auswahl erfolgt; erforderliche Prüfungen ausstehend)
+- [ ] APPROVED (für den genannten Geltungsbereich)
+- [ ] REVISION REQUIRED (Überarbeitung erforderlich)
+- [ ] REJECTED (abgelehnt)
 
-**Approval scope:** Artistic selection only / reference use (specify permitted scope) / publication readiness.
+**Freigabeumfang:** Nur künstlerische Auswahl / Referenznutzung (zulässigen Geltungsbereich angeben) / Publikationsreife.
 
-Only assets approved for the intended purpose with suitable source/usage status may enter the active production chain. Record any limits on reference use. An artistic selection alone is not reference or publication approval.
+Nur für ihren vorgesehenen Zweck freigegebene Assets mit geeignetem Herkunfts- und Nutzungsstatus dürfen in die aktive Produktionskette gelangen. Beschränkungen der Referenznutzung dokumentieren. Eine künstlerische Auswahl allein ist weder Referenz- noch Publikationsfreigabe.
 
-**Approved by:**
+**Freigegeben durch:**
 
-**Date:**
+**Datum:**
 
-**CFDO remarks:**
+**Anmerkungen des CFDO:**
 
 ---
 
 *Feline Asset Quality Assurance — v7.8*
 
-[FAQA Guidelines](FAQA_GUIDELINES.md) · [Prompt overview](README.md)
+[FAQA-Richtlinien](FAQA_GUIDELINES.md) · [Prompt-Übersicht](README.md)

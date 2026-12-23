@@ -10,8 +10,8 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 | [Corporate Design Guidelines v7.8](CORPORATE_DESIGN_GUIDELINES.md) | Gemeinsame Projektidentität und medienübergreifende Gestaltung |
 | [Visueller Kanon](../prompts/VISUAL_CANON.md) | Figuren, musikalische Welten und gemeinsame Bildsprache |
 | [Produktionsdokumentation](../prompts/README.md) | Prompt-Engineering, Manuals und Produktionsabläufe |
-| [FAQA Guidelines](../prompts/FAQA_GUIDELINES.md) | Feline Qualitätssicherung |
-| [SVG Architecture](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
+| [FAQA-Richtlinien](../prompts/FAQA_GUIDELINES.md) | Feline Qualitätssicherung |
+| [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
 | [CATICONS Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Katzenisierte Piktogramme und Ohrenspezifikation |
 
 Die vollständige Dokumentationspflicht bleibt freiwillig.

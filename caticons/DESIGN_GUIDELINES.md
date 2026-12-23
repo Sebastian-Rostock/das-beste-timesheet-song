@@ -1,6 +1,6 @@
 # CATICONS – Corporate Design Guidelines v7.8
 
-*Standard for Feline Visual Communication*
+*Standard für feline visuelle Kommunikation*
 
 | Dokumenteninformation | Angabe |
 |---|---|

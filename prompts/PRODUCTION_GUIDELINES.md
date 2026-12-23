@@ -1,385 +1,360 @@
-# CATS — Production Guidelines
+# CATS — Produktionsrichtlinien
 
-*Modular Artwork & Asset Production Standard*
+*Standard für modulare Bildkunst und Asset-Produktion*
 
-| Document Information | Value |
+| Dokumenteninformation | Angabe |
 |---|---|
-| Document ID | CATS-PG-0078 |
+| Dokumenten-ID | CATS-PG-0078 |
 | Version | 7.8 |
-| Scope | Cover artwork, character assets, costumes, environments, props and typography |
-| Responsibility | CATS Production Department |
-| Approval Authority | Chief Feline Design Officer (CFDO) |
-| Status | Working standard |
+| Geltungsbereich | Cover, Figuren, Kostüme, Umgebungen, Requisiten und Typografie |
+| Zuständigkeit | CATS-Produktionsabteilung |
+| Freigabeinstanz | Chief Feline Design Officer (CFDO) |
+| Status | Arbeitsstandard |
 
 ---
 
-## 1. Purpose
+## 1. Zweck
 
-These guidelines define a consistent, reproducible and modular production workflow for the visual assets of the project "Das beste Timesheet".
+Diese Richtlinien definieren einen einheitlichen, nachvollziehbaren und modularen Produktionsablauf für die visuellen Assets des Projekts „Das beste Timesheet“.
 
-The objective is to communicate the emotional identity of each musical style through independent creative interpretation, then enable consistent and reusable modular assets based on the approved artwork.
+Ziel ist es, die emotionale Identität jeder Musikrichtung durch eine eigenständige kreative Interpretation zu vermitteln und anschließend konsistente, wiederverwendbare modulare Assets auf Grundlage der freigegebenen Bildkunst zu erstellen.
 
-Production shall be conducted with the utmost seriousness.
+Die Produktion erfolgt mit größtmöglicher Ernsthaftigkeit.
 
-## 2. Separation of Creative Specifications
+## 2. Trennung kreativer Spezifikationen
 
-The production process distinguishes between the following specification layers:
+Der Produktionsablauf unterscheidet folgende Spezifikationsebenen:
 
-- **Lore:** Narrative identity and fictional world.
-- **Visual Canon:** General visual principles.
-- **Cover Prompt Generator:** Translates musical style tags into an original, self-contained cover prompt.
-- **Cover Template:** Optional structure for the resulting prompt; not a mandatory level of detail.
-- **Image Prompt:** Asset-specific visual requirements.
-- **Render Query:** Instructions for executing a production task.
-- **Reference Assets:** Approved visual design references.
-- **Quality Assurance:** Evaluation and release criteria.
+- **Lore:** Erzählerische Identität und fiktive Welt.
+- **Visueller Kanon:** Allgemeine gestalterische Grundsätze.
+- **Cover Prompt Generator:** Übersetzt musikalische Style-Tags in einen originären, eigenständigen Cover-Prompt.
+- **Cover-Template:** Optionale Struktur des resultierenden Prompts; keine verbindliche Detailtiefe.
+- **Bildprompt:** Asset-spezifische visuelle Anforderungen.
+- **Render-Query:** Ausführungsanweisungen für einen Produktionsauftrag.
+- **Referenzassets:** Freigegebene visuelle Gestaltungsreferenzen.
+- **Qualitätssicherung:** Bewertungs- und Freigabekriterien.
 
-These layers complement one another but shall not unnecessarily duplicate their contents.
+Die Ebenen ergänzen sich, ohne ihre Inhalte unnötig zu vervielfältigen.
 
-## 3. Direction & Casting
+## 3. Regie und Besetzung
 
-Art direction and character casting are independent creative layers.
+Künstlerische Regie und Figurenbesetzung sind voneinander unabhängige kreative Ebenen.
 
-The individual kitten may change between musical styles and productions. During creative cover production, the composition, camera perspective, costume, setting and rendering style may also be freely reinterpreted, provided the musical identity and narrative spirit remain recognizable.
+Das individuelle Kätzchen darf zwischen Musikrichtungen und Produktionen wechseln. Bei der kreativen Cover-Produktion dürfen auch Komposition, Kameraperspektive, Kostüm, Umgebung und Darstellungsstil frei neu interpretiert werden, sofern die musikalische Identität und der erzählerische Geist erkennbar bleiben.
 
-Preserve deliberate, approved shot specifications where applicable; an intentionally chosen rear view shall not become a portrait merely because facial expressions were mentioned.
+Bewusst freigegebene Aufnahmevorgaben sind zu wahren: Eine absichtlich gewählte Rückenansicht darf nicht allein aufgrund einer erwähnten Mimik zum Porträt werden.
 
-Once a cover master is approved, its character, wardrobe and prop design establish continuity for the associated modular asset set. Their pose, framing and perspective may vary according to the asset's purpose.
+Nach Freigabe eines Cover-Masters begründen dessen Figuren-, Kostüm- und Requisitengestaltung die Kontinuität der zugehörigen modularen Assets. Pose, Bildausschnitt und Perspektive dürfen entsprechend dem Verwendungszweck variieren.
 
-The kitten is not the constant. The mission is.
+Nicht das Kätzchen ist die Konstante, sondern die Mission.
 
-## 4. Reference Hierarchy
+## 4. Referenzhierarchie
 
-Explicit project constraints and the general Visual Canon define the shared identity.
+Explizite Projektvorgaben und der allgemeine visuelle Kanon bestimmen die gemeinsame Identität.
 
-### Phase A — Creative Cover Production
+### Phase A — Kreative Cover-Produktion
 
-Use musical style tags, the Core Concept and Visual Canon to derive a new, self-contained cover prompt. The approved asset-specific brief and prompt determine the intended artistic direction. Leave unspecified details to creative interpretation.
+Aus musikalischen Style-Tags, dem Grundkonzept (Core Concept) und dem visuellen Kanon einen neuen, eigenständigen Cover-Prompt ableiten. Die freigegebene Asset-spezifische Aufgabenbeschreibung und der Prompt bestimmen die beabsichtigte künstlerische Richtung. Nicht spezifizierte Details bleiben der kreativen Interpretation überlassen.
 
-Historical artwork is not a mandatory design specification. For the new private production line, generate from text alone, without attaching historical or workplace-generated images.
+Historische Bildkunst stellt keine verbindliche Gestaltungsvorgabe dar. Die neue Produktionslinie wird ausschließlich anhand von Text erzeugt, ohne historische Bilder anzuhängen.
 
-### Phase B — Modular Asset Production
+### Phase B — Modulare Asset-Produktion
 
-The following hierarchy applies when generating related assets:
+Bei der Erzeugung zugehöriger Assets gilt folgende Rangfolge:
 
-1. Explicitly approved asset-specific production requirements, including the scope of each reference.
-2. The asset-specific image prompt and render query (task and output requirements).
-3. Approved visual reference assets, within their designated scope.
-4. General Visual Canon.
-5. Creative interpretation of unspecified details.
+1. Ausdrücklich freigegebene Asset-spezifische Produktionsanforderungen, einschließlich des Geltungsbereichs jeder Referenz.
+2. Asset-spezifischer Bildprompt und Render-Query (Aufgabe und Ausgabeanforderungen).
+3. Freigegebene visuelle Referenzassets innerhalb ihres festgelegten Geltungsbereichs.
+4. Allgemeiner visueller Kanon.
+5. Kreative Interpretation nicht spezifizierter Details.
 
-A reference defining wardrobe and character appearance does not automatically define camera perspective, composition or pose. The approved design itself shall not be changed inadvertently by generic prompt wording.
+Eine Referenz für Kostüm und Figur definiert nicht automatisch Kameraperspektive, Komposition oder Pose. Die freigegebene Gestaltung selbst darf durch allgemeine Prompt-Formulierungen nicht unbeabsichtigt verändert werden.
 
-Unresolved contradictions shall be clarified before production. A prompt explicitly adapted to an approved asset design takes precedence over an outdated technical draft.
+Ungeklärte Widersprüche sind vor der Produktion zu klären. Ein ausdrücklich an eine freigegebene Asset-Gestaltung angepasster Prompt hat Vorrang vor einem veralteten technischen Entwurf.
 
-## 5. Reference Hygiene & Iterative Rendering
+## 5. Referenzhygiene und iterative Bildproduktion
 
-Only approved artwork may serve as an authoritative visual reference for downstream asset generation.
+Ausschließlich freigegebene Bildkunst darf als verbindliche visuelle Referenz für nachgelagerte Asset-Produktion dienen.
 
-Rejected renderings may be retained for documentation and analysis, but must not be used as visual references for subsequent generation attempts.
+Abgelehnte Renderings dürfen zur Dokumentation und Analyse aufbewahrt, aber nicht als visuelle Referenzen für weitere Erzeugungsversuche verwendet werden.
 
-When a rendering exhibits fundamental visual or stylistic deficiencies, revise the underlying prompt specification. In Phase A, restart from the current stand-alone text prompt without rejected or historical images. In Phase B, restart from the last approved references within their intended scope.
+Weist ein Rendering grundlegende visuelle oder stilistische Mängel auf, wird zunächst die zugrunde liegende Prompt-Spezifikation überarbeitet. In Phase A erfolgt ein Neustart mit dem aktuellen eigenständigen Textprompt ohne abgelehnte oder historische Bilder. In Phase B erfolgt der Neustart anhand der zuletzt freigegebenen Referenzen innerhalb ihres vorgesehenen Geltungsbereichs.
 
-A fresh rendering session is recommended when previous attempts may influence subsequent results.
+Eine frische Rendering-Sitzung wird empfohlen, wenn vorherige Versuche die folgenden Ergebnisse beeinflussen könnten.
 
-Avoid cumulative image-to-image correction chains that may reinforce unwanted visual features, introduce artifacts or cause gradual design drift.
+Kumulative Bild-zu-Bild-Korrekturketten vermeiden, da sie unerwünschte Merkmale verstärken, Artefakte einführen oder zu schleichenden Gestaltungsabweichungen führen können.
 
-Prefer traceable prompt-driven generation over repeated corrective rendering.
+Nachvollziehbare promptbasierte Erzeugung ist wiederholten korrigierenden Renderings vorzuziehen.
 
-Use only source material authorized for the intended production and publication. Keep the provenance of prompts and reference assets traceable. Assets or prompt material with unresolved usage permissions shall not enter the active private production chain until clarified. Use fictional, non-branded props; exclude confidential or employer-specific material. Independent generation records provenance but is not, on its own, a determination of usage rights.
+Nur für Produktion und Veröffentlichung autorisiertes Ausgangsmaterial verwenden. Herkunft der Prompts und Referenzassets nachvollziehbar halten. Assets oder Promptmaterial mit ungeklärten Nutzungsberechtigungen dürfen bis zur Klärung nicht in die aktive private Produktionskette gelangen. Fiktive, markenfreie Requisiten verwenden; vertrauliches oder arbeitgeberspezifisches Material ausschließen. Eigenständige Erzeugung dokumentiert die Herkunft, stellt aber für sich allein keine Klärung von Nutzungsrechten dar.
 
-## 6. Prompt Engineering
+## 6. Prompt-Entwicklung
 
-Prompts shall distinguish between:
+Prompts unterscheiden zwischen:
 
-- Mandatory visual requirements.
-- Approved design characteristics.
-- Flexible creative details.
-- Explicit exclusions.
-- Technical output requirements.
+- Verbindlichen visuellen Anforderungen.
+- Freigegebenen Gestaltungsmerkmalen.
+- Flexiblen kreativen Details.
+- Ausdrücklichen Ausschlüssen.
+- Technischen Ausgabeanforderungen.
 
-Avoid contradictory instructions.
+Widersprüchliche Anweisungen vermeiden.
 
-Do not specify facial expressions when the intended camera perspective excludes visibility of the face.
+Keine Mimik vorgeben, wenn das Gesicht aus der vorgesehenen Kameraperspektive nicht sichtbar ist.
 
-Describe emotions through posture, silhouette, composition and atmosphere whenever appropriate.
+Emotionen gegebenenfalls durch Haltung, Silhouette, Komposition und Atmosphäre beschreiben.
 
-Prefer targeted revisions when adapting a proven prompt that is authorized and appropriate for the intended task. For original creative cover production, start with musical style tags and the Cover Prompt Generator rather than reconstructing historical images.
+Bei der Anpassung eines bewährten, für die Aufgabe autorisierten und geeigneten Prompts gezielte Änderungen bevorzugen. Bei originärer kreativer Cover-Produktion von musikalischen Style-Tags und dem Cover Prompt Generator ausgehen, statt historische Bilder nachzubilden.
 
-Keep cover prompts concise and focused on meaningful art direction. Do not define downstream asset details prematurely. In contrast, modular asset prompts shall be sufficiently precise to preserve approved designs and technical usability.
+Cover-Prompts knapp und auf wesentliche künstlerische Regie konzentrieren. Details späterer Assets nicht vorschnell festlegen. Modulare Asset-Prompts dagegen so präzise formulieren, dass die freigegebene Gestaltung und die technische Verwendbarkeit gewahrt bleiben.
 
-Use an independent render query to identify the task, attachments, reference scope and output requirements; do not copy all visual specifications into the query.
+Eine unabhängige Render-Query benennt Aufgabe, Anhänge, Referenzgeltungsbereich und Ausgabeanforderungen; nicht sämtliche visuellen Spezifikationen in die Query kopieren.
 
-## 7. Production Sequence
+## 7. Produktionsablauf
 
-### Phase A — Creative Production
+### Phase A — Kreative Produktion
 
-1. Collect authorized musical style tags and define the desired emotional direction.
-2. Use the [Cover Prompt Generator](COVER_PROMPT_GENERATOR.md) to create a self-contained English cover prompt, guided by the [Visual Canon](VISUAL_CANON.md) and optionally the [Cover Template](COVER_TEMPLATE.md).
-3. Generate original artwork privately from text alone, preferably in a fresh session. As a practical starting point, create two independent renderings; this is a recommendation, not a required quota.
-4. Select the most emotionally compelling result and perform proportionate artistic and technical review under the [FAQA Guidelines](FAQA_GUIDELINES.md).
-5. Approve the cover master and record its prompt, generation provenance and review. If the result is not convincing, revise the prompt and restart from text rather than using a rejected image as a new reference.
+1. Autorisierte musikalische Style-Tags sammeln und die gewünschte emotionale Richtung bestimmen.
+2. Mit dem [Cover Prompt Generator](COVER_PROMPT_GENERATOR.md) einen eigenständigen englischsprachigen Cover-Prompt entwickeln, gestützt auf den [visuellen Kanon](VISUAL_CANON.md) und optional das [Cover-Template](COVER_TEMPLATE.md).
+3. Originäre Bildkunst privat ausschließlich anhand von Text erzeugen, möglichst in einer frischen Sitzung. Als praktischer Ausgangspunkt zwei unabhängige Renderings erstellen; dies ist eine Empfehlung, keine Pflichtquote.
+4. Das emotional überzeugendste Ergebnis auswählen und nach den [FAQA-Richtlinien](FAQA_GUIDELINES.md) angemessen künstlerisch und technisch prüfen.
+5. Den Cover-Master freigeben und Prompt, Erzeugungsherkunft und Prüfung dokumentieren. Überzeugt das Resultat nicht, den Prompt überarbeiten und erneut aus Text erzeugen, statt ein abgelehntes Bild als neue Referenz zu nutzen.
 
-**Transition:** Only after approval for reference use does the new cover become the authoritative design reference for the corresponding asset set. Artistic selection alone is insufficient if required checks or usage clarification remain pending.
+**Übergang:** Erst nach Freigabe zur Referenznutzung ist das neue Cover die verbindliche Gestaltungsreferenz für die zugehörigen Assets. Eine künstlerische Auswahl allein genügt nicht, wenn notwendige Prüfungen oder Nutzungsfragen offen sind.
 
-### Phase B — Modular Production
+### Phase B — Modulare Produktion
 
-6. Define, generate and approve the character asset from the approved cover; adapt camera perspective and pose to the banner. Record individual details not visible in the cover.
-7. Generate and approve costume and prop assets using the cover and, where helpful, the approved character asset.
-8. Generate background assets and check compatibility with the stage composition.
-9. Produce independent typographic expressions where required; use editable SVG or transparent raster assets according to their purpose.
-10. Assemble composite artwork and interactive presentations.
-11. Perform final quality assurance.
-12. Release approved publication assets.
+6. Das Figuren-Asset anhand des freigegebenen Covers definieren, erzeugen und freigeben; Kameraperspektive und Pose an das Banner anpassen. Im Cover nicht sichtbare individuelle Details dokumentieren.
+7. Kostüm- und Requisitenassets anhand des Covers und gegebenenfalls des freigegebenen Figuren-Assets erzeugen und freigeben.
+8. Hintergrundassets erzeugen und auf Eignung für die Bühnenkomposition prüfen.
+9. Bei Bedarf eigenständige typografische Expressionen erzeugen; je nach Zweck editierbares SVG oder transparente Rasterassets verwenden.
+10. Zusammengesetzte Bildkunst und interaktive Präsentationen erstellen.
+11. Abschließende Qualitätssicherung durchführen.
+12. Freigegebene Publikationsassets veröffentlichen.
 
-Independent assets may be produced in parallel where no unresolved design dependencies exist. Not every cover needs a complete modular asset set: produce these assets where the banner, gallery or another defined use requires them.
+Unabhängige Assets dürfen parallel produziert werden, sofern keine ungeklärten gestalterischen Abhängigkeiten bestehen. Nicht jedes Cover benötigt einen vollständigen modularen Asset-Satz; diese Assets werden erzeugt, wenn Banner, Galerie oder eine andere definierte Verwendung sie erfordern.
 
-Emotional impact takes precedence over avoidable perfectionism in Phase A. Phase B additionally requires fitness for the intended technical use. Further iterations are justified by meaningful creative or production-related deficiencies, not simply by the availability of another render.
+In Phase A hat emotionale Wirkung Vorrang vor vermeidbarem Perfektionismus. Phase B verlangt zusätzlich die Eignung für den vorgesehenen technischen Einsatz. Weitere Iterationen sind durch wesentliche kreative oder produktionsbezogene Mängel gerechtfertigt, nicht allein durch die Möglichkeit eines weiteren Renderings.
 
-## 8. Character Assets
+## 8. Figurenassets
 
-Character assets intended for modular composition shall include the complete character.
+Für modulare Kompositionen vorgesehene Figurenassets zeigen die vollständige Figur.
 
-Ears, paws, footwear, tail and required accessories must remain within the image boundaries.
+Ohren, Pfoten, Schuhe, Schwanz und erforderliche Accessoires müssen innerhalb der Bildgrenzen bleiben.
 
-The approved character identity and wardrobe design shall be preserved.
+Die freigegebene Figurenidentität und Kostümgestaltung sind zu wahren.
 
-Camera perspective and pose may differ from the cover when required by the intended use.
+Kameraperspektive und Pose dürfen sich bei Bedarf vom Cover unterscheiden.
 
-Individual characteristics not visible in the cover artwork shall be defined and approved during character production.
+Im Cover nicht sichtbare individuelle Merkmale werden während der Figurenproduktion definiert und freigegeben.
 
-Transparent backgrounds shall contain a genuine alpha channel.
+Transparente Hintergründe müssen einen echten Alphakanal besitzen.
 
-Avoid embedded ground shadows unless explicitly required.
+Fest eingebettete Bodenschatten vermeiden, sofern sie nicht ausdrücklich erforderlich sind.
 
-## 9. Costume Assets
+## 9. Kostümassets
 
-Costume assets shall faithfully reproduce the approved wardrobe design.
+Kostümassets geben die freigegebene Kostümgestaltung getreu wieder.
 
-Preserve characteristic colors, materials, seams, closures, proportions and construction details.
+Charakteristische Farben, Materialien, Nähte, Verschlüsse, Proportionen und Konstruktionsdetails sind zu wahren.
 
-Costumes shall be presented without their performers unless otherwise specified.
+Kostüme werden ohne ihre Darsteller präsentiert, sofern nicht anders angegeben.
 
-Hangers shall comply with applicable feline design requirements.
+Kleiderbügel müssen die geltenden katzenspezifischen Gestaltungsanforderungen erfüllen.
 
-The wardrobe department is not authorized to redesign costumes without approval.
+Der Kostümfundus ist nicht befugt, Kostüme ohne Freigabe neu zu gestalten.
 
-## 10. Background Assets
+## 10. Hintergrundassets
 
-Backgrounds shall preserve the characteristic visual world of the respective musical style.
+Hintergründe bewahren die charakteristische Bildwelt der jeweiligen Musikrichtung.
 
-They shall provide sufficient compositional space for separately positioned character assets.
+Sie bieten ausreichend kompositorischen Raum für separat positionierte Figurenassets.
 
-Lighting direction, perspective and ground plane shall support subsequent compositing.
+Lichtrichtung, Perspektive und Bodenebene unterstützen die anschließende Komposition.
 
-Avoid embedded characters and separately managed foreground elements.
+Fest integrierte Figuren und separat verwaltete Vordergrundelemente vermeiden.
 
-Album typography shall remain independent of background artwork.
+Albumtypografie bleibt vom Hintergrundbild unabhängig.
 
-Produce each musical world as an independent, full-bleed rectangular environment, with sufficient lateral scenery for cropping and expansion. A 4:5 portrait composition is an initial working option, not a mandatory format. Keep the foreground suitable for character placement and coordinate the ground plane, perspective and lighting with the approved character.
+Jede Musikwelt wird als unabhängige, randfüllende rechteckige Umgebung mit ausreichenden seitlichen Reserven für Beschnitt und Expansion erzeugt. Ein 4:5-Hochformat ist eine anfängliche Arbeitsoption, kein verbindliches Format. Den Vordergrund für die Figurenplatzierung geeignet halten und Bodenebene, Perspektive und Licht auf die freigegebene Figur abstimmen.
 
-Do not bake diagonal boundaries, neighboring genres or mandatory transparent edge fades into the background master. The SVG controls visible width, inclination and soft transitions. Optional transition assets may be produced later for specific artistic needs. See [SVG Architecture](../SVG_ARCHITECTURE.md).
+Keine diagonalen Grenzen, benachbarten Genres oder verpflichtenden transparenten Randverläufe in den Hintergrundmaster einarbeiten. Das SVG steuert sichtbare Breite, Neigung und weiche Übergänge. Optionale Übergangsassets können später für konkrete künstlerische Zwecke entstehen. Siehe [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md).
 
-## 11. Prop Assets
+## 11. Requisitenassets
 
-Props shall preserve their approved appearance across all related assets.
+Requisiten bewahren ihr freigegebenes Erscheinungsbild über alle zugehörigen Assets hinweg.
 
-Shape, proportions, materials, colors and characteristic details shall remain consistent.
+Form, Proportionen, Materialien, Farben und charakteristische Details bleiben konsistent.
 
-Props intended for modular use shall be fully visible and independently compositable.
+Für modulare Nutzung vorgesehene Requisiten sind vollständig sichtbar und unabhängig komponierbar.
 
-Smartcard illumination shall remain visually convincing without compromising the readability of the object.
+Die Beleuchtung der Smartcard bleibt optisch überzeugend, ohne die Erkennbarkeit des Gegenstandes zu beeinträchtigen.
 
-## 12. Typography & SVG Production
+## 12. Typografie und SVG-Produktion
 
-Shared titles, interface labels and other functional typography should preferably be implemented as editable vector graphics. Genre-specific expressive lettering may instead be generated as transparent raster artwork when this better conveys the musical identity.
+Gemeinsame Titel, Bedienelementbeschriftungen und andere funktionale Typografie vorzugsweise als editierbare Vektorgrafik umsetzen. Genrespezifische expressive Schriftzüge dürfen als transparente Rasterkunst erzeugt werden, wenn dies die musikalische Identität besser vermittelt.
 
-Produce LET'S GO! and AGAIN? as independently compositable expressions, with exact wording, coherent visual identity and distinct emotional gestures. Use approved references within their scope. The genre name is optional as visible artwork; retain an accessible textual identification in the presentation.
+LET'S GO! und AGAIN? als unabhängig komponierbare Expressionen mit exaktem Wortlaut, zusammengehöriger visueller Identität und unterschiedlichen emotionalen Gesten erzeugen. Freigegebene Referenzen innerhalb ihres Geltungsbereichs verwenden. Der Genrename ist als sichtbarer Schriftzug optional; in der Präsentation bleibt eine barrierefrei zugängliche Textbezeichnung erhalten.
 
-Use native SVG elements, vector paths, gradients and filters where appropriate.
+Native SVG-Elemente, Vektorpfade, Verläufe und Filter verwenden, wo sie geeignet sind.
 
-Organize independently positioned or animated elements into meaningful groups.
+Unabhängig positionierte oder animierte Elemente in sinnvollen Gruppen organisieren.
 
-Preserve editable source text where practical. Convert text to paths in distribution variants when required for consistent rendering.
+Editierbaren Quelltext nach Möglichkeit erhalten. Für Distributionsvarianten gegebenenfalls Text in Pfade umwandeln, wenn dies für eine konsistente Darstellung erforderlich ist.
 
-Interactive presentations shall support keyboard interaction and reduced-motion preferences.
+Interaktive Präsentationen unterstützen Tastaturbedienung und Einstellungen für reduzierte Bewegung.
 
-Provide a static presentation variant for environments that restrict SVG interaction.
+Eine statische Präsentationsvariante für Umgebungen vorsehen, die SVG-Interaktion beschränken.
 
-Typography is not merely textual information. It is the visual voice of each musical interpretation.
+Typografie ist nicht nur Textinformation. Sie ist die visuelle Stimme jeder musikalischen Interpretation.
 
-## 13. Master Files & Publication Assets
+## 13. Masterdateien und Publikationsassets
 
-Preserve unmodified master artwork.
+Unveränderte Masterbilder erhalten.
 
-Perform sharpening, color correction, retouching, resizing and format conversion on derivative copies.
+Schärfung, Farbkorrektur, Retusche, Größenänderung und Formatumwandlung an abgeleiteten Kopien durchführen.
 
-Recommended formats:
+Empfohlene Formate:
 
-| Purpose | Format |
+| Zweck | Format |
 |---|---|
-| Original rendering | Original lossless format, where available |
-| Transparent character and prop assets | PNG |
-| Optimized publication artwork | WebP |
-| Icons and functional typography | SVG |
-| Expressive raster typography | Original master; WebP with alpha for publication |
-| Layered image composition | XCF |
-| Production specifications | Markdown |
+| Ursprüngliches Rendering | Verlustfreies Originalformat, sofern verfügbar |
+| Transparente Figuren- und Requisitenassets | WebP |
+| Optimierte Publikationsbilder | WebP |
+| Piktogramme und funktionale Typografie | SVG |
+| Expressive Rastertypografie | Ursprünglicher Master; WebP mit Alpha für die Veröffentlichung |
+| Mehrschichtige Bildkomposition | XCF |
+| Produktionsspezifikationen | Markdown |
 
-Never overwrite an approved master with a processed publication derivative.
+Niemals einen freigegebenen Master durch eine bearbeitete Publikationsableitung überschreiben.
 
-Derive publication assets from the best available master, not from repeatedly recompressed derivatives. Select resolution and compression according to the maximum intended display size, focus enlargement and device pixel density. Preserve genuine alpha where required and inspect soft edges against the actual stage. Optimize only after the composition establishes its needs; no fixed pixel dimensions or quality settings are mandatory.
+Publikationsassets aus dem besten verfügbaren Master ableiten, nicht aus wiederholt komprimierten Ableitungen. Auflösung und Kompression an die maximale vorgesehene Darstellungsgröße, Fokusvergrößerung und Pixeldichte des Geräts anpassen. Echte Transparenz bei Bedarf erhalten und weiche Kanten vor der tatsächlichen Bühne prüfen. Erst optimieren, wenn die Komposition ihre Anforderungen erkennen lässt; feste Pixelabmessungen oder Qualitätseinstellungen sind nicht verpflichtend.
 
-## 14. Versioning & Traceability
+## 14. Versionierung und Nachvollziehbarkeit
 
-Maintain a traceable relationship between:
+Eine nachvollziehbare Beziehung erhalten zwischen:
 
-- Prompt version.
-- Render query.
-- Reference assets and their designated scope (or explicitly record that none were used).
-- Source and permission status relevant to the intended use, and generation context (e.g. private production, model/version if known).
-- Generated artwork.
-- Quality assurance decision.
-- Publication derivative.
+- Prompt-Version.
+- Render-Query.
+- Referenzassets und deren festgelegtem Geltungsbereich (oder ausdrücklich dokumentieren, dass keine verwendet wurden).
+- Herkunft und für die vorgesehene Nutzung relevantem Berechtigungsstatus sowie Erzeugungskontext (z. B. private Produktion, Modell/Version, sofern bekannt).
+- Erzeugter Bildkunst.
+- Qualitätssicherungsentscheidung.
+- Publikationsableitung.
 
-Record significant production changes.
+Wesentliche Produktionsänderungen dokumentieren.
 
-Historical prompts and artwork may be retained separately for documentation, subject to applicable permissions; they shall not automatically become active production references.
+Historische Prompts und Bildkunst dürfen im Rahmen geltender Berechtigungen separat zur Dokumentation aufbewahrt werden; sie werden dadurch nicht automatisch aktive Produktionsreferenzen.
 
-Exact pixel-level reproducibility is not assumed for generative image production.
+Bei generativer Bildproduktion wird keine pixelgenaue Reproduzierbarkeit vorausgesetzt.
 
-## 15. Release Management
+## 15. Freigabemanagement
 
-Only assets approved for their intended use may enter the corresponding official production asset library. Reference approval and publication approval can be documented separately.
+Nur für ihren vorgesehenen Einsatz freigegebene Assets gelangen in den entsprechenden offiziellen Produktionsbestand. Referenzfreigabe und Publikationsfreigabe können getrennt dokumentiert werden.
 
-Approval shall be performed according to the Feline Asset Quality Assurance Guidelines.
+Die Freigabe erfolgt nach den Richtlinien der Feline Asset Quality Assurance.
 
-Changes to the approved character identity, wardrobe or visual direction within an associated asset set require renewed approval. A new independent cover may introduce a new visual direction and casting and will receive its own approval.
+Änderungen an freigegebener Figurenidentität, Kostüm oder visueller Richtung innerhalb eines zugehörigen Asset-Satzes erfordern erneute Freigabe. Ein neues eigenständiges Cover darf eine neue gestalterische Richtung und Besetzung einführen und erhält eine eigene Freigabe.
 
-A visually appealing rendering is not automatically a production-ready asset.
+Ein optisch ansprechendes Rendering ist nicht automatisch ein produktionsreifes Asset.
 
-## 16. Feline File Identification
+## 16. Feline Dateikennzeichnung
 
-Use a stable genre identifier in snake_case, e.g. `retro_synth_wave`, across style pages, music prompts, image prompts, publication assets and workflows.
+Eine stabile Genre-ID in snake_case, z. B. `retro_synth_wave`, in Style-Seiten, Musikprompts, Bildprompts, Publikationsassets und Workflows verwenden.
 
-The asset category is identified by its containing directory. For multiple assets of the same category, append a meaningful suffix, e.g. `arabian_trap-lets_go.webp` and `arabian_trap-again.webp`. Public filenames identify the approved result; alternative renderings and numbered prompt versions remain in the private production archive. General standards and manuals retain their established uppercase filenames.
+Die Asset-Kategorie ergibt sich aus dem Verzeichnis. Bei mehreren Assets einer Kategorie ein aussagekräftiges Suffix ergänzen, z. B. `arabian_trap-lets_go.webp` und `arabian_trap-again.webp`. Öffentliche Dateinamen bezeichnen das freigegebene Ergebnis; alternative Renderings und nummerierte Prompt-Versionen verbleiben im privaten Produktionsarchiv. Allgemeine Standards und Manuals behalten ihre etablierten großgeschriebenen Dateinamen.
 
-Keep file references relative to the repository location of the referring document. Check affected links when moving or renaming files.
+Dateiverweise relativ zum Speicherort des verweisenden Dokuments führen. Betroffene Links beim Verschieben oder Umbenennen prüfen.
 
 > Jede musikalische Welt verfügt über eine eindeutige Genre-ID. Identische Aktenzeichen innerhalb unterschiedlicher Fachverzeichnisse stellen keinen Verwaltungskonflikt dar, sondern sind Ausdruck einer geordneten modularen Produktionsarchitektur.
 
-## 17. Resolution Reserve for Feline Thumbnails
+## 17. Auflösungsreserve für feline Vorschaubilder
 
-For the genre overview, use square WebP thumbnails with a recommended resolution of 256 × 256 pixels and a nominal display size of 128 × 128 CSS pixels. This allows for higher-density displays while retaining a compact presentation. Select compression according to actual visual quality and file size; approximately 85 on a conventional WebP quality scale is a reasonable starting point, not a mandatory setting.
+Für die Genreübersicht quadratische WebP-Thumbnails mit einer empfohlenen Auflösung von 256 × 256 Pixeln und einer nominellen Darstellung von 128 × 128 CSS-Pixeln verwenden. Dies berücksichtigt Displays mit höherer Pixeldichte bei kompakter Präsentation. Die Kompression nach tatsächlicher Bildqualität und Dateigröße wählen; ungefähr 85 auf einer üblichen WebP-Qualitätsskala ist ein sinnvoller Ausgangspunkt, keine verbindliche Einstellung.
 
-Derive thumbnails directly from the approved cover master or a suitable high-resolution derivative, never by upscaling an existing low-resolution thumbnail. Store them in `styles/thumbs/` using the respective genre identifier. Verify readability and character appeal at the intended display size.
+Thumbnails direkt aus dem freigegebenen Cover-Master oder einer geeigneten hochauflösenden Ableitung erstellen, niemals durch Hochskalieren eines niedrig aufgelösten Thumbnails. Sie unter `styles/thumbs/` mit der jeweiligen Genre-ID ablegen. Lesbarkeit und Attraktivität der Figur bei vorgesehener Darstellungsgröße prüfen.
 
 > Die Verkleinerung einer Darstellerin darf nicht mit einem vermeidbaren Verlust ihrer Niedlichkeit einhergehen.
 
-## 18. Standardized Feline Line Termination
+## 18. Normgerechte feline Zeilenbeendigung
 
-Use UTF-8 and LF line endings for repository text files, including Markdown, TXT, JSON, CSS, JavaScript and SVG. Platform-specific files may use another line ending where technically necessary. Binary assets must not undergo text or line-ending normalization.
+UTF-8 und LF-Zeilenenden für Textdateien des Repositorys verwenden, einschließlich Markdown, TXT, JSON, CSS, JavaScript und SVG. Plattformspezifische Dateien dürfen andere Zeilenenden verwenden, wenn dies technisch erforderlich ist. Binärassets dürfen keiner Text- oder Zeilenendennormalisierung unterzogen werden.
 
-Define applicable rules through the repository's `.gitattributes` configuration. When normalizing existing files, separate mechanical line-ending changes from creative and editorial revisions in Git wherever practical.
+Die geltenden Regeln über die `.gitattributes` des Repositorys definieren. Bei der Normalisierung bestehender Dateien mechanische Zeilenendenänderungen möglichst von kreativen und redaktionellen Änderungen in Git trennen.
 
-> Jede Textzeile endet mit einem normgerechten Line Feed. Eine zusätzliche Wagenrückführung ist nur aus nachgewiesenen betrieblichen Gründen zulässig.
+> Jede Textzeile endet mit einem normgerechten Line Feed. Eine zusätzliche Carriage Return ist nur aus nachgewiesenen betrieblichen Gründen zulässig.
 
-## 19. Controlled Variation (2×2 Method)
+## 19. Kontrollierte Variation (2×2-Methode)
 
-The preferred asset production workflow consists of two
-independently generated prompts, each rendered twice.
+Der bevorzugte Asset-Produktionsablauf besteht aus zwei unabhängig erzeugten Prompts, die jeweils zweimal gerendert werden.
 
-- The Visual Canon defines the stable creative identity.
-- Prompt variation explores different creative interpretations.
-- Render variation explores different visual executions.
-- Final selection is based on coherence, emotional impact
-  and suitability for the intended purpose.
+- Der visuelle Kanon definiert die stabile kreative Identität.
+- Prompt-Variation erkundet unterschiedliche kreative Interpretationen.
+- Rendering-Variation erkundet unterschiedliche visuelle Ausführungen.
+- Die endgültige Auswahl berücksichtigt Kohärenz, emotionale Wirkung und Eignung für den vorgesehenen Zweck.
 
-The 2×2 method is a preferred exploration strategy,
-not a mandatory production quota.
+Die 2×2-Methode ist eine bevorzugte Erkundungsstrategie, keine verbindliche Produktionsquote.
 
-An approved masterpiece does not require three additional
-masterpieces merely to satisfy procedural requirements.
+Ein freigegebenes Meisterwerk benötigt keine drei zusätzlichen Meisterwerke, nur um Verfahrensanforderungen zu erfüllen.
 
-## 20. Protection of Creative Curiosity
+## 20. Schutz der kreativen Neugier
 
-The joy of discovery, experimentation and creation
-is a production objective in its own right.
+Die Freude am Entdecken, Experimentieren und Gestalten ist ein eigenständiges Produktionsziel.
 
-Unplanned insights, spontaneous enthusiasm and
-production-related laughter are explicitly encouraged.
+Ungeplante Erkenntnisse, spontane Begeisterung und produktionsbedingtes Lachen sind ausdrücklich erwünscht.
 
-Occasional goosebumps do not require separate
-approval by Feline Art & Quality Assurance.
+Gelegentliche Gänsehaut bedarf keiner gesonderten Freigabe durch die Feline Asset Quality Assurance.
 
-## 21. Creative Direction and Render Prompt Preservation
+## 21. Bewahrung kreativer Regie und ausführbarer Bildprompts
 
-Creative direction and executable render prompts
-represent distinct levels of asset specification.
+Kreative Regie (Creative Direction) und ausführbare Render-Prompts repräsentieren unterschiedliche Ebenen der Asset-Spezifikation.
 
-- Creative direction describes the intended identity,
-  appearance, purpose and emotional character.
-- Render prompts describe the concrete visual and
-  technical realization of that intent.
+- Die kreative Regie beschreibt beabsichtigte Identität, Erscheinung, Zweck und emotionalen Charakter.
+- Render-Prompts beschreiben die konkrete visuelle und technische Umsetzung dieser Absicht.
 
-Both should be preserved whenever available.
+Beide sollen aufbewahrt werden, sofern sie vorliegen.
 
-Creative direction files use the suffix `-direction.md`.
-Approved render prompts retain the canonical asset name.
+Dateien zur kreativen Regie verwenden das Suffix `-direction.md`.
 
-Historical assets are not required to provide
-retrospectively reconstructed production documents.
+Freigegebene Render-Prompts behalten den kanonischen Asset-Namen.
 
-## 22. Knowledge Continuity and Single Source of Truth
+Für historische Assets müssen keine Produktionsdokumente nachträglich rekonstruiert werden.
 
-The project repository preserves not only its creative
-outputs but also the knowledge required to continue
-their development.
+## 22. Wissenskontinuität und zentrale Wahrheiten
 
-Documentation should enable both human collaborators
-and AI-assisted production systems to understand the
-established creative identity, production methods,
-technical architecture and relevant design decisions.
+Das Projekt-Repository bewahrt nicht nur die kreativen Ergebnisse, sondern auch das für ihre Weiterentwicklung erforderliche Wissen.
 
-- Maintain a single authoritative source for each rule,
-  convention and design principle.
-- Reference existing definitions rather than duplicating them.
-- Preserve creative intent alongside technical implementation.
-- Distinguish approved standards from experimental ideas.
-- Document meaningful decisions and their rationale.
-- Avoid relying on undocumented conversational context.
+Die Dokumentation soll sowohl menschlichen Mitwirkenden als auch KI-gestützten Produktionssystemen ermöglichen, die etablierte kreative Identität, Produktionsmethoden, technische Architektur und relevanten Gestaltungsentscheidungen zu verstehen.
 
-A new collaborator should be able to continue production
-without having participated in the project's previous
-development sessions.
+- Für jede Regel, Konvention und jeden Gestaltungsgrundsatz eine verbindliche Quelle pflegen.
+- Auf bestehende Definitionen verweisen, statt sie zu vervielfältigen.
+- Kreative Absicht neben technischer Umsetzung bewahren.
+- Freigegebene Standards von experimentellen Ideen unterscheiden.
+- Wesentliche Entscheidungen und ihre Begründung dokumentieren.
+- Abhängigkeit von undokumentiertem Gesprächskontext vermeiden.
 
-Documentation is a means of preserving knowledge,
-enabling collaboration and maintaining creative continuity.
+Neue Mitwirkende sollen die Produktion fortsetzen können, ohne an den bisherigen Entwicklungssitzungen teilgenommen zu haben.
 
-## 23. Exploration Before Consolidation
+Dokumentation dient der Wissensbewahrung, der Zusammenarbeit und der kreativen Kontinuität.
 
-Early prototypes prioritize the validation of creative
-intent, functional behavior and user experience.
+Für die Sprachwahl gilt die [medien- und adressatengerechte Sprachregelung](../docs/CORPORATE_DESIGN_GUIDELINES.md).
 
-Implementation details may remain provisional while
-the desired behavior is still being explored.
+## 23. Erkundung vor Konsolidierung
 
-Once the intended experience has been validated,
-the implementation should be consolidated through
-appropriate architectural review, refactoring,
-documentation and testing.
+Frühe Prototypen priorisieren die Prüfung kreativer Absicht, funktionalen Verhaltens und des Nutzungserlebnisses.
 
-Essential architectural constraints, security and
-data integrity must nevertheless be respected
-throughout development.
+Implementierungsdetails dürfen vorläufig bleiben, solange das gewünschte Verhalten noch erkundet wird.
 
-The purpose of a prototype is to discover what
-should be built before perfecting how it is built.
+Nach Bestätigung des beabsichtigten Erlebnisses soll die Implementierung durch geeignete Architekturprüfung, Refactoring, Dokumentation und Tests konsolidiert werden.
+
+Wesentliche Architekturvorgaben, Sicherheit und Datenintegrität sind dennoch während der gesamten Entwicklung zu wahren.
+
+Der Zweck eines Prototyps ist es, zu entdecken, was gebaut werden soll, bevor perfektioniert wird, wie es gebaut wird.
 
 ---
 
 *Different cats. Different costumes. Same mission.*
 
-**7.8 — Production with the utmost seriousness.**
+**7.8 — Produktion mit größtmöglicher Ernsthaftigkeit.**
 
-[Prompt overview](README.md) · [Visual Canon](VISUAL_CANON.md) · [FAQA](FAQA_GUIDELINES.md)
+[Prompt-Übersicht](README.md) · [Visueller Kanon](VISUAL_CANON.md) · [FAQA](FAQA_GUIDELINES.md)

@@ -280,6 +280,20 @@ Konkrete Animationsparameter werden musikrichtungsspezifisch geführt und nicht 
 
 Eine Deutschpunk-Darstellerin ist nicht verpflichtet, die Bühne mit der Gelassenheit einer Dreamy-Darstellerin zu betreten.
 
+## § 20 – Adressatengerechte Dokumentationssprache
+
+Die Sprache eines Dokuments richtet sich nach seinem primären Adressaten und seinem Zweck.
+
+Für Menschen bestimmte Richtlinien, Manuals, Architektur- und Entwicklungsdokumentation sowie die Projektpräsentation werden grundsätzlich auf Deutsch verfasst. Etablierte englische Fachbegriffe, Eigennamen und Akronyme dürfen erhalten bleiben, sofern sie der Verständlichkeit dienen.
+
+Ausführbare Bild- und Musikprompts, Prompt-Generator-Anweisungen und Render-Queries bleiben entsprechend dem erprobten Produktionsablauf englischsprachig. Der visuelle Kanon dient Menschen und Modellen als gemeinsame Referenz; seine normativen Inhalte werden einmalig auf Deutsch geführt. Konkrete englischsprachige Prompt-Formulierungen dürfen als solche gekennzeichnet erhalten bleiben.
+
+Dateinamen, Verzeichnisse, Quellcode und Konfigurationsschlüssel folgen weiterhin den etablierten englischsprachigen Konventionen. Die bestehenden Dokumentidentitäten und Verweise bleiben erhalten.
+
+Die Sprachwahl dient der Wissensvermittlung, nicht der Erzeugung zusätzlicher Dokumentvarianten. Eine zweite, separat zu pflegende Übersetzung derselben Regel ist nicht erforderlich.
+
+Die Feline Language Compliance gilt unabhängig von der Muttersprache des jeweiligen Kätzchens.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*

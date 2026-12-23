@@ -1,10 +1,10 @@
-# CATS – Typography Manual v7.8
+# CATS – Handbuch für Typografie v7.8
 
-*Phase B — Musical Expression*
+*Phase B — Musikalische Expression*
 
-Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Manual steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
+Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Handbuch steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
 
-Grundlagen: [Visual Canon](../VISUAL_CANON.md) · [Production Guidelines](../PRODUCTION_GUIDELINES.md) · [FAQA Guidelines](../FAQA_GUIDELINES.md).
+Grundlagen: [Visueller Kanon](../VISUAL_CANON.md) · [Produktionsrichtlinien](../PRODUCTION_GUIDELINES.md) · [FAQA-Richtlinien](../FAQA_GUIDELINES.md).
 
 ## 1. Text-Chat – Bildprompt entwickeln
 
@@ -50,7 +50,7 @@ Den Inhalt von [`prompts/render-queries/typography-again.txt`](../render-queries
 
 - Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
 - Exakte Schreibweise beider Expressionen, Lesbarkeit, abgestimmte Materialien und Typografie, unterschiedliche emotionale Gesten und Farben sowie echte Transparenz prüfen.
-- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset Review Template](../ASSET_REVIEW_TEMPLATE.md) verwenden.
+- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset-Prüfprotokoll](../ASSET_REVIEW_TEMPLATE.md) verwenden.
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
 - Die optimierte, freigegebene WebP-Datei unter `assets/typography/retro_synth_wave-again.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
 
