@@ -217,6 +217,22 @@ Die konkreten Freigaben einzelner Assets werden in den zuständigen Produktionsu
 
 Bei der Arbeit an diesem Projekt können ungeplante Heiterkeit, verlängerte kreative Sitzungen und die Entstehung zusätzlicher Richtliniendokumente beobachtet werden. Die vollständige Eliminierung dieser Erscheinungen ist kein Entwicklungsziel.
 
+## § 14 – Schutz historischer Kuriositäten
+
+Historische musikalische Experimente unterliegen keiner nachträglichen Verpflichtung zur gestalterischen Normkonformität. Der ursprüngliche musikalische Prototyp bleibt als Easter Egg und Zeitdokument außerhalb der regulären modularen Produktionslinie erhalten.
+
+Seine gegensätzlichen musikalischen Interpretationen dürfen in ihrer ursprünglichen Form bestehen bleiben. Eine neue Besetzung, ein normgerechtes Cover oder eine Integration in das SVG-Ensemble sind nicht erforderlich.
+
+**Insbesondere das Zähneputzlied genießt Bestandsschutz.**
+
+## § 15 – Vorrang der darstellerischen Präsenz
+
+Die typografische Würdigung des Meisterwerks darf dessen ausführende Darstellerin nicht unangemessen verdecken. Dem Kätzchen ist hinreichender visueller Entfaltungsraum zu gewähren.
+
+Titel, Embleme und Expressionen sollen die musikalische Inszenierung unterstützen und eine erkennbare Bildhierarchie bilden. Die Hauptfigur darf nicht allein aufgrund der Größe typografischer Elemente ihre zentrale Wirkung verlieren. Ein bewusst gewählter Ausschnitt oder eine abweichende Komposition bleibt im Rahmen der künstlerischen Freiheit zulässig.
+
+Musikalisch erkennbare Requisiten und Instrumente können die Verbindung zwischen Bild und Klang verstärken. Ihre Darstellung ist dann besonders erwünscht, wenn sie die emotionale Identität der Musik unterstützt, wie die Trommel im ausgewählten Arabian-Trap-Cover.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*

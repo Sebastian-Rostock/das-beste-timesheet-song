@@ -297,6 +297,23 @@ LET'S GO! und AGAIN? dürfen unterschiedliche emotionale Körpersprache aufweise
 
 Auch ein Fragezeichen darf vor der nächsten Monatsabrechnung zusammenzucken.
 
+## § 22 – Unsichtbare Konformität
+
+Die Unsichtbarkeit eines Gestaltungselements entbindet nicht von der Verpflichtung zur Einhaltung der einschlägigen Normen.
+
+| Prüfgegenstand | Anforderung |
+|---|---|
+| Katzenohren | Zwei, sofern Perspektive und Gestaltung ihre Sichtbarkeit erlauben |
+| Alphakanal | Unsichtbar, tatsächlich vorhanden, sofern Freistellung gefordert |
+| Zeilenende | LF, normgerecht; technisch notwendige Ausnahmen zulässig |
+| Leerzeichen | Zweckgebunden |
+| UTF-8 | MIAU-kompatibel |
+| Ernsthaftigkeit | Größtmöglich |
+
+Bei der technischen Prüfung sind transparente Bildbereiche, Textkodierung und Zeilentrennung entsprechend den Produktionsrichtlinien zu berücksichtigen. Eine visuelle Ähnlichkeit mit Transparenz (beispielsweise ein eingebranntes Schachbrettmuster) ersetzt keinen tatsächlichen Alphakanal. Textdateien dürfen bei der Normalisierung keine inhaltlich erforderlichen Leerzeichen verlieren; Binärdateien bleiben unberührt.
+
+Eine unsichtbare Abweichung ist nicht automatisch ein kritischer Mangel. Maßgeblich sind ihre Auswirkungen auf die vorgesehene Nutzung und die Verhältnismäßigkeit der Korrektur gemäß § 17.
+
 ## Grundsatz der hinreichenden Miau-Qualität
 
 Ein Asset gilt als freigabefähig, wenn es seine beabsichtigte Wirkung entfaltet, die wesentlichen gestalterischen Anforderungen erfüllt und keine offensichtlich störenden Fehler aufweist.

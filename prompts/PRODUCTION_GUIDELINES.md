@@ -258,6 +258,32 @@ Changes to the approved character identity, wardrobe or visual direction within 
 
 A visually appealing rendering is not automatically a production-ready asset.
 
+## 16. Feline File Identification
+
+Use a stable genre identifier in snake_case, e.g. `retro_synth_wave`, across style pages, music prompts, image prompts, publication assets and workflows.
+
+The asset category is identified by its containing directory. For multiple assets of the same category, append a meaningful suffix, e.g. `arabian_trap-lets_go.webp` and `arabian_trap-again.webp`. Public filenames identify the approved result; alternative renderings and numbered prompt versions remain in the private production archive. General standards and manuals retain their established uppercase filenames.
+
+Keep file references relative to the repository location of the referring document. Check affected links when moving or renaming files.
+
+> Jede musikalische Welt verfügt über eine eindeutige Genre-ID. Identische Aktenzeichen innerhalb unterschiedlicher Fachverzeichnisse stellen keinen Verwaltungskonflikt dar, sondern sind Ausdruck einer geordneten modularen Produktionsarchitektur.
+
+## 17. Resolution Reserve for Feline Thumbnails
+
+For the genre overview, use square WebP thumbnails with a recommended resolution of 256 × 256 pixels and a nominal display size of 128 × 128 CSS pixels. This allows for higher-density displays while retaining a compact presentation. Select compression according to actual visual quality and file size; approximately 85 on a conventional WebP quality scale is a reasonable starting point, not a mandatory setting.
+
+Derive thumbnails directly from the approved cover master or a suitable high-resolution derivative, never by upscaling an existing low-resolution thumbnail. Store them in `styles/thumbs/` using the respective genre identifier. Verify readability and character appeal at the intended display size.
+
+> Die Verkleinerung einer Darstellerin darf nicht mit einem vermeidbaren Verlust ihrer Niedlichkeit einhergehen.
+
+## 18. Standardized Feline Line Termination
+
+Use UTF-8 and LF line endings for repository text files, including Markdown, TXT, JSON, CSS, JavaScript and SVG. Platform-specific files may use another line ending where technically necessary. Binary assets must not undergo text or line-ending normalization.
+
+Define applicable rules through the repository's `.gitattributes` configuration. When normalizing existing files, separate mechanical line-ending changes from creative and editorial revisions in Git wherever practical.
+
+> Jede Textzeile endet mit einem normgerechten Line Feed. Eine zusätzliche Wagenrückführung ist nur aus nachgewiesenen betrieblichen Gründen zulässig.
+
 ---
 
 *Different cats. Different costumes. Same mission.*
