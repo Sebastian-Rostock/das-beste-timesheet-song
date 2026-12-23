@@ -8,23 +8,17 @@ Jeden Monat aufs Neue dürfen (und müssen) unterschiedliche Kätzchen ihr ganz 
 
 ## Der Kostümfundus
 
-### Retro-Synth-Wave
+| Musikwelt | Aus dem Fundus |
+|:---:|:---|
+| [<img src="../assets/costumes/retro_synth_wave.webp" width="160" alt="Retro-Synth-Wave-Kostüm">](retro_synth_wave.md) | **[Retro-Synth-Wave](retro_synth_wave.md)** – Die erste musikalische Dimension. Schimmernde Achtzigerjahre-Garderobe, leuchtende Smartcard und ein Auftritt im Neonlicht.<br><img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> [Casting, Kostüm, Requisiten, Bühnenbild und Typografie](retro_synth_wave.md) |
 
-![Historisches Retro-Synth-Wave-Cover als Kostümreferenz](../styles/covers/retro_synth_wave.webp)
-
-Der original cyan-magenta Windbreaker aus der ersten veröffentlichten musikalischen Dimension. Das Kostüm ist frisch aufbereitet, die Smartcard aufgeladen – die Küstenstraße wartet.
-
-*Das eigenständige Kostümfoto am Kleiderbügel befindet sich noch in der Produktion.*
-
-- <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> [Bildprompt – Kostüm im Fundus](../prompts/costumes/retro_synth_wave.md)
-- <img src="../caticons/icons/smartcard.svg" width="20" height="20" alt=""> [Bildprompt – Smartcard](../prompts/props/retro_synth_wave.md)
-- <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Zur Musik, zum Cover und zum Workflow](../styles/retro_synth_wave.md)
+Der Fundus wächst mit jeder neu aufbereiteten Musikwelt. Jede Darstellerin übernimmt ihre eigene Version derselben Mission.
 
 ## Die Abteilung für normgerechte Katzenisierung
 
-Unsere Piktogramme entstehen nach den [Corporate Design Guidelines v7.8](../caticons/DESIGN_GUIDELINES.md). Die Katzenisierung erfolgt mit größtmöglicher Ernsthaftigkeit.
+Unsere Piktogramme entstehen nach den [CATICONS Design Guidelines v7.8](../caticons/DESIGN_GUIDELINES.md). Die Katzenisierung erfolgt mit größtmöglicher Ernsthaftigkeit.
 
-[➜ CATICONS entdecken](../caticons/README.md)
+[➜ CATICONS entdecken](../caticons/README.md) · [➜ Übergreifende Corporate Design Guidelines](../docs/CORPORATE_DESIGN_GUIDELINES.md)
 
 ---
 

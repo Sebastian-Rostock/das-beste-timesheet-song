@@ -1,13 +1,13 @@
-Bitte erstelle auf Grundlage des beigefügten Charakter-Prompts ein freigestelltes Charakter-Asset für unser interaktives SVG-Ensemble.
+Bitte erstelle auf Grundlage des beigefügten Charakter-Prompts ein freigestelltes Ganzkörper-Asset für unser interaktives CATS-SVG-Ensemble.
 
-Das beigefügte Coverbild ist die verbindliche visuelle Referenz für das individuelle Kätzchen, sein Fell, seine Körperproportionen, sein Kostüm, seine Schuhe und seine Smartcard.
+Das beigefügte freigegebene Cover ist die verbindliche visuelle Referenz für das individuelle Kätzchen, seinen Stilisierungsgrad, sein Kostüm, seine Frisur, seine Accessoires und seine Smartcard.
 
-Es handelt sich ausdrücklich um dasselbe Kätzchen in demselben Kostüm wie auf dem Cover, jedoch in der im Charakter-Prompt beschriebenen Perspektive und Körperhaltung.
+Bewahre insbesondere die sympathische Ausstrahlung und den semi-realistischen cinematic CGI-Stil der Figur.
 
-Die Kameraperspektive des Covers muss nicht übernommen werden.
+Ergänze die auf dem Cover nicht sichtbaren Kostümdetails entsprechend der Charakterspezifikation.
 
-Das Kätzchen soll vollständig sichtbar sein, einschließlich Ohren, Pfoten, Schuhen, Schwanz und Smartcard.
+Das Kätzchen muss einschließlich Ohren, Schwanz, Schuhen, sämtlicher Accessoires und Smartcard vollständig sichtbar sein.
 
 Keine Umgebung, keine Typografie, kein Bodenschatten. Transparenter Hintergrund mit echtem Alphakanal.
 
-Bitte generiere jetzt das Charakter-Asset.
+Bitte generiere jetzt ausschließlich das Charakter-Asset.

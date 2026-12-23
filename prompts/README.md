@@ -1,6 +1,6 @@
 # Bildprompts & Produktionsvorlagen
 
-Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente entwickelt. Sie übersetzen die musikalische Identität in eine eigenständige Bildidee. Banner-Assets, Kostüme und Requisiten werden bei Bedarf separat produziert und für die SVG-Bühne bzw. Backstage-Galerie wiederverwendet.
+Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente entwickelt. Sie übersetzen die musikalische Identität in eine eigenständige Bildidee. Banner-Assets, Kostüme und Requisiten werden bei Bedarf separat produziert und für die SVG-Bühne bzw. Backstage-Galerie wiederverwendet. Die freigegebenen Bilddateien liegen unter assets/, Albumcover und Thumbnails weiterhin unter styles/.
 
 ## Grundlagen
 
@@ -12,7 +12,7 @@ Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente en
 | [Cover Prompt Generator](COVER_PROMPT_GENERATOR.md) | Musikalische Style-Tags in einen eigenständigen Bildprompt übersetzen |
 | [Cover-Template](COVER_TEMPLATE.md) | Optionale Struktur für den neuen Cover-Prompt |
 | [Asset Review Template](ASSET_REVIEW_TEMPLATE.md) | Abnahme und Dokumentation der jeweiligen Produktionsstufe |
-| [SVG Architecture](../SVG_ARCHITECTURE.md) | Modulare Bühne, Stilgrenzen, Fokus und Interaktion |
+| [SVG Architecture](../ensemble/SVG_ARCHITECTURE.md) | Modulare Bühne, Stilgrenzen, Fokus und Interaktion |
 
 ## Der Produktionsprozess
 
@@ -29,7 +29,18 @@ Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente en
 
 Der neu freigegebene Cover-Master ist die verbindliche Designreferenz für die zugehörigen Assets. Erst jetzt werden Charakter, Kostüm und Requisiten im Detail definiert. Kulissen werden als eigenständige musikalische Welten entwickelt; ihre Grenzen entstehen im SVG. Genrespezifische Typografie vermittelt die individuelle Stimme des Kätzchens durch separat animierbare Expressionen. Nur benötigte modulare Assets werden produziert.
 
-Die Render-Queries definieren für jeden Asset-Typ die Auftragsanweisung, Anhänge, Referenz-Geltungsbereiche und das Ausgabeformat. Sie sind von den motivspezifischen Bildprompts getrennt und können im vorgesehenen Unterverzeichnis `render-queries/` geführt werden.
+## Manuals und Operatoren
+
+Die Manuals beschreiben den Ablauf, die Eingabeparameter und die Ablageorte. Für jeden Asset-Typ gibt es einen Art-Direction-Auftrag zur Erstellung der Bildspezifikation und einen separaten Render-Auftrag. Die TXT-Dateien liegen unter render-queries/; die daraus entstandenen genrespezifischen Bildprompts bleiben eigenständige Markdown-Dokumente.
+
+| Asset-Typ | Manual | Art Direction | Bildproduktion |
+|---|---|---|---|
+| Cover | [Manual](covers/COVER_MANUAL.md) | [Generator-Auftrag](render-queries/cover-generation.txt) | [Render-Auftrag](render-queries/covers.txt) |
+| Charakter | [Manual](characters/CHARACTER_MANUAL.md) | [Generator-Auftrag](render-queries/character-generation.txt) | [Render-Auftrag](render-queries/characters.txt) |
+| Kostüm | [Manual](costumes/COSTUME_MANUAL.md) | [Generator-Auftrag](render-queries/costume-generation.txt) | [Render-Auftrag](render-queries/costumes.txt) |
+| Requisite | [Manual](props/PROP_MANUAL.md) | [Generator-Auftrag](render-queries/prop-generation.txt) | [Render-Auftrag](render-queries/props.txt) |
+| Hintergrund | [Manual](backgrounds/BACKGROUND_MANUAL.md) | [Generator-Auftrag](render-queries/background-generation.txt) | [Render-Auftrag](render-queries/backgrounds.txt) |
+| Typografie | [Manual](typography/TYPOGRAPHY_MANUAL.md) | [Generator-Auftrag](render-queries/typography-generation.txt) | [LET'S GO!](render-queries/typography-lets_go.txt) · [AGAIN?](render-queries/typography-again.txt) |
 
 ## Retro-Synth-Wave – Referenzimplementierung
 
@@ -38,15 +49,15 @@ Retro-Synth-Wave war die erste veröffentlichte musikalische Version und dient a
 | Zweck | Stand / Dokument |
 |---|---|
 | Historische Cover-Prompts | Entwicklungsdokumentation, keine aktiven Referenzen |
-| [Neuer Cover-Prompt](covers/retro_synth_wave.md) | Phase A: Motiv ausgewählt |
-| [Character Asset](characters/retro_synth_wave.md) | Variante 1 künstlerisch ausgewählt |
-| [Wardrobe Asset](costumes/retro_synth_wave.md) | Variante 1 künstlerisch ausgewählt |
-| [Typography](typography/retro_synth_wave.md) | LET'S GO! Variante 2 und AGAIN? Variante 1 künstlerisch ausgewählt |
-| [Prop Asset](props/retro_synth_wave.md) | Produktion noch offen |
-| [Background Asset](backgrounds/retro_synth_wave.md) | Produktion noch offen |
+| [Neuer Cover-Prompt](covers/retro_synth_wave.md) | Neues Cover künstlerisch ausgewählt |
+| [Character Asset](characters/retro_synth_wave.md) | Künstlerisch ausgewählt |
+| [Wardrobe Asset](costumes/retro_synth_wave.md) | Künstlerisch ausgewählt |
+| [Typography](typography/retro_synth_wave.md) | Beide Expressionen künstlerisch ausgewählt; AGAIN? mit neuer cyanfarbener Gestaltung |
+| [Prop Asset](props/retro_synth_wave.md) | Künstlerisch ausgewählt |
+| [Background Asset](backgrounds/retro_synth_wave.md) | Künstlerisch ausgewählt |
 
 Die Übersicht dokumentiert die bisherigen künstlerischen Entscheidungen, nicht den Abschluss sämtlicher technischer Prüfungen oder Nutzungsfreigaben. Referenz- und Publikationsfreigaben sind gemäß FAQA separat zu dokumentieren. Historische Dateien bleiben getrennt erhalten, soweit ihre Verwendung geklärt ist.
 
-[Zur Musikrichtung](../styles/retro_synth_wave.md) · [Zum Hauptprojekt](../README.md)
+[Zur Musikrichtung](../styles/retro_synth_wave.md) · [Zum Backstage-Making-of](../backstage/retro_synth_wave.md) · [Zum Hauptprojekt](../README.md)
 
 **7,8. LET'S GO!**

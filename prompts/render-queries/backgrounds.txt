@@ -1,15 +1,11 @@
-Bitte erstelle auf Grundlage des beigefügten Hintergrund-Prompts eine eigenständig verwendbare Hintergrundkulisse für unser interaktives SVG-Ensemble.
+Erzeuge auf Grundlage des beigefügten Background-Prompts und des Visual Canon einen eigenständigen modularen Bühnenhintergrund für die im Background-Prompt angegebene Musikrichtung.
 
-Das beigefügte Cover dient als verbindliche Referenz für die visuelle Welt, Architektur, Farbpalette, Lichtstimmung, Materialien und Atmosphäre.
+Das freigegebene Cover dient als Referenz für Umgebung, Farbgebung, Lichtstimmung und musikalische Identität.
 
-Die Komposition darf entsprechend dem Hintergrund-Prompt angepasst und erweitert werden, damit ausreichend Platz für separat platzierte Charakter-Assets entsteht.
+Das Character-Asset dient ausschließlich als Referenz für die kompositorische Integration, Perspektive und Beleuchtung. Übernimm weder den Charakter noch dessen scheinbaren Bildhintergrund.
 
-Die Kulisse soll auch ohne die später hinzugefügten Charaktere räumlich vollständig und glaubwürdig wirken.
+Erzeuge eine vollständige rechteckige Umgebung in dem im Background-Prompt festgelegten Seitenverhältnis (standardmäßig 4:5, sofern passend), ohne Figuren, Typografie, Requisiten, Rahmen oder vorgefertigte Transparenzübergänge.
 
-Keine Kätzchen, keine Darsteller, keine separat vorgesehenen Vordergrund-Requisiten und keine Albumtypografie.
+Die spätere Maskierung und Integration erfolgen unabhängig im SVG.
 
-Berücksichtige die vorgesehene Bodenebene und Beleuchtungsrichtung für die spätere Integration der Charakter-Assets.
-
-Bei Abweichungen zwischen dem allgemeinen visuellen Kanon und dem motivspezifischen Hintergrund-Prompt hat der Hintergrund-Prompt Vorrang.
-
-Bitte generiere jetzt das Hintergrund-Asset.
+Rendere das Bild.

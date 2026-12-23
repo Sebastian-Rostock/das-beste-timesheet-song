@@ -1,89 +1,50 @@
+# CATS – Cover Manual v7.8
 
-## **1. Chat – Art Direction**
+*Phase A — Creative Cover Production*
 
-Anhängen:
+Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Manual steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
 
-- `COVER_PROMPT_GENERATOR.md`
-- `VISUAL_CANON.md`
-- `COVER_TEMPLATE.md`
+Grundlagen: [Visual Canon](../VISUAL_CANON.md) · [Production Guidelines](../PRODUCTION_GUIDELINES.md) · [FAQA Guidelines](../FAQA_GUIDELINES.md).
 
-Die musikalischen Style-Tags aus `music/retro_synth_wave.md` setzt du in den Input-Bereich des Prompt-Generators ein. Verwende dafür eine Kopie, damit unsere allgemeine Vorlage erhalten bleibt.
+## 1. Text-Chat – Art Direction
 
-Deine Auftragsanweisung:
+Aus `prompts/music/retro_synth_wave.md` die musikalischen Style-Tags entnehmen. Sofern die Tags noch in der zugehörigen Stilseite stehen, zunächst in den Musikprompt übernehmen; keine Tags erfinden.
 
-````text
-Bitte entwickle anhand des beigefügten Cover Prompt Generators, des visuellen Kanons und der musikalischen Style-Tags einen eigenständigen englischsprachigen Bildprompt für Retro-Synth-Wave.
+Eine Arbeitskopie von `prompts/COVER_PROMPT_GENERATOR.md` erstellen. Im Input-Bereich Genre und musikalische Style-Tags einsetzen. Optionale künstlerische Vorgaben nur bei tatsächlichem Bedarf ergänzen; sonst die freie Interpretation zulassen. Die allgemeine Vorlage unverändert lassen.
 
-Nutze das Cover-Template als flexible Strukturvorlage. Lass ausreichend künstlerischen Spielraum und priorisiere die emotionale Identität der Musik.
+In einem frischen Text-Chat anhängen:
 
-Erstelle ausschließlich den Bildprompt als Markdown-Dokument. Generiere noch kein Bild.
-````
+- `Arbeitskopie von prompts/COVER_PROMPT_GENERATOR.md` — ausgefüllter Generator (private Arbeitsdatei)
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen
+- `prompts/COVER_TEMPLATE.md` — flexible, nicht verpflichtende Strukturvorlage
 
-Das Ergebnis speicherst du unter `prompts/covers/retro_synth_wave.md`.
+Den Inhalt von [`prompts/render-queries/cover-generation.txt`](../render-queries/cover-generation.txt) als Chat-Nachricht senden. Die TXT-Datei enthält hier den Art-Direction-Auftrag, nicht den Render-Auftrag.
 
-## **2. Chat – Bildproduktion**
+Erwartetes Ergebnis: ausschließlich ein eigenständiger englischer Bildprompt als Markdown. Noch kein Bild. Die gewählte Fassung unter `prompts/covers/retro_synth_wave.md` speichern; alternative Promptentwürfe und die ausgefüllte Generatorkopie im privaten Archiv aufbewahren.
 
-Anhängen:
+## 2. Bild-Chat – Coverproduktion
 
-- Den neu entstandenen Bildprompt.
-- `VISUAL_CANON.md`
+In einem frischen Bild-Chat ausschließlich die für diesen Auftrag benötigten Dateien anhängen:
 
-**Keine historischen Bilder, keine alten Cover-Prompts.**
+- `prompts/covers/retro_synth_wave.md` — genrespezifischer Bildprompt
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen
 
-````text
-Bitte generiere ein eigenständiges Albumcover auf Grundlage des beigefügten Bildprompts und des visuellen Kanons.
+**Keine historischen Cover, keine alten Prompts und keine Bilder aus anderen Musikrichtungen anhängen.**
 
-Die musikalische Stimmung und die künstlerische Wirkung stehen im Vordergrund. Nutze den gestalterischen Freiraum des Prompts.
+Den Inhalt von [`prompts/render-queries/covers.txt`](../render-queries/covers.txt) als Chat-Nachricht senden. Die TXT-Datei ist der ausführbare Render-Auftrag; der genrespezifische Markdown-Prompt bleibt die Motivbeschreibung.
 
-Bitte rendere jetzt das Bild.
-````
+Bei mehreren künstlerischen Promptvarianten (z. B. A und B) jeweils unabhängig rendern. Eine Variante genügt als Ausgangspunkt; mehrere Prompts sind ein freiwilliges Experiment.
 
-Ich würde zunächst **zweimal unabhängig rendern**, möglichst in zwei frischen Chats mit denselben Dokumenten. Wenn eines der Bilder überzeugt, reicht das vollkommen.
+## Auswahl, Prüfung und Ablage
 
-Ein drittes Rendering ist kein Pflichtprogramm. § 17 der FAQA-Richtlinien ist zu beachten. 😉
+- Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
+- Auf emotionale Identität, Komposition, vollständige Pflichttexte und quadratisches Format achten. Nicht jedes Detail muss perfekt sein.
+- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset Review Template](../ASSET_REVIEW_TEMPLATE.md) verwenden.
+- Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
+- Die optimierte, freigegebene WebP-Datei unter `styles/covers/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
 
-## **3. Wo kommen die Bilder hin?**
+Das passende Thumbnail aus dem freigegebenen Master ableiten und unter `styles/thumbs/retro_synth_wave.webp` aktualisieren. Erst nach Freigabe zur Referenznutzung darf dieses Cover Grundlage der Phase B werden. Bei einem neuen Cover prüfen, ob bereits veröffentlichte modulare Assets weiterhin passen.
 
-Hier würde ich die bereits bestehende Verzeichnisstruktur beibehalten und Prompts und Bilder getrennt speichern.
+**MIAU.**
 
-&#x20;**public-repo/**
-
-&#x20;**prompts/**
-
-&#x20;music/
-
-&#x20;covers/
-
-&#x20;retro_synth_wave.md
-
-&#x20;**styles/**
-
-&#x20;covers/
-
-&#x20;retro_synth_wave.webp
-
-Das endgültig freigegebene Cover
-
-&#x20;**private-repo/**
-
-&#x20;renders_archive/
-
-&#x20;retro_synth_wave/
-
-&#x20;render-01.png
-
-&#x20;render-02.png
-
-So bleiben die unbearbeiteten Masterbilder und die alternativen Renderings in deinem privaten Produktionsarchiv. Öffentlich erscheint nur das ausgewählte Cover.
-
-## **4. Unser Experiment**
-
-Besonders spannend finde ich, dass wir jetzt erstmals unseren **Cover Prompt Generator wirklich erproben**. Wir wissen noch nicht, welche Szene er für Retro-Synth-Wave entwickeln wird.
-
-Vielleicht sitzen wir wieder an einer Küstenstraße. Vielleicht entsteht aber eine völlig andere, ebenso überzeugende Achtzigerjahre-Welt.
-
-Genau diese Überraschung wollen wir zulassen.
-
-**Der CFDO erteilt den Produktionsauftrag, aber führt nicht persönlich jede Pfote.**
-
-MIAU. 🐾
+Der CFDO erteilt den Produktionsauftrag, aber führt nicht persönlich jede Pfote.

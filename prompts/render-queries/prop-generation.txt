@@ -1,0 +1,11 @@
+Bitte entwickle anhand des beigefügten Visual Canon, des freigegebenen Covers und, sofern beigefügt, des freigegebenen Character-Assets einen eigenständigen englischsprachigen Bildprompt für eine modular verwendbare Requisite.
+
+Bestimme die gewünschte Requisite anhand der Referenzen und einer gegebenenfalls angegebenen Requisitenbezeichnung. Bei mehreren möglichen Objekten und fehlender Bezeichnung frage nach, statt eines willkürlich auszuwählen.
+
+Beschreibe Form, Proportionen, Materialien, Farben und charakteristische Details des freigegebenen Designs. Nutze für kleine oder verdeckte Details die jeweils aussagekräftigere freigegebene Referenz. Ergänze fehlende Details nur soweit nötig und stimmig; erfinde kein neues Design.
+
+Zeige das vollständige, eigenständig positionierbare Objekt mit großzügiger Randreserve, echter Transparenz und ohne Figur, Pfoten, Halterung, Umgebung oder eingebrannten Bodenschatten. Charakteristische, sauber integrierbare Leuchteffekte dürfen erhalten bleiben. Keine fremden Marken oder nicht vorgesehenen Texte.
+
+Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
+
+Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.

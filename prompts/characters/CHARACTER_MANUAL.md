@@ -1,29 +1,45 @@
-## **1. Render-Auftrag**
+# CATS – Character Manual v7.8
 
-Öffne einen frischen Bild-Chat und hänge ausschließlich diese drei Dateien an:
+*Phase B — Modular Production*
 
-- Das neue offizielle Cover.
-- Den neuen Charakter-Prompt.
-- `VISUAL_CANON.md`.
+Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Manual steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
 
-Den Cover-Prompt B benötigen wir hierbei nicht.
+Grundlagen: [Visual Canon](../VISUAL_CANON.md) · [Production Guidelines](../PRODUCTION_GUIDELINES.md) · [FAQA Guidelines](../FAQA_GUIDELINES.md).
 
-````text
-Bitte erstelle auf Grundlage des beigefügten Charakter-Prompts ein freigestelltes Ganzkörper-Asset für unser interaktives CATS-SVG-Ensemble.
+## 1. Text-Chat – Bildprompt entwickeln
 
-Das beigefügte freigegebene Cover ist die verbindliche visuelle Referenz für das individuelle Kätzchen, seinen Stilisierungsgrad, sein Kostüm, seine Frisur, seine Accessoires und seine Smartcard.
+Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 fortfahren. Andernfalls in einem frischen Text-Chat die folgenden Eingabeparameter bereitstellen:
 
-Bewahre insbesondere die sympathische Ausstrahlung und den semi-realistischen cinematic CGI-Stil der Figur.
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen.
+- `styles/covers/retro_synth_wave.webp` — für die Referenznutzung freigegebenes Cover.
+- Optional: `prompts/music/retro_synth_wave.md` — musikalische Style-Tags und gegebenenfalls ergänzende Regievorgaben als Chat-Text.
 
-Ergänze die auf dem Cover nicht sichtbaren Kostümdetails entsprechend der Charakterspezifikation.
+Den Inhalt von [`prompts/render-queries/character-generation.txt`](../render-queries/character-generation.txt) als Chat-Nachricht senden. Optionale Regievorgaben bei Bedarf an den Auftrag anhängen. Keine allgemeine Vorlage überschreiben.
 
-Das Kätzchen muss einschließlich Ohren, Schwanz, Schuhen, sämtlicher Accessoires und Smartcard vollständig sichtbar sein.
+Die individuelle Figur einschließlich Fell, Augenfarbe, Kostüm, Accessoires und sichtbaren Requisiten beschreiben. Fehlende Details wie Schuhe sinnvoll ergänzen, nicht die Cover-Perspektive als verbindlich übernehmen. Für das Ensemble wird eine vollständige, eigenständig komponierbare Figur benötigt.
 
-Keine Umgebung, keine Typografie, kein Bodenschatten. Transparenter Hintergrund mit echtem Alphakanal.
+Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/characters/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
-Bitte generiere jetzt ausschließlich das Charakter-Asset.
-````
+## 2. Bild-Chat – Charakterproduktion
 
-## **2. Anzahl der Renderings**
+In einem frischen Bild-Chat ausschließlich die für diesen Auftrag benötigten Dateien anhängen:
 
-Auch hier würde ich zwei unabhängige Renderings versuchen. Anders als bei der Cover-Produktion verwenden wir aber nur **einen Charakter-Prompt**, denn das Design ist jetzt festgelegt.
+- `styles/covers/retro_synth_wave.webp` — neu erzeugtes, für die Referenznutzung freigegebenes Cover
+- `prompts/characters/retro_synth_wave.md` — genrespezifischer Bildprompt
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen
+
+Der Cover-Prompt ist nicht zusätzlich erforderlich; das freigegebene Bild bestimmt die visuelle Identität.
+
+Den Inhalt von [`prompts/render-queries/characters.txt`](../render-queries/characters.txt) als Chat-Nachricht senden. Die TXT-Datei ist der ausführbare Render-Auftrag; der genrespezifische Markdown-Prompt bleibt die Motivbeschreibung.
+
+## Auswahl, Prüfung und Ablage
+
+- Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
+- Identität, sympathische Ausstrahlung, vollständige Ohren, Pfoten, Schwanz, Schuhe und Accessoires prüfen. Die Freistellung muss echt sein; kein eingebrannter Bodenschatten.
+- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset Review Template](../ASSET_REVIEW_TEMPLATE.md) verwenden.
+- Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
+- Die optimierte, freigegebene WebP-Datei unter `assets/characters/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
+
+Der freigegebene Charakter ergänzt das Cover als verbindliche Referenz für das vollständige Kostüm und die Requisiten. Bei späterer Komposition dient er auch als Perspektiv- und Beleuchtungsreferenz.
+
+**MIAU.**

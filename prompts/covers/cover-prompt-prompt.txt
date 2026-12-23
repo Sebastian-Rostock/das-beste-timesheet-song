@@ -1,5 +1,0 @@
-Bitte entwickle anhand des beigefügten Cover Prompt Generators, des visuellen Kanons und der musikalischen Style-Tags einen eigenständigen englischsprachigen Bildprompt für Retro-Synth-Wave.
-
-Nutze das Cover-Template als flexible Strukturvorlage. Lass ausreichend künstlerischen Spielraum und priorisiere die emotionale Identität der Musik.
-
-Erstelle ausschließlich den Bildprompt als Markdown-Dokument. Generiere noch kein Bild.

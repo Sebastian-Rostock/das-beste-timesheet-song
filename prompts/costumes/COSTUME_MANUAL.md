@@ -1,29 +1,45 @@
+# CATS – Costume Manual v7.8
 
-## **1. Render-Auftrag**
+*Phase B — Wardrobe Department*
 
-Im frischen Render-Chat anhängen:
+Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Repositorys. In diesem Manual steht `retro_synth_wave` beispielhaft für die Genre-ID; für eine andere Musikrichtung wird sie in allen genrespezifischen Pfaden ersetzt. Allgemeine Richtlinien und Render-Queries bleiben unverändert.
 
-- Freigegebenes Cover.
-- Freigegebenes Character-Asset.
-- Neuen Kostüm-Prompt.
-- `VISUAL_CANON.md`.
+Grundlagen: [Visual Canon](../VISUAL_CANON.md) · [Production Guidelines](../PRODUCTION_GUIDELINES.md) · [FAQA Guidelines](../FAQA_GUIDELINES.md).
 
-````text
-Bitte erstelle auf Grundlage des beigefügten Kostüm-Prompts ein Bild für den Backstage-Kostümfundus unseres CATS-Projekts.
+## 1. Text-Chat – Bildprompt entwickeln
 
-Das freigegebene Cover und das freigegebene Ganzkörper-Charakterbild sind die verbindlichen visuellen Referenzen. Das Charakterbild hat hinsichtlich des vollständigen Kostüms und seiner Accessoires Vorrang.
+Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 fortfahren. Andernfalls in einem frischen Text-Chat die folgenden Eingabeparameter bereitstellen:
 
-Reproduziere dasselbe Kostüm einschließlich Schnitt, Farben, Materialien, Bändern, Schmuck, Kopfhörern und Schuhen.
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen.
+- `styles/covers/retro_synth_wave.webp` — für die Referenznutzung freigegebenes Cover.
+- `assets/characters/retro_synth_wave.webp` — freigegebenes Ganzkörper-Asset.
+- Optional: `prompts/music/retro_synth_wave.md` — musikalische Style-Tags und gegebenenfalls ergänzende Regievorgaben als Chat-Text.
 
-Das Kostüm befindet sich nach erfüllter Mission ohne seinen Darsteller im gemeinsamen Fundus.
+Den Inhalt von [`prompts/render-queries/costume-generation.txt`](../render-queries/costume-generation.txt) als Chat-Nachricht senden. Optionale Regievorgaben bei Bedarf an den Auftrag anhängen. Keine allgemeine Vorlage überschreiben.
 
-Besondere Aufmerksamkeit gilt dem maßgefertigten Kleiderbügel: Zwei eindeutig erkennbare, konstruktiv integrierte Katzenohren und ein funktionaler Aufhängehaken. Beide Ohrenspitzen sollen oberhalb des Jackenkragens sichtbar bleiben.
+Das vollständige Kostüm, seine Materialien, Accessoires und den katzenohrigen Kleiderbügel beschreiben. Keine Figur erzeugen. Das Charakterbild hat für Details des vollständigen Kostüms Vorrang.
 
-Keine Kätzchen, keine Menschen und keine Schaufensterpuppen.
+Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/costumes/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
-Bitte generiere jetzt das Kostümfundus-Bild.
-````
+## 2. Bild-Chat – Kostümfundus
 
-## **2. Abnahmekriterien für den Kleiderbügel**
+In einem frischen Bild-Chat ausschließlich die für diesen Auftrag benötigten Dateien anhängen:
 
-Zunächst wieder zwei unabhängige Renderings, sofern nötig.
+- `styles/covers/retro_synth_wave.webp` — neu erzeugtes, für die Referenznutzung freigegebenes Cover
+- `assets/characters/retro_synth_wave.webp` — freigegebenes Ganzkörper-Asset
+- `prompts/costumes/retro_synth_wave.md` — genrespezifischer Bildprompt
+- `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen
+
+Den Inhalt von [`prompts/render-queries/costumes.txt`](../render-queries/costumes.txt) als Chat-Nachricht senden. Die TXT-Datei ist der ausführbare Render-Auftrag; der genrespezifische Markdown-Prompt bleibt die Motivbeschreibung.
+
+## Auswahl, Prüfung und Ablage
+
+- Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
+- Kostümtreue und Zubehör prüfen: Schwerkraft, funktionierende Aufhängung, sichtbare Katzenohren und anatomisch passende Handschuhe, sofern vorhanden. Die Kulisse darf als Fundus sichtbar bleiben.
+- Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset Review Template](../ASSET_REVIEW_TEMPLATE.md) verwenden.
+- Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
+- Die optimierte, freigegebene WebP-Datei unter `assets/costumes/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
+
+Das Bild benötigt normalerweise keinen Alphakanal. Es wird insbesondere in `backstage/retro_synth_wave.md` verwendet. Bei geringfügigen, nicht störenden Abweichungen gilt § 17 FAQA.
+
+**MIAU.**

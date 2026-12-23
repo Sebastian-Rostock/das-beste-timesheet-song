@@ -1,0 +1,11 @@
+Bitte entwickle anhand des beigefügten Visual Canon, des freigegebenen Covers und des freigegebenen Character-Assets einen eigenständigen englischsprachigen Bildprompt für die Präsentation des Kostüms im gemeinsamen Backstage-Fundus.
+
+Bewahre Schnitt, Farben, Materialien, Verschlüsse, Schmuck, Schuhe und sämtliche zum freigegebenen Design gehörenden Accessoires. Das vollständige Character-Asset hat bei Kostümdetails Vorrang; das Cover ergänzt die musikalische Identität und Lichtstimmung. Erfinde keine zusätzlichen modischen Elemente ohne Anlass.
+
+Beschreibe eine glaubwürdig arrangierte Garderobe ohne Darstellerin, Mensch oder Schaufensterpuppe. Nutze einen funktionalen Kleiderbügel mit zwei konstruktiv integrierten Katzenohren und sichtbarem Aufhängehaken. Die Kleidungsstücke sollen plausibel hängen oder aufliegen, die Accessoires sinnvoll angeordnet sein. An vorhandene Handschuhe und ihre zur Figur passende Anatomie denken.
+
+Die Umgebung darf den warmen Backstage-Charakter unterstützen, soll jedoch nicht vom Kostüm ablenken. Es soll ein eigenständiges, stimmiges Kostümfoto entstehen.
+
+Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
+
+Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.

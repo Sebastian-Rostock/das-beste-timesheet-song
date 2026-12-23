@@ -1,0 +1,11 @@
+Bitte entwickle anhand des beigefügten Visual Canon und des freigegebenen Covers einen eigenständigen englischsprachigen Bildprompt für ein modular verwendbares, freigestelltes Ganzkörper-Charakterbild.
+
+Das Cover ist die verbindliche visuelle Referenz für die individuelle Figur, Fellzeichnung, Stilisierung, Kostüm, Frisur, Accessoires und sichtbare Requisiten. Beschreibe diese Merkmale konkret. Entwickle eine zur musikalischen Identität passende, ausdrucksstarke Ganzkörperpose für das Ensemble, ohne die Kameraperspektive des Covers zwingend zu übernehmen.
+
+Ergänze nur die für das Ganzkörperbild benötigten, nicht sichtbaren Details (etwa Schuhe) passend zum freigegebenen Design. Unterscheide beobachtete Merkmale von kreativen Ergänzungen; bei sichtbaren Augen bestimme eine natürliche, freundliche Augenfarbe.
+
+Beschreibe eine vollständige Silhouette mit Ohren, Pfoten, Schwanz, Schuhen und benötigten Accessoires. Alle Bestandteile müssen innerhalb des Bildrandes liegen. Echte Transparenz, keine Umgebung, keine Typografie und kein eingebrannter Bodenschatten. Bewahre die individuelle sympathische Ausstrahlung und den im Visual Canon beschriebenen Stil.
+
+Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
+
+Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.

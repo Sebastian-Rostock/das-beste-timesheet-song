@@ -1,0 +1,15 @@
+Bitte entwickle anhand des beigefügten Visual Canon, des freigegebenen Covers und des freigegebenen Character-Assets einen eigenständigen englischsprachigen Bildprompt für einen modularen Bühnenhintergrund.
+
+Nutze das Cover als Referenz für die musikalische Identität, Umgebung, Farbgebung, Lichtstimmung und Atmosphäre.
+
+Nutze das Character-Asset ausschließlich als Referenz für Perspektive, Beleuchtung, Größenverhältnisse und spätere kompositorische Integration.
+
+Entwickle eine eigenständige rechteckige Bildwelt mit ausreichend freier Standfläche und seitlichen Reserven für die dynamische Erweiterung im SVG-Ensemble. Das Seitenverhältnis 4:5 dient als Ausgangspunkt, sofern keine andere Komposition sinnvoller erscheint.
+
+Der Hintergrund soll keine Figuren, separat verwalteten Requisiten, Typografie, Rahmen, Genregrenzen oder vorgefertigten Transparenzübergänge enthalten.
+
+Priorisiere die emotionale Identität der Musikrichtung und die spätere modulare Verwendbarkeit des Bildes.
+
+Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
+
+Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.

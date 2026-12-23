@@ -1,8 +1,8 @@
 Bitte erstelle auf Grundlage des beigefügten Requisiten-Prompts ein eigenständig verwendbares Requisiten-Asset für unser CATS-Projekt.
 
-Das beigefügte Cover und gegebenenfalls das Charakter-Asset dienen als verbindliche visuelle Referenzen für Form, Farben, Materialien, Oberflächenstruktur und charakteristische Designelemente der Requisite.
+Das beigefügte Cover und, sofern vorhanden, das freigegebene Charakter-Asset dienen als verbindliche visuelle Referenzen für Form, Farben, Materialien, Oberflächenstruktur und charakteristische Designelemente der Requisite.
 
-Es handelt sich um dieselbe Requisite wie auf dem Cover, nicht um ein neues Design.
+Es handelt sich um dieselbe Requisite wie in den freigegebenen Referenzen, nicht um ein neues Design. Bei verdeckten Details hat das spezifischere freigegebene Referenzbild Vorrang.
 
 Das Objekt soll vollständig sichtbar und entsprechend dem Requisiten-Prompt ausgerichtet sein.
 

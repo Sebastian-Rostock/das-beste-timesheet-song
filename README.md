@@ -16,9 +16,9 @@ Dieser Song ist ein **privates, liebevolles Spaß-Projekt** aus dem ganz normale
 
 ---
 
-### Inspiration & Produktion (100 % lokal mit ACE-Step & ComfyUI)
+### Inspiration & Produktion (Musik lokal mit ACE-Step & ComfyUI)
 
-*Das beste Timesheet – 7,8* wurde **vollständig lokal auf dem eigenen Rechner mit ACE-Step in ComfyUI** gerendert.
+Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigenen Rechner mit ACE-Step in ComfyUI** gerendert.
 
 * **Entstehung & Vorgeschichte:** Die Tradition begann vor über einem Jahr mit den monatlichen Kätzchen-Bildern für unsere CATS-Erinnerungsmails. Anfang 2026 entdeckte ich dann **ACE-Step in ComfyUI** für mich und spielte viel damit. Der allererste musikalische Versuch zur Zeiterfassung war noch ein [➜ kurzes, vertontes Gedicht](styles/prototyp.md). Parallel dazu arbeitete ich an einem anderen Song-Projekt und konnte alles, was ich dabei über Arrangement, Phonetik und Workflows gelernt habe, direkt hier anwenden – so wuchs aus der kleinen Idee schließlich dieses ausgewachsene Spaß-Projekt.
 
@@ -49,6 +49,16 @@ Was geschieht mit ihren Kostümen und Requisiten, wenn die Mission erfüllt ist?
 
 * <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [➜ Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
 * <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [➜ CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
+
+[Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
+
+## Forschung & Entwicklung
+
+Aus den ursprünglichen Cover-Prompts entwickelte sich ein kreatives Experiment über die Verbindung von Musik, Bildsprache, Inszenierung und nachvollziehbarer KI-gestützter Produktion.
+
+* [➜ Entwicklungsjournal](docs/DEVELOPMENT_JOURNAL.md) – Entstehung, Experimente und Erkenntnisse.
+* [➜ Bildprompts & Produktionsvorlagen](prompts/README.md) – Vom musikalischen Style-Tag zum eigenständigen Bildasset.
+* [➜ Richtlinien und technische Dokumentation](docs/README.md) – Corporate Design, feline Qualitätssicherung und interaktive SVG-Bühne.
 
 ---
 

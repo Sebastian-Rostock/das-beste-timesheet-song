@@ -1,0 +1,21 @@
+# Forschung & Entwicklung – Das CATS-Universum
+
+Aus einem Song über die monatliche Zeiterfassung wurde ein kreatives Experiment über Musik, Bildsprache, Inszenierung und nachvollziehbare Produktionsprozesse.
+
+Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und die Methoden seiner Entwicklung. Die Fachspezifikationen liegen weiterhin bei den jeweils zuständigen Produktionsbereichen.
+
+| Dokument | Inhalt |
+|---|---|
+| [Entwicklungsjournal](DEVELOPMENT_JOURNAL.md) | Entstehungsgeschichte, Experimente und Erkenntnisse |
+| [Corporate Design Guidelines v7.8](CORPORATE_DESIGN_GUIDELINES.md) | Gemeinsame Projektidentität und medienübergreifende Gestaltung |
+| [Visueller Kanon](../prompts/VISUAL_CANON.md) | Figuren, musikalische Welten und gemeinsame Bildsprache |
+| [Produktionsdokumentation](../prompts/README.md) | Prompt-Engineering, Manuals und Produktionsabläufe |
+| [FAQA Guidelines](../prompts/FAQA_GUIDELINES.md) | Feline Qualitätssicherung |
+| [SVG Architecture](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
+| [CATICONS Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Katzenisierte Piktogramme und Ohrenspezifikation |
+
+Die vollständige Dokumentationspflicht bleibt freiwillig.
+
+[Zum Hauptprojekt](../README.md) · [Hinter die Kulissen](../backstage/README.md)
+
+**MIAU.**

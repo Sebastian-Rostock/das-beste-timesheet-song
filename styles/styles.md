@@ -10,12 +10,12 @@ Alle Varianten dieses Songs wurden lokal mit **ACE-Step 1.5 in ComfyUI** gerende
 
 ---
 
-Die folgende Übersicht sortiert die Musikrichtungen nach dem dramaturgischen Verlauf eines perfekten Erfassungstages. Ein Klick auf die Musikrichtung führt direkt zur jeweiligen Unterseite mit den detaillierten Prompts und Beschreibungen.
+Die folgende Übersicht sortiert die Musikrichtungen nach dem dramaturgischen Verlauf eines perfekten Erfassungstages. Ein Klick auf die Musikrichtung führt direkt zur jeweiligen Unterseite mit den Beschreibungen, Musikvarianten und Produktionsinformationen.
 
 |Cover|Musikrichtung, Emotion & Bezug zur Story|
 |:---:|:---|
 |[![](thumbs/dreamy_electropop.webp)](covers/dreamy_electropop.webp)|**[➜ Dreamy Electropop](dreamy_electropop.md)** – *intim, warm, geborgen, sanft*<br>➜ Play Audio [01](../audio/dreamy_electropop_1.mp3) / [02](../audio/dreamy_electropop_2.mp3)<br>Sanfte, elektronische Klänge, die den Start des Arbeitstages begleiten.|
-|[![](thumbs/retro_synth_wave.webp)](covers/retro_synth_wave.webp)|**[➜ Retro-Synth-Wave](retro_synth_wave.md)** – *nostalgisch, treibend, neonfarben*<br>➜ Play Audio [01](../audio/retro_synth_wave_1.mp3) / [02](../audio/retro_synth_wave_2.mp3) / [03](../audio/retro_synth_wave_3.mp3) / [04](../audio/retro_synth_wave_4.mp3)<br>Nostalgischer, treibender Sound für den morgendlichen System-Login.|
+|[![](thumbs/retro_synth_wave.webp)](covers/retro_synth_wave.webp)|**[➜ Retro-Synth-Wave](retro_synth_wave.md)** – *nostalgisch, treibend, neonfarben*<br>➜ Play Audio [01](../audio/retro_synth_wave_1.mp3) / [02](../audio/retro_synth_wave_2.mp3) / [03](../audio/retro_synth_wave_3.mp3) / [04](../audio/retro_synth_wave_4.mp3)<br>Nostalgischer, treibender Sound für den morgendlichen System-Login.<br>[Hinter den Kulissen](../backstage/retro_synth_wave.md)|
 |[![](thumbs/neon_synth_wave.webp)](covers/neon_synth_wave.webp)|**[➜ Neon-Synth-Wave](neon_synth_wave.md)** – *cyberpunk, elektrisierend, tech-fokussiert*<br>➜ Play Audio [01](../audio/neon_synth_wave_1.mp3) / [02](../audio/neon_synth_wave_2.mp3) / [03](../audio/neon_synth_wave_3.mp3) <br>Cyberpunk-Vibes für die hochmoderne, digitale Zeiterfassung.|
 |[![](thumbs/lazrpop.webp)](covers/lazrpop.webp)|**[➜  Lazrpop](lazrpop.md)** – *futuristisch, energetisch, synthetisch*<br>➜ Play Audio [01](../audio/lazrpop_1.mp3) / [02](../audio/lazrpop_2.mp3) / [03](../audio/lazrpop_3.mp3) / [04](../audio/lazrpop_4.mp3)<br>Futuristischer, energetischer Pop-Sound für schnelles Tippen im Takt.|
 |[![](thumbs/kawaii_future_bass.webp)](covers/kawaii_future_bass.webp)|**[✖ Kawaii Future Bass](todo.md)** – *niedlich, elektronisch, zuckersüß*<br>✖ Play Audio<br>Zuckersüße Klänge, ideal abgestimmt auf das flauschige CATS-Kätzchen.|

@@ -1,0 +1,13 @@
+Bitte entwickle anhand des beigefügten Visual Canon, des freigegebenen Covers und des freigegebenen Character-Assets einen eigenständigen englischsprachigen Bildprompt in Markdown für die beiden emotionalen typografischen Expressionen des Genres.
+
+Nutze Cover und Figur als Referenzen für musikalische Stimmung, Materialästhetik, Farbpalette und Persönlichkeit. Entwickle eine gemeinsame typografische Identität mit zwei bewusst unterschiedlichen emotionalen Gesten und dominanten Farbpaletten.
+
+Gliedere den Bildprompt mindestens in Creative Direction, Primary Expression — LET'S GO!, Secondary Expression — AGAIN? und Technical Requirements.
+
+LET'S GO! ist der euphorische, entschlossene Ausruf. AGAIN? ist die humorvolle, etwas zurückhaltende Rückfrage. Erhalte die typografische Verwandtschaft, ohne identische Farbe, Dynamik, Größe oder Gestik vorzuschreiben. Übertrage keine spezifischen Neonfarben oder Materialien aus anderen Genres.
+
+Lege die exakte Schreibweise beider Expressionen fest. Beschreibe beide als einzeln zu rendernde, separat animierbare Schriftzüge mit echter Transparenz, großzügiger Randreserve und guter Lesbarkeit in reduzierter Größe. Keine Figuren, Szenen, zusätzlichen Texte oder Hintergrundflächen. Das gemeinsame Projektlogo ist nicht Bestandteil dieses Prompts.
+
+Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
+
+Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.
