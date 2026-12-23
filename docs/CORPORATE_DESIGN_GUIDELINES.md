@@ -24,6 +24,14 @@ Das Projekt verbindet Musik, Text, Bild, Inszenierung, technische Entwicklung un
 
 **Die gesamte Unternehmung erfolgt mit größtmöglicher Ernsthaftigkeit.**
 
+### Grundsatz der emotionalen Gesamtwirkung
+
+Sämtliche wahrnehmbaren Bestandteile des Gesamtwerks tragen zu seiner emotionalen Wirkung bei.
+
+Bild, Sprache, Musik, Typografie, Farbe, Licht, Raum, Bewegung und Interaktion werden als zusammengehörige Ausdrucksmittel verstanden.
+
+Gestalterische und technische Entscheidungen sind daher nicht ausschließlich hinsichtlich ihrer isolierten Funktion, sondern auch hinsichtlich ihrer Wirkung auf die wahrnehmende Person und ihres Beitrags zum Gesamterlebnis zu beurteilen.
+
 ---
 
 ## § 1 – Identität des Gesamtwerkes
@@ -103,15 +111,18 @@ Eine verbindliche Farbpalette wird erst mit der gestalterischen Freigabe der gem
 
 ## § 6 – Optische Hervorhebung verdienter Darstellerinnen
 
-Die erfolgreiche Übernahme des Fokus darf durch eine angemessene goldene Ausstrahlung kenntlich gemacht werden.
+Lichtsaum und Kontrastschatten sind hinsichtlich Farbe,
+Intensität, Ausdehnung und Versatz individuell auf das
+jeweilige Asset und dessen Umgebung abzustimmen.
 
-Ein weicher, an der Silhouette orientierter Lichtsaum kann dabei die Trennung von Figur und Umgebung unterstützen. Bei transparenten Bildassets soll er aus dem Alphakanal abgeleitet und als separater Effekt angewendet werden, damit die ursprüngliche Bilddatei unverändert bleibt.
+Während die goldene Aura der Hervorhebung fokussierter
+Darsteller dient, können typografische Assets sowohl
+durch helle Lichtsäume als auch durch dunkle Schatten
+in ihrer Lesbarkeit unterstützt werden.
 
-Die Aura soll mit dem Fokus entstehen und mit dessen Aufhebung wieder verschwinden. Sie darf weder die Figur überstrahlen noch die Bedeutung der übrigen Ensemblemitglieder herabsetzen.
-
-Bei leuchtenden Schriftzügen kann ein dezenter dunkler Schatten die Lesbarkeit verbessern. Eine zusätzliche Lichtquelle ist dort nicht grundsätzlich erforderlich.
-
-Die Aura ist ein optionaler Gestaltungsbaustein und bleibt bis zur erfolgreichen Erprobung eine Entwurfsempfehlung. Ihre Intensität darf je nach musikalischer Welt variieren.
+Die Effekte werden unabhängig von den Bilddateien
+definiert und verändern die freigegebenen Master-Assets
+nicht.
 
 Die Würde der Darstellerin ist dabei zu wahren. Eine Verwechslung mit einem radioaktiven Kleinsäugetier ist auszuschließen.
 
@@ -244,6 +255,7 @@ Die Auswahl des Schuhwerks hat unter Berücksichtigung der musikalischen Identit
 Die Anzahl der goldenen Verzierungen allein stellt kein hinreichendes Freigabekriterium dar.
 
 ## § 17 — Szenische und musikalische Requisiten
+
 Requisiten dürfen der musikalischen Identität, der atmosphärischen Gestaltung oder der Vermittlung der zentralen Handlung dienen.
 
 Die persönliche Mitführung sämtlicher Requisiten durch den darstellenden Mitarbeiter ist nicht erforderlich.
@@ -251,9 +263,22 @@ Die persönliche Mitführung sämtlicher Requisiten durch den darstellenden Mita
 Insbesondere ist die gleichzeitige Bedienung einer Trommel, einer Laterne und einer Smartcard aus Gründen der begrenzten Pfotenkapazität nicht vorzusehen.
 
 ## § 18 — Feline Icon Compliance
+
 Funktionsbezogene Piktogramme sind unter Wahrung ihrer semantischen Erkennbarkeit angemessen zu katzenisieren.
 
 Die Anbringung von Katzenohren allein entbindet nicht von der Verpflichtung zur funktionalen Verständlichkeit.
+
+## § 19 – Musikrichtungsspezifische Bewegungsgestaltung
+
+Die Bewegungsgestaltung ist Bestandteil der musikalischen und emotionalen Identität einer Musikwelt.
+
+Animationsgeschwindigkeit, Bewegungsverlauf, Einblendungsreihenfolge und visuelle Betonung sollen den Charakter, die Energie und die Atmosphäre der jeweiligen Musikrichtung unterstützen.
+
+Die gemeinsame Interaktionslogik des Ensembles bleibt dabei erhalten. Ihre gestalterische Ausprägung darf jedoch zwischen den Musikrichtungen variieren.
+
+Konkrete Animationsparameter werden musikrichtungsspezifisch geführt und nicht als allgemeingültige Konstanten festgeschrieben.
+
+Eine Deutschpunk-Darstellerin ist nicht verpflichtet, die Bühne mit der Gelassenheit einer Dreamy-Darstellerin zu betreten.
 
 ---
 
