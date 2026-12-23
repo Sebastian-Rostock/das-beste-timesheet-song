@@ -429,6 +429,34 @@ Nicht jede Untersuchung benötigt ein erfolgreiches Ergebnis.
 
 Auch die Erkenntnis, dass eine Idee nicht funktioniert, ist ein Ergebnis.
 
+## 20. Über sich selbst hinauswachsen
+
+Was ursprünglich als humorvolles Lied über die monatliche
+Zeiterfassung begann, entwickelte sich zunehmend zu einem
+interdisziplinären kreativen Erfahrungsraum.
+
+Wir beschäftigen uns mit Musikproduktion, visueller Gestaltung,
+Kostümbild, Bühnenbild, Typografie, Dramaturgie, Softwareentwicklung
+und technischer Dokumentation.
+
+Dabei lernen wir diese Disziplinen nicht isoliert kennen,
+sondern erleben unmittelbar, wie sie sich gegenseitig
+beeinflussen und bereichern.
+
+Der besondere Wert liegt im aktiven Gestalten. Wir betrachten
+nicht nur die Ergebnisse anderer, sondern treffen eigene
+Entscheidungen, entwickeln Ideen weiter und erschaffen etwas,
+das wiederum andere Menschen erleben können.
+
+Im gemeinsamen Gespräch entstand dafür eine sehr persönliche
+und treffende Formulierung:
+
+> Ich lebe mehr, weil ich mehr und intensiver erlebe.
+
+Nicht jeder Mehrwert eines Projekts muss von Anfang an
+beabsichtigt gewesen sein. Manchmal ist gerade der Weg
+dorthin die wertvollste Entdeckung.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

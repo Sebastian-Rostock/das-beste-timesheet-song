@@ -301,6 +301,35 @@ not a mandatory production quota.
 An approved masterpiece does not require three additional
 masterpieces merely to satisfy procedural requirements.
 
+## 20. Protection of Creative Curiosity
+
+The joy of discovery, experimentation and creation
+is a production objective in its own right.
+
+Unplanned insights, spontaneous enthusiasm and
+production-related laughter are explicitly encouraged.
+
+Occasional goosebumps do not require separate
+approval by Feline Art & Quality Assurance.
+
+## § 21 — Creative Direction and Render Prompt Preservation
+
+Creative direction and executable render prompts
+represent distinct levels of asset specification.
+
+- Creative direction describes the intended identity,
+  appearance, purpose and emotional character.
+- Render prompts describe the concrete visual and
+  technical realization of that intent.
+
+Both should be preserved whenever available.
+
+Creative direction files use the suffix `-direction.md`.
+Approved render prompts retain the canonical asset name.
+
+Historical assets are not required to provide
+retrospectively reconstructed production documents.
+
 ---
 
 *Different cats. Different costumes. Same mission.*

@@ -243,6 +243,18 @@ Die Auswahl des Schuhwerks hat unter Berücksichtigung der musikalischen Identit
 
 Die Anzahl der goldenen Verzierungen allein stellt kein hinreichendes Freigabekriterium dar.
 
+## § 17 — Szenische und musikalische Requisiten
+Requisiten dürfen der musikalischen Identität, der atmosphärischen Gestaltung oder der Vermittlung der zentralen Handlung dienen.
+
+Die persönliche Mitführung sämtlicher Requisiten durch den darstellenden Mitarbeiter ist nicht erforderlich.
+
+Insbesondere ist die gleichzeitige Bedienung einer Trommel, einer Laterne und einer Smartcard aus Gründen der begrenzten Pfotenkapazität nicht vorzusehen.
+
+## § 18 — Feline Icon Compliance
+Funktionsbezogene Piktogramme sind unter Wahrung ihrer semantischen Erkennbarkeit angemessen zu katzenisieren.
+
+Die Anbringung von Katzenohren allein entbindet nicht von der Verpflichtung zur funktionalen Verständlichkeit.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*
