@@ -11,8 +11,9 @@ Jeden Monat aufs Neue dürfen (und müssen) unterschiedliche Kätzchen ihr ganz 
 | Musikwelt | Aus dem Fundus |
 |:---:|:---|
 | [<img src="../assets/costumes/retro_synth_wave.webp" width="160" alt="Retro-Synth-Wave-Kostüm">](retro_synth_wave.md) | **[Retro-Synth-Wave](retro_synth_wave.md)** – Die erste musikalische Dimension. Schimmernde Achtzigerjahre-Garderobe, leuchtende Smartcard und ein Auftritt im Neonlicht.<br><img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> [Casting, Kostüm, Requisiten, Bühnenbild und Typografie](retro_synth_wave.md) |
+| [<img src="../assets/costumes/arabian_trap.webp" width="160" alt="Arabian-Trap-Kostüm">](arabian_trap.md) | **[Arabian Trap](arabian_trap.md)** – Die zweite musikalische Dimension. Violett-goldene Garderobe, hypnotische Percussion und ein Auftritt im warmen Licht der nächtlichen Stadt.<br><img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> [Casting, Kostüm, Requisiten, Bühnenbild und Typografie](arabian_trap.md) |
 
-Der Fundus wächst mit jeder neu aufbereiteten Musikwelt. Jede Darstellerin übernimmt ihre eigene Version derselben Mission.
+Der Fundus wächst mit jeder neu aufbereiteten Musikwelt. Jedes Kätzchen übernimmt seine eigene Version derselben Mission.
 
 ## Die Abteilung für normgerechte Katzenisierung
 
