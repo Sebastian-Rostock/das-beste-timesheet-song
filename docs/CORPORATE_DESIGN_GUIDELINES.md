@@ -233,6 +233,16 @@ Titel, Embleme und Expressionen sollen die musikalische Inszenierung unterstütz
 
 Musikalisch erkennbare Requisiten und Instrumente können die Verbindung zwischen Bild und Klang verstärken. Ihre Darstellung ist dann besonders erwünscht, wenn sie die emotionale Identität der Musik unterstützt, wie die Trommel im ausgewählten Arabian-Trap-Cover.
 
+## § 16 — Ergänzende Definition nicht sichtbarer Kostümbestandteile
+
+Kostümbestandteile, die im offiziellen Cover nicht oder nicht hinreichend sichtbar sind, dürfen im Rahmen der Character Production genrespezifisch ausgestaltet werden.
+
+Nach erfolgter Freigabe gelten diese Bestandteile als verbindlicher Bestandteil des jeweiligen Kostüms.
+
+Die Auswahl des Schuhwerks hat unter Berücksichtigung der musikalischen Identität, der farblichen Gesamtkohärenz und der heroischen Standfestigkeit zu erfolgen.
+
+Die Anzahl der goldenen Verzierungen allein stellt kein hinreichendes Freigabekriterium dar.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*

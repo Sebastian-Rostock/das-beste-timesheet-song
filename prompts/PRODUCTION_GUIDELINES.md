@@ -284,6 +284,23 @@ Define applicable rules through the repository's `.gitattributes` configuration.
 
 > Jede Textzeile endet mit einem normgerechten Line Feed. Eine zusätzliche Wagenrückführung ist nur aus nachgewiesenen betrieblichen Gründen zulässig.
 
+## 19. Controlled Variation (2×2 Method)
+
+The preferred asset production workflow consists of two
+independently generated prompts, each rendered twice.
+
+- The Visual Canon defines the stable creative identity.
+- Prompt variation explores different creative interpretations.
+- Render variation explores different visual executions.
+- Final selection is based on coherence, emotional impact
+  and suitability for the intended purpose.
+
+The 2×2 method is a preferred exploration strategy,
+not a mandatory production quota.
+
+An approved masterpiece does not require three additional
+masterpieces merely to satisfy procedural requirements.
+
 ---
 
 *Different cats. Different costumes. Same mission.*
