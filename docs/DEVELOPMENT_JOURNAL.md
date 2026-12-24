@@ -465,6 +465,36 @@ Kolleginnen und Kollegen sollen die Erkenntnisse ohne
 vermeidbare sprachliche Hürden nachvollziehen und auf ihre
 eigenen Projekte übertragen können.
 
+## Dialogbasierte Softwareentwicklung mit KI
+
+Anforderungen müssen nicht vollständig ausformuliert sein, bevor ihre technische Erkundung beginnt.
+
+Im fortlaufenden Dialog zwischen Mensch und KI können Anforderungen, Lösungswege, Architekturentscheidungen und Abnahmekriterien gemeinsam entstehen und sich anhand konkreter Ergebnisse weiterentwickeln. Die Menschen behalten die Verantwortung für Zielsetzung, gestalterische Beurteilung und Freigabe.
+
+Die erforderliche Struktur entsteht aus den Erkenntnissen des Projekts, ohne dass formale Prozessschritte den kreativen und technischen Arbeitsfluss unnötig unterbrechen müssen. Dokumentation bewahrt das gewonnene Wissen und ermöglicht dessen Übertragung auf andere Projekte und die Fortsetzung über einzelne Gespräche hinaus.
+
+## Die Bühne als deklaratives System
+
+Aus dem Wunsch, einzelne Lichtsäume unmittelbar im Browser zu verändern, entstand ein weiterer Architekturgedanke: Die technische Bühne wird einmal beschrieben, ihre Musikwelt- und Asset-Parameter werden unabhängig davon konfiguriert.
+
+Der Generator übersetzt JSON in lesbare CSS-Instanzklassen und SVG-Strukturen. Der Browser dient als Licht- und Regiepult: Werte können direkt verändert, beurteilt und in die maßgebliche Konfiguration übernommen werden. Die generische Zustandssteuerung bleibt unabhängig vom Genre.
+
+Auch die Golden Seam hat eine weitere Bedeutung gewonnen: Die wandernde Maske kann Elemente einer bereits existierenden Welt enthüllen. Nicht jede dramaturgische Bewegung muss als Eigenbewegung einer Figur umgesetzt werden.
+
+Prototyp 05 untersucht diese Ideen auf Basis der freigegebenen Komposition 04.1. Die Architektur bleibt ein Experiment, bis insbesondere die Browserwirkung und die gestalterische Parametrierbarkeit von der Regie abgenommen wurden.
+
+## Der Bilderrahmen als Ordnungsprinzip (05.1)
+
+Beim Browser-Test von Prototyp 05 zeigte sich, dass die Figuren beim Fokuswechsel sprangen und das Licht ohne Übergang erschien. Der generierte Code enthielt außerdem für jeden Fokuszustand die Geometriewerte sämtlicher Welten.
+
+Im Dialog wurde eine einfachere Struktur erkennbar: Jede Welt befindet sich in einem der vier Zustände EVEN, LEFT, CENTER oder RIGHT. Ihre Geometrie lässt sich aus wenigen allgemeinen Größen und ihrer Position ableiten. Es bedarf keiner quadratisch wachsenden Sammlung individueller Fallunterscheidungen.
+
+Gleichzeitig wurde die gestalterische Bedeutung des goldenen Rahmens weiter präzisiert. Die Welt ist eine eigenständige Bühne, deren Figuren, Requisiten und atmosphärische Effekte ihre gemeinsame Grenze respektieren. Die Zeichenreihenfolge muss deshalb nicht bei jedem Fokuswechsel neu organisiert werden. Ein möglicher späterer Übergang über die Weltgrenze ist eine bewusste Ausnahme, keine Standardfunktion.
+
+Die Erweiterungsrichtung ist eine eigenständige Regieentscheidung. Die gemeinsame Bühne erlaubt eine Erweiterung nach links, rechts oder beidseitig, ohne dass Hintergrund und Figur ihren räumlichen Bezug zueinander verlieren.
+
+Die technische Vereinfachung entstand hier unmittelbar aus der gestalterischen Beobachtung — und nicht aus einer abstrakten Optimierungsaufgabe.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

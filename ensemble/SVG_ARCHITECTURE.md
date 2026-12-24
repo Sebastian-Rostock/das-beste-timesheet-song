@@ -113,3 +113,18 @@ Fokus-Choreografie und Kontrasteffekte werden individuell pro Stil beziehungswei
 In Prototyp 04.1 wurden eine goldene Figuren-Aura, ein heller Lichtsaum für Arabian Trap AGAIN? und getrennte Kontrasteffekte pro Schriftzug umgesetzt. Größenverhältnisse, Timing und Ground Lock blieben unverändert. Die statischen Ansichten und Geometrietests wurden geprüft; interaktive Browserwirkung und Performance bleiben zu untersuchen.
 
 Das Konfigurationsschema wird erst stabilisiert, nachdem weitere musikalische Welten die tatsächlichen Anforderungen sichtbar gemacht haben.
+
+### Vorrang deklarativer Inszenierung
+
+Bühnengeometrie, visuelle Zustände und Animationsparameter sollen soweit möglich zur Generierungszeit bestimmt und deklarativ durch SVG und CSS beschrieben werden.
+
+JavaScript dient primär der Zustandsverwaltung und der Verarbeitung von Interaktionen. Laufzeitberechnungen sind auf jene Aufgaben zu beschränken, die eine dynamische Berechnung tatsächlich erfordern.
+
+### Interaktive gestalterische Parametrierbarkeit
+Gestaltungsrelevante Parameter sollen im erzeugten SVG möglichst als verständlich benannte und unmittelbar wirksame CSS-Variablen verfügbar sein. Ihre Veränderung während der visuellen Begutachtung soll ohne erneute Generierung möglich sein. Freigegebene Werte werden anschließend in die maßgebliche Konfiguration übernommen.
+
+### Grundsatz der räumlichen Bühnenintegrität
+
+Jede musikalische Welt bildet einen eigenständigen visuellen und räumlichen Gestaltungsbereich. Figuren, Requisiten, Typografie und atmosphärische Effekte unterliegen grundsätzlich dessen gemeinsamer Begrenzung.
+
+Die Erweiterungsrichtung einer Musikwelt ist Bestandteil ihrer individuellen Inszenierung. Die räumliche Orientierung des Betrachters und die Kontinuität der Darstellung sind dabei zu bewahren.

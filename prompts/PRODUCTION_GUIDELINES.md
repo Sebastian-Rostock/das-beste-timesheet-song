@@ -351,6 +351,10 @@ Wesentliche Architekturvorgaben, Sicherheit und Datenintegrität sind dennoch w�
 
 Der Zweck eines Prototyps ist es, zu entdecken, was gebaut werden soll, bevor perfektioniert wird, wie es gebaut wird.
 
+## 23. Die Integrität der Welt
+
+Jede Musikwelt besitzt ihre eigene räumliche Integrität. Charaktere, Requisiten, Typografie und atmosphärische Effekte respektieren ihre Grenzen. Das Überschreiten dieser Grenzen ist keine technische Selbstverständlichkeit, sondern eine bewusste dramaturgische Entscheidung.
+
 ---
 
 *Different cats. Different costumes. Same mission.*
