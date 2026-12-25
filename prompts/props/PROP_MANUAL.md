@@ -41,6 +41,8 @@ Den Inhalt von [`prompts/render-queries/props.txt`](../render-queries/props.txt)
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
 - Die optimierte, freigegebene WebP-Datei unter `assets/props/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
 
-Falls die Requisitenabteilung später mehr als ein Objekt pro Genre produziert, ist eine Erweiterung der Namenskonvention möglich, z. B. `retro_synth_wave-smartcard.webp` für die Smartcard. Die derzeitige Ein-Requisiten-Struktur bleibt gültig.
+Für neue Genres mit mehreren Requisiten gilt die erprobte Namenskonvention `<genre-id>-<asset-id>.webp` und entsprechend `.md` für den Render-Prompt. Bestehende Ein-Requisiten-Dateien bleiben unverändert.
+
+Große szenische Requisiten (z. B. Taiko-Trommel, Klavier, Standarte oder Terminal) dürfen funktional notwendige Standfüße oder Gestelle beinhalten. Diese sind Teil des Objekts, keine zusätzliche Präsentationshalterung. Boden und Bodenschatten bleiben getrennt. Bei Bedarf diese Vorgabe als konkrete Regie dem Render-Auftrag anhängen; ein textlich eingebettetes Objekt wird nicht zusätzlich als separate Requisite an derselben Position platziert.
 
 **MIAU.**

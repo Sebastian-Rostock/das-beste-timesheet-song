@@ -495,6 +495,22 @@ Die Erweiterungsrichtung ist eine eigenständige Regieentscheidung. Die gemeinsa
 
 Die technische Vereinfachung entstand hier unmittelbar aus der gestalterischen Beobachtung — und nicht aus einer abstrakten Optimierungsaufgabe.
 
+## Selbstbeschreibende Bühne und plattformunabhängige Erzeugung (05.2)
+
+Die Browser-Erprobung bestätigte die CSS-basierte Kalibrierung der Lichtsaumparameter. Beim dunkelvioletten AGAIN? von Arabian Trap wirkten ein heller Saum mit `--rim-color: #f4e490` und `--rim-width: 1.0px` überzeugend. Sprechende Asset- und Gruppenbezeichner, explizite Konfigurationsfelder sowie getrennte x/y- und width/height-Werte machen das System verständlicher. Unter Windows funktionierte der Aufruf über `py`; ein fehlerhaftes Umlaut-Encoding wurde durch ausdrückliche UTF-8-Verarbeitung behoben. Die Beobachtungen beziehen sich auf die getestete Prototypfassung, nicht auf eine plattformübergreifende Vollabnahme.
+
+## Cover-Auswahl als Wahrnehmungsexperiment – 25. Dezember 2026
+
+Die Cover für alle elf realisierten Musikrichtungen sind künstlerisch ausgewählt. Die neuen Besetzungen wurden nicht nach isolierter Bildqualität gewählt, sondern nach ihrer emotionalen Passung, anatomischen Glaubwürdigkeit und ihrem Beitrag zum Ensemble. Patina, Wolle, holografische Textilien und Brokat transportieren unterschiedliche Signale. Ähnliche Musikstile dürfen visuell verwandt bleiben, ohne gleichförmig zu werden.
+
+Besonders deutlich wurde das bei Cinematic Pop (1-2, einladende Begeisterung) und Symphonic Epic Pop (1-1, gemeinschaftliche Erhabenheit). Der Katzenchor und das Katzenorchester eröffnen Möglichkeiten für zusätzliche Besetzungen. Bei Cyber Tribal (1-2) trägt die ruhige Hauptfigur eine Welt voller rhythmischer und zeremonieller Kraft. Nicht ausgewählte Varianten können irgendwann als alternative Besetzungen oder kleine Geschichten zurückkehren.
+
+Die konkreten künstlerischen Auswahlgründe und Requisitenplanungen stehen auf den jeweiligen [Backstage-Seiten](../backstage/README.md). Die Auswahl ist von technischen Prüfungen, Referenz- und Publikationsfreigaben zu unterscheiden.
+
+## Das Theater hinter der Bühne
+
+Die reale Entwicklung und die fiktive Welt beginnen einander zu spiegeln. Schneider, Requisiteure, Beleuchter und Bühnenbauer können in kleinen Geschichten die Arbeit verkörpern, die tatsächlich im Produktionsprozess geschieht. Der Gedanke würdigt auch die weniger sichtbaren Mitwirkenden in echten Projekten. Das [Theateruniversum](../backstage/THEATER_UNIVERSE.md) hält diese Möglichkeiten bewusst offen.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

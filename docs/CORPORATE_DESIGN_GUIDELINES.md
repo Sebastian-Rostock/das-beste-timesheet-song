@@ -286,7 +286,7 @@ Die Sprache eines Dokuments richtet sich nach seinem primären Adressaten und se
 
 Für Menschen bestimmte Richtlinien, Manuals, Architektur- und Entwicklungsdokumentation sowie die Projektpräsentation werden grundsätzlich auf Deutsch verfasst. Etablierte englische Fachbegriffe, Eigennamen und Akronyme dürfen erhalten bleiben, sofern sie der Verständlichkeit dienen.
 
-Ausführbare Bild- und Musikprompts, Prompt-Generator-Anweisungen und Render-Queries bleiben entsprechend dem erprobten Produktionsablauf englischsprachig. Der visuelle Kanon dient Menschen und Modellen als gemeinsame Referenz; seine normativen Inhalte werden einmalig auf Deutsch geführt. Konkrete englischsprachige Prompt-Formulierungen dürfen als solche gekennzeichnet erhalten bleiben.
+Ausführbare Bild- und Musikprompts bleiben entsprechend dem erprobten Produktionsablauf englischsprachig. Die bestehenden deutschsprachigen Render-Queries und Operatoranweisungen bleiben erhalten; Modelle erhalten die eigentlichen Motiv- und Musikprompts weiterhin auf Englisch. Der visuelle Kanon dient Menschen und Modellen als gemeinsame Referenz; seine normativen Inhalte werden einmalig auf Deutsch geführt. Konkrete englischsprachige Prompt-Formulierungen dürfen als solche gekennzeichnet erhalten bleiben.
 
 Dateinamen, Verzeichnisse, Quellcode und Konfigurationsschlüssel folgen weiterhin den etablierten englischsprachigen Konventionen. Die bestehenden Dokumentidentitäten und Verweise bleiben erhalten.
 
@@ -300,13 +300,25 @@ Eine musikalische Welt darf über ihren aktuell sichtbaren Ausschnitt hinaus aus
 
 Die zeitweilige Unsichtbarkeit einer Darstellerin stellt keine Einschränkung ihrer Existenzberechtigung dar.
 
-## § – Die Selbstbeschreibungsfähigkeit
+## § 22 – Die Selbstbeschreibungsfähigkeit
 
 Konfigurationen und generierte Strukturen sollen ihre Bedeutung möglichst aus sich selbst heraus vermitteln. Implizites Wissen ist zu minimieren. Ein Mensch soll das System auch ohne spezialisierte Entwicklungswerkzeuge verstehen, untersuchen und verändern können.
 
-## § – Plattformunabhängigkeit
+## § 23 – Plattformunabhängigkeit
 
 Die Engine darf sich nicht auf implizite Einstellungen des Betriebssystems verlassen. Zeichenkodierung, Zeilenenden und andere plattformabhängige Eigenschaften sind ausdrücklich festzulegen.
+
+## § 24 – Bedeutungsträger und emotionale Wahrnehmung
+
+Jeder wahrnehmbare Gestaltungskanal ist ein potenzieller Bedeutungsträger. Seine bewusste Gestaltung ermöglicht es, nicht nur Informationen zu vermitteln, sondern auch das emotionale Erleben des Betrachters zu unterstützen.
+
+Mimik, Blick, Haltung, Material, Farbe, Licht, Architektur, Typografie, Bewegung, musikalische Mehrstimmigkeit und Pausen wirken im Zusammenspiel. Ihre Wirkung ist kontextabhängig und nicht bei allen Betrachtern identisch. Technische Parameter unterstützen eine gestalterische Absicht; sie konfigurieren keine Gefühle unmittelbar.
+
+## § 25 – Das Ensemble hinter dem Ensemble
+
+Auch die Mitwirkenden außerhalb des Rampenlichts gehören zur Welt des Theaters. Historische und alternative Besetzungen dürfen eine eigene spätere Inszenierung oder Geschichte erhalten. Die Freigabe als historische Dokumentation ist nicht mit der Verwendung als Produktionsreferenz gleichzusetzen.
+
+Die erzählerischen Möglichkeiten werden im [Theateruniversum](../backstage/THEATER_UNIVERSE.md) gepflegt. Eine verpflichtende Darstellung aller Mitwirkenden ist nicht vorgesehen.
 
 ---
 

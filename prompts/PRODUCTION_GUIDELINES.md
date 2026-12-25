@@ -351,17 +351,23 @@ Wesentliche Architekturvorgaben, Sicherheit und Datenintegrität sind dennoch w�
 
 Der Zweck eines Prototyps ist es, zu entdecken, was gebaut werden soll, bevor perfektioniert wird, wie es gebaut wird.
 
-## 23. Die Integrität der Welt
+## 24. Die Integrität der Welt
 
 Jede Musikwelt besitzt ihre eigene räumliche Integrität. Charaktere, Requisiten, Typografie und atmosphärische Effekte respektieren ihre Grenzen. Das Überschreiten dieser Grenzen ist keine technische Selbstverständlichkeit, sondern eine bewusste dramaturgische Entscheidung.
 
-## 24. Eigenständigkeit im Ensemble
+## 25. Eigenständigkeit im Ensemble
 
 Ein Asset ist nicht allein nach seiner individuellen Qualität zu beurteilen, sondern auch nach seinem Beitrag zur Vielfalt des gesamten Ensembles. Wiederkehrende Gestaltungsmittel dürfen je nach Musikwelt unterschiedliche emotionale Bedeutungen erhalten.
 
-## 25. ...
+## 26. Wahrnehmbare Gestaltungskanäle
 
-Jeder wahrnehmbare Gestaltungskanal ist ein potenzieller Bedeutungsträger. Seine bewusste Gestaltung ermöglicht es, nicht nur Informationen zu vermitteln, sondern auch das emotionale Erleben des Betrachters zu unterstützen.
+Für die medienübergreifende Wirkung gilt [§ 24 der Corporate Design Guidelines](../docs/CORPORATE_DESIGN_GUIDELINES.md). Material, Kontrast, Mimik und Bewegung sind im Verwendungskontext zu beurteilen, nicht allein als isolierte technische Eigenschaften.
+
+## 27. Historische und alternative Besetzungen
+
+Nicht ausgewählte Renderings können im privaten Archiv mit Auswahlgrund und möglicher späterer Erzählidee bewahrt werden. Eine alternative Besetzung zur gleichen Musik erhält bei Aktivierung eine eigene Referenzentscheidung und bei Bedarf eigene Asset-Namen. Erst eine ausdrückliche Freigabe eröffnet ihre Verwendung in der modularen Produktionskette.
+
+Der aktuelle Cover-Master und die historisch dokumentierten Prompts bleiben unterscheidbar. Siehe [Theateruniversum](../backstage/THEATER_UNIVERSE.md).
 
 ---
 
