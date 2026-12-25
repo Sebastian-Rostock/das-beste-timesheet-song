@@ -2,7 +2,7 @@
 
 Die vollständigen Cover-Prompts werden als eigenständige Markdown-Dokumente entwickelt. Sie übersetzen die musikalische Identität in eine eigenständige Bildidee. Banner-Assets, Kostüme und Requisiten werden bei Bedarf separat produziert und für die SVG-Bühne bzw. Backstage-Galerie wiederverwendet. Die freigegebenen Bilddateien liegen unter assets/, Albumcover und Thumbnails weiterhin unter styles/.
 
-Die Richtlinien und Manuals erklären den Ablauf auf Deutsch; die ausführbaren Prompt-Generatoren, genrebezogenen Bild- und Musikprompts sowie Render-Queries bleiben auf Englisch. Ein konkretes englisches Prompt-Feld kann unverändert aus einem Generator übernommen werden.
+Die Richtlinien und Manuals erklären den Ablauf auf Deutsch; die genrebezogenen Bild- und Musikprompts sowie der englische Cover-Prompt-Generator bleiben auf Englisch. Die vorhandenen deutschsprachigen Render-Queries bleiben als Operatoranweisungen erhalten. Ein konkretes englisches Prompt-Feld kann unverändert aus einem Generator übernommen werden.
 
 ## Grundlagen
 
@@ -43,6 +43,26 @@ Die Manuals beschreiben den Ablauf, die Eingabeparameter und die Ablageorte. Fü
 | Requisite | [Manual](props/PROP_MANUAL.md) | [Generator-Auftrag](render-queries/prop-generation.txt) | [Render-Auftrag](render-queries/props.txt) |
 | Hintergrund | [Manual](backgrounds/BACKGROUND_MANUAL.md) | [Generator-Auftrag](render-queries/background-generation.txt) | [Render-Auftrag](render-queries/backgrounds.txt) |
 | Typografie | [Manual](typography/TYPOGRAPHY_MANUAL.md) | [Generator-Auftrag](render-queries/typography-generation.txt) | [LET'S GO!](render-queries/typography-lets_go.txt) · [AGAIN?](render-queries/typography-again.txt) |
+
+## Nächste Render-Runde – Ganzkörperfiguren
+
+Für die neun weiteren künstlerisch ausgewählten Cover liegen die englischen Figurenprompts vor. In einem frischen Bild-Chat jeweils den ausgewählten Cover-Master, den verlinkten Figurenprompt und den [visuellen Kanon](VISUAL_CANON.md) anhängen. Dann [Figuren-Render-Auftrag](render-queries/characters.txt) senden. Gemäß [Figurenhandbuch](characters/CHARACTER_MANUAL.md) auswählen und freigeben. Die sichtbaren Merkmale des Masters haben Vorrang; kreative Ergänzungen für Schuhe/untere Kleidung sind ausdrücklich als Vorschlag gekennzeichnet.
+
+| Musikwelt | Cover-Variante | Figur | Regie, Requisiten und weitere Assets |
+|---|---|---|---|
+| Deutschpop-Rock | 2-1 | [Render-Prompt](characters/deutschpop_rock.md) | [Backstage](../backstage/deutschpop_rock.md) |
+| Deutschpunk | 1-1 | [Render-Prompt](characters/deutschpunk.md) | [Backstage](../backstage/deutschpunk.md) |
+| Dreamy Electropop | 2-1a | [Render-Prompt](characters/dreamy_electropop.md) | [Backstage](../backstage/dreamy_electropop.md) |
+| Lazrpop | 2-1 | [Render-Prompt](characters/lazrpop.md) | [Backstage](../backstage/lazrpop.md) |
+| Neon-Synth-Wave | 1-2 | [Render-Prompt](characters/neon_synth_wave.md) | [Backstage](../backstage/neon_synth_wave.md) |
+| Desert Dream Pop | 1-2 | [Render-Prompt](characters/desert_dream_pop.md) | [Backstage](../backstage/desert_dream_pop.md) |
+| Cyber-Tribal | 1-2 | [Render-Prompt](characters/cyber_tribal.md) | [Backstage](../backstage/cyber_tribal.md) |
+| Cinematic Pop | 1-2 | [Render-Prompt](characters/cinematic_pop.md) | [Backstage](../backstage/cinematic_pop.md) |
+| Symphonic Epic Pop | 1-1 | [Render-Prompt](characters/symphonic_epic_pop.md) | [Backstage](../backstage/symphonic_epic_pop.md) |
+
+Nach der Figurenauswahl folgen detaillierte Kostüm-, Requisiten-, Hintergrund- und Typografie-Prompts auf Grundlage der freigegebenen Referenzen. Die Backstage-Seiten enthalten dafür bereits die Regie. Große szenische Objekte, Chor und Orchester sind zunächst Optionen, keine neuen verpflichtenden Engine-Typen.
+
+Arabian Trap und Retro-Synth-Wave besitzen bereits ihre modularen Bildwelten. [Historische Cover-Prompts](covers/historical/README.md) sind getrennt von den aktiven Produktionsreferenzen erhalten.
 
 ## Retro-Synth-Wave – Referenzimplementierung
 

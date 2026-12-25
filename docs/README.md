@@ -8,6 +8,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 |---|---|
 | [Entwicklungsjournal](DEVELOPMENT_JOURNAL.md) | Entstehungsgeschichte, Experimente und Erkenntnisse |
 | [Corporate Design Guidelines v7.8](CORPORATE_DESIGN_GUIDELINES.md) | Gemeinsame Projektidentität und medienübergreifende Gestaltung |
+| [Theateruniversum](../backstage/THEATER_UNIVERSE.md) | Erzählerische Identität, Werkstätten und historische Besetzungen |
 | [Visueller Kanon](../prompts/VISUAL_CANON.md) | Figuren, musikalische Welten und gemeinsame Bildsprache |
 | [Produktionsdokumentation](../prompts/README.md) | Prompt-Engineering, Manuals und Produktionsabläufe |
 | [FAQA-Richtlinien](../prompts/FAQA_GUIDELINES.md) | Feline Qualitätssicherung |

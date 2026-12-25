@@ -45,12 +45,16 @@ Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigene
 
 Unterschiedliche Kätzchen, unterschiedliche Kostüme, unterschiedliche musikalische Welten – und doch immer dieselbe Mission: das perfekte Timesheet. Genau wie ihre menschlichen Vorbilder dürfen (und müssen) die kleinen Helden ihr ganz persönliches Meisterwerk vollbringen.
 
-Was geschieht mit ihren Kostümen und Requisiten, wenn die Mission erfüllt ist?
+Was geschieht mit ihren Kostümen und Requisiten, wenn die Mission erfüllt ist? Und wer hat die Bühne gebaut, die Stoffe genäht und das Licht eingestellt?
+
+Aus der kleinen CATS-Erinnerungsmail wurde eine persönliche Abenteuerreise: Aus Bildern wurden Musikwelten, aus Cover-Auswahl kreative Regie und aus einer SVG-Komposition eine gemeinsam entwickelte Bühne. Im Dialog mit KI entstehen Anforderungen, Entwürfe, Experimente und Erkenntnisse Schritt für Schritt, ohne die Freude am Entdecken zu verlieren.
+
+Hinter der Bühne öffnet sich nun das [Timesheet-Theateruniversum](backstage/THEATER_UNIVERSE.md): eine Welt auch für diejenigen, die den Auftritt der Sänger erst ermöglichen.
 
 * <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [➜ Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
 * <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [➜ CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
 
-[Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
+[Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Arabian Trap folgte; die Cover der übrigen neun gerenderten Musikrichtungen sind inzwischen künstlerisch ausgewählt. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
 
 ## Forschung & Entwicklung
 
