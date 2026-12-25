@@ -80,14 +80,12 @@ Aus den ursprünglichen Cover-Prompts entwickelte sich ein kreatives Experiment 
 
 ## Lizenz, Urheberrecht & Markenhinweise
 
-### 1. Eigene Inhalte (Texte, Prompts & ComfyUI-Workflows)
-Songtexte, Interpretationen, Style-/Image-Prompts sowie die modularen ComfyUI-Workflows stammen von **Sebastian Rostock** und stehen – soweit urheberrechtlich geschützt – unter der Lizenz **[Creative Commons BY-NC-SA 4.0](LICENSE)** (für nicht geschützte Bestandteile gilt dies als einfache Nutzungserlaubnis zu denselben Bedingungen).
+Die Projektinhalte stehen, soweit eigene lizenzierbare Rechte von **Sebastian Rostock** bestehen, unter [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de).
 
-* **Erlaubt (Community & Creator):** Teilen, Nutzen und Anpassen der Texte, Workflows sowie der lokal gerenderten Audio-Tracks für nicht-kommerzielle Projekte, Präsentationen, Streams oder YouTube-Videos (auch auf monetarisierten Kanälen) bei Namensnennung.
-* **Nicht gestattet:** Kommerzieller Verkauf oder eigene Releases (z. B. auf Spotify oder als kostenpflichtiges Paket).
+Die [LICENSE](LICENSE) enthält zusätzliche unentgeltliche Nutzungserlaubnisse für interne Präsentationen sowie die Einbindung der Projektinhalte in eigenständige Videos, Streams, Podcasts und vergleichbare Beiträge, auch bei Monetarisierung. Die Namensnennung richtet sich nach der Lizenz. Eine eigenständige kommerzielle Verwertung der Projektinhalte ist von dieser zusätzlichen Erlaubnis nicht umfasst.
 
-### 2. KI-generierte Inhalte (Audio & Bilder)
-Von der CC-Lizenz ausgenommen sind die lokal mit **ACE-Step 1.5** erzeugten Audio-Tracks sowie die mit **GPT-Image** generierten Cover-Arts. Daran bestehen keine über die Nutzungsbedingungen der jeweiligen Anbieter hinausgehenden Rechte; Rechte Dritter bleiben unberührt.
+Die Lizenz gilt auch für eigene lizenzierbare Anteile an den KI-unterstützt erstellten Inhalten einschließlich Musikaufnahmen und Bildmaterial. Rechte an fremden Inhalten, Modellen und Software sowie deren jeweilige Lizenzen bleiben unberührt.
 
-### 3. Marken- und Namensrechte
-Dies ist ein **inoffizielles, privates Spaß-Projekt** ohne Verbindung zu den genannten Organisationen. Alle Rechte an **Fraunhofer** sowie **SAP / SAP CATS** liegen ausschließlich bei den jeweiligen Rechteinhabern; die Nennung erfolgt rein beschreibend.
+Dies ist ein inoffizielles, privates, nichtkommerzielles Kreativprojekt und keine offizielle Veröffentlichung von Fraunhofer oder SAP. Fremde Marken und Namen werden beschreibend verwendet; die entsprechenden Rechte verbleiben bei den jeweiligen Rechteinhabern.
+
+Maßgeblich sind die [LICENSE](LICENSE) und der darin verlinkte Creative-Commons-Lizenztext.

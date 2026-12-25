@@ -1,28 +1,109 @@
-Copyright (c) 2026 Sebastian Rostock
+Das beste Timesheet – Lizenz und zusätzliche Nutzungserlaubnisse
+Copyright (c) 2026 Sebastian Rostock (soweit eigene Rechte bestehen)
 
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
-Vollständiger Lizenztext: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de
+1. Grundlizenz
 
-Sie dürfen meine eigenen schöpferischen Anteile (Songtexte, Interpretationen, Style-/Image-Prompts sowie die modularen ComfyUI-Workflows) gerne teilen, kopieren, anpassen und weiterverbreiten, solange dies unter den Bedingungen der CC BY-NC-SA 4.0 geschieht (Namensnennung, Nicht-kommerziell, Weitergabe unter gleichen Bedingungen).
+Die Inhalte dieses Projekts werden, soweit Sebastian Rostock über die
+entsprechenden Urheberrechte, verwandten Schutzrechte oder sonstigen
+von der Lizenz erfassten Rechte verfügt, unter der Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+zur Verfügung gestellt.
 
-----------------------------------------------------------------------
+Maßgeblicher Lizenztext:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de
 
-ERWEITERTE NUTZUNGSRECHTE & AUSNAHMEN (PERMISSIONS):
+Dies umfasst insbesondere Texte, Songtexte, Interpretationen, Dokumentation,
+Style-Tags, Prompts, eigene Workflows und Subgraphs, technische
+Gestaltungsbestandteile, CATICONS, Corporate Design, Musikaufnahmen,
+Cover, Figuren, Kostüme, Requisiten, Hintergründe, Typografie und
+SVG-Bühnenelemente, soweit hieran lizenzierbare eigene Rechte bestehen
+und nicht ausdrücklich eine andere Rechteinhaberschaft angegeben ist.
+Die Lizenz gilt auch für die entsprechenden eigenen Anteile an
+KI-unterstützt erstellten Inhalten.
 
-Um den kreativen Austausch in der Community und im Arbeitsalltag zu fördern, gelten für meine eigenen Anteile sowie die lokal mit ACE-Step 1.5 generierten Tracks folgende ausdrückliche Ausnahmen von der Non-Commercial-Beschränkung:
+Nichtkommerzielle Nutzung, Weitergabe und Bearbeitung sind unter den
+Bedingungen dieser Lizenz willkommen.
 
-1. Nutzung durch Content Creator, Streamer & Kollegen:
-Kollegen, Streamer und Content Creator dürfen die Texte, ComfyUI-Workflows sowie die lokal generierten Tracks für interne Präsentationen, nicht-kommerzielle Projekte, Videos, Streams oder Podcasts verwenden – auch wenn diese Kanäle monetarisiert sind (z.B. durch Werbung oder Abonnements auf YouTube/Twitch). Eine kurze Namensnennung (Sebastian Rostock) oder Verlinkung zum Repository ist erwünscht.
+2. Zusätzliche unentgeltliche Nutzungserlaubnis
 
-2. Nicht gestattet:
-Verboten bleibt der direkte kommerzielle Weiterverkauf der Songs, Texte, Bilder oder Workflows (z.B. das Hochladen der Tracks auf Spotify/Apple Music zur Generierung von Streaming-Einnahmen oder der Verkauf der Workflows als kostenpflichtiges Paket).
+Ergänzend zur CC BY-NC-SA 4.0 erlaubt Sebastian Rostock, soweit er über
+die entsprechenden Rechte verfügt, auch folgende Nutzungen:
 
-----------------------------------------------------------------------
+a) Verwendung, Bearbeitung und Wiedergabe von Projektinhalten in
+internen Präsentationen, Vorführungen, Schulungen und vergleichbaren
+internen Beiträgen im Arbeitsumfeld, auch wenn dieses kommerziell ist.
 
-HINWEISE ZU KI-INHALTEN UND MARKENRECHTEN:
+b) Verwendung, Bearbeitung und Einbindung von Projektinhalten in
+eigenständige kreative, redaktionelle oder unterhaltende Beiträge,
+insbesondere Videos, Livestreams und Podcasts, auch wenn diese
+monetarisiert sind, etwa durch Werbung, Sponsoring, Abonnements
+oder vergleichbare Einnahmen aus dem Beitrag oder Kanal.
 
-- KI-generierte Inhalte (Ausnahme von der CC-Lizenz):
-  Die lokal mit ACE-Step 1.5 erzeugten Audio-Tracks sowie die mit GPT-Image generierten Cover-Arts und Banner sind von der CC-Lizenz ausgenommen. Daran bestehen keine über die Nutzungsbedingungen der jeweiligen Anbieter hinausgehenden Rechte; Rechte Dritter bleiben unberührt.
+Dies umfasst sämtliche oben genannten Projektinhalte einschließlich
+Musik, Figuren, Cover, Kostümen, CATICONS und technischen Elementen.
+Die Erlaubnis gilt auch für die zur jeweiligen Nutzung erforderliche
+Vervielfältigung, Veröffentlichung, öffentliche Wiedergabe und
+Synchronisation mit Bildmaterial.
 
-- Marken- und Namensrechte (Fraunhofer & SAP):
-  Dies ist ein inoffizielles, privates und nicht-kommerzielles Spaß-Projekt ohne Verbindung zu den genannten Organisationen. Alle Rechte an den Marken und Bezeichnungen "Fraunhofer" (Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.) sowie "SAP" / "SAP CATS" liegen ausschließlich bei den jeweiligen Rechteinhabern. Die Nennung erfolgt rein beschreibend.
+Bei öffentlicher Weitergabe sind die Anforderungen an die Namensnennung
+nach CC BY-NC-SA 4.0 einzuhalten. Insbesondere sind Sebastian Rostock
+als Rechtegeber, die Lizenz und vorgenommene Änderungen in angemessener
+Weise anzugeben. Ein Link zum Projekt ist willkommen.
+
+Projekt:
+https://github.com/Sebastian-Rostock/das-beste-timesheet-song
+
+Für einen eigenständigen Beitrag, der Projektinhalte im Rahmen dieser
+zusätzlichen Erlaubnis einbindet, müssen das Gesamtwerk und dessen
+eigenständige fremde Bestandteile nicht allein wegen dieser Einbindung
+unter CC BY-NC-SA 4.0 veröffentlicht werden. Werden die Projektinhalte
+oder Bearbeitungen davon unabhängig vom Beitrag weitergegeben,
+gelten für sie die Bedingungen der Grundlizenz.
+
+Die zusätzliche Erlaubnis erstreckt sich nicht auf die eigenständige
+kommerzielle Verwertung der Projektinhalte oder ihrer Bearbeitungen,
+insbesondere den Verkauf von Musik-, Grafik-, Prompt- oder
+Workflow-Paketen, die kommerzielle Weiterlizenzierung der Inhalte
+als solche oder die Veröffentlichung der Musik als eigenständiges
+monetarisiertes Musikrelease auf Musikvertriebsplattformen.
+
+Die zusätzlichen Erlaubnisse schränken keine Rechte aus der
+Grundlizenz ein. Gesetzlich erlaubte Nutzungen und bereits wirksam
+erteilte Nutzungserlaubnisse bleiben unberührt.
+
+3. KI-generierte Inhalte und Rechte Dritter
+
+Die Audios wurden lokal mit ACE-Step 1.5 erzeugt; für Bildmaterial
+wurde unter anderem GPT-Image eingesetzt. Die KI-Unterstützung
+begründet für sich genommen keinen Anspruch auf ausschließlichen
+Urheberrechtsschutz. Die Lizenz und zusätzlichen Erlaubnisse gelten
+nur für Rechte, die Sebastian Rostock tatsächlich zustehen und die
+er einräumen darf, einschließlich etwaiger Rechte an menschlichen
+Gestaltungsbeiträgen und Tonaufnahmen.
+
+Soweit Bestandteile keinem entsprechenden Rechtsschutz unterliegen,
+werden durch diese Erklärung keine neuen ausschließlichen Rechte
+oder zusätzlichen Nutzungsbeschränkungen geschaffen. Rechte Dritter
+und etwa einschlägige Nutzungsbedingungen bleiben unberührt.
+
+Externe Software, Modelle, Bibliotheken und andere fremde Inhalte
+unterliegen ihren jeweiligen Lizenzen und Rechtehinweisen. Diese
+Projektlizenz ersetzt oder ändert diese nicht.
+
+4. Marken- und Namensrechte
+
+Dies ist ein inoffizielles, privates, nichtkommerzielles Kreativprojekt.
+Es handelt sich nicht um eine offizielle Veröffentlichung von Fraunhofer
+oder SAP. Die Namen und Marken Fraunhofer, SAP und SAP CATS werden
+beschreibend verwendet. Etwaige Marken- und Namensrechte verbleiben
+bei den jeweiligen Rechteinhabern. Diese Projektlizenz erteilt keine
+Rechte an fremden Marken und begründet keine Unterstützung oder
+Billigung durch die genannten Organisationen.
+
+5. Geltung
+
+Die Grundlizenz gilt nach ihrem eigenen Lizenztext. Abschnitt 2 ergänzt
+sie um die ausdrücklich bezeichneten Nutzungserlaubnisse. Maßgeblich
+für den Umfang der Rechte sind diese Datei und der verlinkte
+Creative-Commons-Lizenztext. Frühere rechtmäßig eingeräumte Rechte
+bleiben bestehen.
