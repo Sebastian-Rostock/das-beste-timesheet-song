@@ -19,13 +19,13 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Höranalyse der realisierten Tracks
 
-*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/neon_synth_wave.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+Die [Style-Tags](../prompts/music/neon_synth_wave.md) dokumentieren die musikalische Vorgabe. Die folgenden Hörbeobachtungen beschreiben Gesang und Dramaturgie der realisierten Versionen.
 
 Die melodische Frauenstimme und männlicher Sprechgesang bzw. Chant wechseln sich ab. Die Energie entsteht aus dem gleichmäßigen Puls, der Melodieführung und gezielten Akzenten – nicht aus einem ständig steigenden Tempo.
 
 ### Track 1
 
-Ein kräftiger „Hey yeah“-Ruf einer jungen Frau eröffnet den Track. Im Intro wechselt die Stimme zum jungen Mann, in der Mitte des ersten Verses wieder zur Frau. Ein kurzes Schlagzeugmotiv kündigt den Refrain an; Männer übernehmen den Hey-Hey-Ho-Chant, die Frau den restlichen Gesang. Der Einsatz von „Lass die Zeit raus“ wirkt besonders kraftvoll: Der Akzent auf „Lass“ vermittelt den Impuls einer Bewegung, als müsse etwas mit spürbarer Anstrengung schwungvoll hinausgeworfen werden. Vers 2 beginnt mit dem Mann; über zwei Takte geht der Gesang in die Frauenstimme über. Das Outro wirkt wie ein hastiger Abschiedsgruß von der Bühne, mit zweimaligem „We’re done“.
+Ein kräftiger „Hey yeah“-Ruf einer jungen Frau eröffnet den Track. Im Intro wechselt die Stimme zum jungen Mann, in der Mitte des ersten Verses wieder zur Frau. Ein kurzes Schlagzeugmotiv kündigt den Refrain an; Männer übernehmen den Hey-Hey-Ho-Chant, die Frau den restlichen Gesang. Der Einsatz von „Lass die Zeit raus“ wirkt besonders kraftvoll: Der Akzent auf „Lass“ vermittelt den Impuls einer Bewegung, als müsse etwas mit spürbarer Anstrengung schwungvoll hinausgeworfen werden. Vers 2 beginnt mit dem Mann. Über etwa ein bis zwei Takte verändert sich die Stimmfarbe gleitend zur Frauenstimme, ohne dass zwei gleichzeitig singende Stimmen deutlich wahrnehmbar werden. Der Übergang wirkt wie ein „perfektes Duett“ innerhalb einer einzigen Gesangslinie. Das Outro wirkt wie ein hastiger Abschiedsgruß von der Bühne, mit zweimaligem „We’re done“.
 
 ### Track 2
 

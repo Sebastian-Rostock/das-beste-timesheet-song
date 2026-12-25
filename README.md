@@ -16,6 +16,18 @@ Dieser Song ist ein **privates, liebevolles Spaß-Projekt** aus dem ganz normale
 
 ---
 
+### Mehr als ein Song
+
+Dieses Projekt versteht sich als Raum persönlicher Entfaltung, kreativer Zusammenarbeit und spielerischer Entdeckung.
+
+Es folgt keinem wirtschaftlichen Auftrag und keinem vorgegebenen Entwicklungsziel.
+
+**Der Anlass ist das eine – das Abenteuer das andere.**
+
+[Die Philosophie des Projekts](docs/DEVELOPMENT_JOURNAL.md#die-philosophie-des-projekts)
+
+---
+
 ### Inspiration & Produktion (Musik lokal mit ACE-Step & ComfyUI)
 
 Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigenen Rechner mit ACE-Step in ComfyUI** gerendert.

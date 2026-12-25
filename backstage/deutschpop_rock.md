@@ -24,7 +24,7 @@ Der offene Blick des Sängers, die Faust und die Smartcard am Herzen verbinden d
 
 Die erhobene Faust, die Smartcard am Herzen und der offene, freundliche Blick verbinden Stärke und persönliche Freude. 1b-1 wirkt kräftiger und maskuliner als die anderen Varianten; die Hose sitzt ausreichend locker. Die offenen Augen wurden durch den zusätzlichen Promptabschnitt „Last Changes“ gezielt erprobt, ohne das übrige Motiv neu zu entwerfen.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpop_rock.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpop_rock.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -62,7 +62,7 @@ Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut le
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
-| Figur | Künstlerisch ausgewählt (1b-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1b-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

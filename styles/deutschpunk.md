@@ -19,7 +19,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Höranalyse der realisierten Tracks
 
-*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/deutschpunk.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+Die [Style-Tags](../prompts/music/deutschpunk.md) dokumentieren die musikalische Vorgabe. Die folgenden Hörbeobachtungen beschreiben Gesang und Dramaturgie der realisierten Versionen.
 
 Beide Tracks besitzen einen männlichen Hauptgesang und mitreißende melodische Refrains. Schreigesang, Sprechgesang und trotzig fallende Tonbewegungen schaffen verschiedene Formen von punkiger Entschlossenheit.
 

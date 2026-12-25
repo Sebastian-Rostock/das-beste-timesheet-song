@@ -19,7 +19,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Höranalyse der realisierten Tracks
 
-*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/deutschpop_rock.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+Die [Style-Tags](../prompts/music/deutschpop_rock.md) dokumentieren die musikalische Vorgabe. Die folgenden Hörbeobachtungen beschreiben Gesang und Dramaturgie der realisierten Versionen.
 
 Das Klavier und der emotionale Gesang lassen die Musik wie eine Liebeserklärung wirken – nicht zwingend an eine bestimmte Person oder Sache, sondern an die Freude selbst. Der Wechsel zwischen leiser Zuwendung, rhythmischem Sprechgesang und kraftvollem Refrain trägt diesen Eindruck.
 

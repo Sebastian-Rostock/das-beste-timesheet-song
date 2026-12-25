@@ -24,7 +24,7 @@ Die ruhige Sängerin kann den stetigen Puls mit weichen Stoffbewegungen und ruhi
 
 Die stehende Sängerin hält die Smartcard mit beiden Pfoten nahe am Herzen. Der leichte Wind im Schleier und in den Stoffbahnen wirkt plausibel; der Blick ist ruhig und erwartungsvoll. Die stehende Variante wird für die Vorstellung im Ensemble bevorzugt, nicht weil sitzende Posen grundsätzlich ungeeignet wären.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/desert_dream_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/desert_dream_pop.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -62,7 +62,7 @@ Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; A
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

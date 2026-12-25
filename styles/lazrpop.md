@@ -19,7 +19,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Höranalyse der realisierten Tracks
 
-*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/lazrpop.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+Die [Style-Tags](../prompts/music/lazrpop.md) dokumentieren die musikalische Vorgabe. Die folgenden Hörbeobachtungen beschreiben Gesang und Dramaturgie der realisierten Versionen.
 
 Eine junge Frauenstimme verbindet freche melodische Linien mit rhythmisch prägnantem Sprechgesang. Große melodische Spannweite, wechselnde Akzente und der Wechsel zwischen leichter Zurückhaltung und Pop-Euphorie prägen die Varianten.
 

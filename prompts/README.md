@@ -46,7 +46,7 @@ Die Manuals beschreiben den Ablauf, die Eingabeparameter und die Ablageorte. Fü
 
 ## Figurenproduktion – künstlerische Auswahl abgeschlossen
 
-Die neun neuen Ganzkörperfiguren sind ausgewählt und wurden laut Projektinhaber zusammen mit den zugehörigen Prompts nach dem bestehenden Ablagemuster einsortiert. Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die getrennten Cover- und Figurenentscheidungen. Die jeweilige Backstage-Seite hält Kostümdetails, Varianten und Requisitenregie fest.
+Die neun neuen Ganzkörperfiguren und ihre Produktionsprompts sind unter den kanonischen Dateinamen abgelegt. Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die getrennten Cover- und Figurenentscheidungen. Die jeweilige Backstage-Seite hält Kostümdetails, Varianten und Requisitenregie fest.
 
 ## Nächste Produktionsrunde – Fundus und Bühne
 

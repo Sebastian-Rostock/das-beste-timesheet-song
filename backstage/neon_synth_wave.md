@@ -12,7 +12,7 @@ Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektu
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-Die lässige, offene Präsentationspose passt zur angenehm unaufhaltsamen Energie. Männliche Chant- und Sprechgesangspartien bieten Möglichkeiten für einen musikalischen Partner. Der Wechsel über zwei Takte, die High Notes und das hastige Abschieds-Outro sind unterschiedliche Regieideen, keine verbindlichen Animationen.
+Die lässige, offene Präsentationspose passt zur angenehm unaufhaltsamen Energie. Männliche Chant- und Sprechgesangspartien bieten Möglichkeiten für einen musikalischen Partner. Der gleitende Übergang der männlichen in die weibliche Stimmfarbe in Track 1 wirkt wie ein „perfektes Duett“ in einer einzigen Gesangslinie. Gemeinsam mit den hohen Tönen und dem hastigen Abschieds-Outro bietet er Ansätze zur Regie, ohne dass daraus verbindliche Animationen folgen.
 
 [Höranalyse der einzelnen Tracks](../styles/neon_synth_wave.md#höranalyse-der-realisierten-tracks)
 
@@ -24,7 +24,7 @@ Die lässige, offene Präsentationspose passt zur angenehm unaufhaltsamen Energi
 
 Freundlicher Augenkontakt, offene zugewandte Pfote und eine im Vergleich zur ersten Reihe tiefer gehaltene Smartcard vermitteln: geschafft, alles gut. Der Triumph ist bereits erlebt; nun lädt die Sängerin das Publikum ein. Eine zusätzliche sichtbare Zehe der geöffneten Pfote wurde künstlerisch akzeptiert. Eine polydaktyle Figur ist als spielerische Erklärung denkbar, nicht als zwingender Kanon; technische Eignung separat prüfen.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/neon_synth_wave.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/neon_synth_wave.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -64,7 +64,7 @@ Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? 
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Künstlerisch ausgewählt (2-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

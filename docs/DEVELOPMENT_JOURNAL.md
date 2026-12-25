@@ -5,6 +5,22 @@
 
 ---
 
+## Die Philosophie des Projekts
+
+Dieses Projekt ist ein Raum persönlicher Entfaltung. Es entsteht nicht aus einem wirtschaftlichen Auftrag, sondern aus Neugier, Spielfreude und dem Wunsch, eigene Gedanken und Vorstellungen zu erkunden.
+
+Die Zusammenarbeit mit künstlicher Intelligenz eröffnet dabei Möglichkeiten, die weit über die eigenen handwerklichen und technischen Fähigkeiten hinausreichen. Sie erlaubt es, Ideen zu verfolgen, Zusammenhänge zu entdecken und einer persönlichen Gedankenwelt eine für andere erfahrbare Gestalt zu geben.
+
+Der Wert des Projekts liegt bereits in seiner Entstehung. Er entsteht durch das Lernen, das Experimentieren und die Freude am schöpferischen Prozess – und kann sich fortsetzen, wenn andere Menschen das Werk entdecken und sich davon inspirieren lassen.
+
+Auf eine wirtschaftliche Verwertung wird bewusst verzichtet. Kreative Entscheidungen sollen nicht durch Verkaufszahlen, Reichweite, Marktanforderungen oder die Notwendigkeit regelmäßiger Einnahmen bestimmt werden.
+
+Das Projekt darf wachsen, seine Richtung ändern, Umwege nehmen oder auch irgendwann ruhen. Es schuldet niemandem ein weiteres Kapitel.
+
+**Der Anlass ist das eine – das Abenteuer das andere.**
+
+---
+
 ## 1. Zweck dieses Journals
 
 Dieses Journal dokumentiert nicht primär, **was** im Projekt entstanden ist, sondern **was wir bei seiner Entstehung gelernt haben**.
@@ -513,7 +529,7 @@ Die reale Entwicklung und die fiktive Welt beginnen einander zu spiegeln. Schnei
 
 ## Die Künstler zeigen sich – 25. Dezember 2026
 
-Nach der Cover-Auswahl wurden für neun weitere Musikwelt-Besetzungen zwei Promptfamilien mit jeweils mehreren Renderings erkundet. Die künstlerische Auswahl der Ganzkörperfiguren ist abgeschlossen; der Projektinhaber hat Bilder und zugehörige Prompts einsortiert. Die [Ensemble-Galerie](../backstage/README.md) hält die Auswahl getrennt von den Cover-Varianten fest.
+Nach der Cover-Auswahl wurden für neun weitere Musikwelt-Besetzungen zwei Promptfamilien mit jeweils mehreren Renderings erkundet. Die künstlerische Auswahl der Ganzkörperfiguren ist abgeschlossen; Bilder und zugehörige Produktionsprompts liegen unter den kanonischen Dateinamen vor. Die [Ensemble-Galerie](../backstage/README.md) hält die Auswahl getrennt von den Cover-Varianten fest.
 
 Eine wichtige Unterscheidung entstand bei Desert Dream Pop: Das Cover zeigt die Katze in ihrer Rolle, die modulare Figur präsentiert auch ihre eigene Persönlichkeit. Stehende Posen erleichtern die Vorstellung; andere Posen bleiben für passende Szenen verfügbar. Bei Cyber Tribal drückt der aufrechte Körper ruhigen Stolz aus, bei Neon-Synth-Wave vermittelt die geöffnete Pfote mit tiefer gehaltener Smartcard eine Einladung statt einer Triumphgeste. Cinematic Pop und Symphonic Epic Pop zeigen zwei verschiedene Formen von Stolz.
 
@@ -535,11 +551,15 @@ Nach der Figurenauswahl folgte ein erneuter Hörgang durch die sechs noch offene
 
 Instrumentenwahl und stilistische Absicht sind in den unveränderten Style-Tags dokumentiert. Die tatsächlich realisierte Gesangsverteilung, Stimmführung, Betonung, Pausen, Textabweichungen und Übergänge werden dagegen durch das Hören sichtbar. Auch wo Tags eine bestimmte Art von Gesang anregen, ist die konkrete Verteilung zwischen Stimmen und Songabschnitten damit noch nicht festgelegt. Eine unbekannte Klangquelle darf als Höreindruck beschrieben werden, ohne ihr eine ungesicherte Instrumentenbezeichnung zu geben.
 
-Die Wahrnehmung musikalischer Bedeutung hängt von vielen kleinen Entscheidungen ab. In Lazrpop kann eine fallende Tonbewegung trotz euphorischer Musik Erschöpfung oder Einsicht ausdrücken; in Dreamy Electropop geben Pausen den Textakzenten Raum. Desert Dream Pop und Neon-Synth-Wave zeigen, dass ruhige Gesangslinien mit einem stetig treibenden Beat zusammenwirken können. Eine kräftige Betonung kann in Neon-Synth-Wave eine körperliche Geste suggerieren. Deutschpunk nutzt den Kontrast des unbegleiteten Gesangs, während Deutschpop-Rock mit emotionaler Wärme, Rap und hymnischen Refrains spielt.
+Die Wahrnehmung musikalischer Bedeutung hängt von vielen kleinen Entscheidungen ab. In Lazrpop kann eine fallende Tonbewegung trotz euphorischer Musik Erschöpfung oder Einsicht ausdrücken; in Dreamy Electropop geben Pausen den Textakzenten Raum. Desert Dream Pop und Neon-Synth-Wave zeigen, dass ruhige Gesangslinien mit einem stetig treibenden Beat zusammenwirken können. Eine kräftige Betonung kann in Neon-Synth-Wave eine körperliche Geste suggerieren. Im zweiten Vers von Track 1 geht die männliche Stimmfarbe über etwa ein bis zwei Takte gleitend in die weibliche über, ohne dass zwei gleichzeitig singende Stimmen klar wahrgenommen werden – ein „perfektes Duett“ als hörbare Wirkung. Deutschpunk nutzt den Kontrast des unbegleiteten Gesangs, während Deutschpop-Rock mit emotionaler Wärme, Rap und hymnischen Refrains spielt.
 
 Wortlose Vokalisen, melodisch eingesetzte Stimm-Samples, Chorstimmen, hohe Töne und melismatische Dehnungen eröffnen zusätzliche klangliche Gestaltungsmöglichkeiten. Das gesungene Outro kann fehlen, gesprochen erscheinen, hastig nachgerufen werden oder als lange melodische Verabschiedung ausklingen. Diese Unterschiede sind Beobachtungen zu den Renderings, keine Nachweise über die inneren Absichten des Audiomodells.
 
 Für die fiktive Bühne entstehen daraus Optionen für Lichtführung, Auftrittsgesten, typografisches Timing und weitere Besetzungen. Sie werden bei Bedarf erprobt, ohne aus jeder hörbaren Stimme eine neue Pflichtfigur oder aus jeder Pause eine technisch verbindliche Animation abzuleiten.
+
+## Technische Bestandsaufnahme – 25. Dezember 2026
+
+Das vollständige Projektarchiv ermöglicht die Prüfung aller vorhandenen Medien und der lokalen Dokumentationsverweise. Alle elf Hauptfiguren und ihre Produktionsprompts sind vorhanden, die 35 MP3-Dateien vollständig decodierbar; die eingebetteten ComfyUI-Metadaten sind lesbar. Die [Bestandsaufnahme](ASSET_INVENTORY.md) hält Dateiformate, Umfang, Messwerte und Prüfgrenzen fest. Künstlerische Entscheidungen und Freigaben bleiben davon getrennt.
 
 ---
 

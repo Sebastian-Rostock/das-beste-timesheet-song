@@ -20,7 +20,7 @@ Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestim
 
 Eine Pfote liegt am Herzen, die andere erhebt die dunkelblaue Lorbeer-Smartcard. Der aufwärts gerichtete Blick und das leise Lächeln vermitteln Stolz auf das Meisterwerk, nicht bloß lautstarken Jubel. Die Pose unterscheidet den Darsteller von der jugendlichen Begeisterung des Cinematic-Pop-Kätzchens.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/symphonic_epic_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/symphonic_epic_pop.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -59,7 +59,7 @@ Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruh
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
-| Figur | Künstlerisch ausgewählt (2-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (2-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

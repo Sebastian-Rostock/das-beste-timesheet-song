@@ -19,7 +19,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Höranalyse der realisierten Tracks
 
-*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/desert_dream_pop.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+Die [Style-Tags](../prompts/music/desert_dream_pop.md) dokumentieren die musikalische Vorgabe. Die folgenden Hörbeobachtungen beschreiben Gesang und Dramaturgie der realisierten Versionen.
 
 Sanfter Gesang und rhythmischer Vorwärtsdrang widersprechen sich hier nicht. Die Abschnitte gehen weich ineinander über; auch Steigerungen bleiben in die fließende Klangwelt eingebettet. Weibliche und männliche Stimmen ergänzen sich je nach Variante, ohne dass daraus eine andere Hauptfigur abgeleitet werden muss.
 

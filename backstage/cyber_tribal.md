@@ -20,7 +20,7 @@ Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestim
 
 Die aufrechte, etwas längere Silhouette, das gehobene Kinn und die geschlossenen Augen vermitteln Stolz, Vertrauen und innere Ruhe. Die Smartcard wird mit ausgestreckter Pfote präsentiert; die freie Pfote hängt entspannt. Die kompaktere 2-2 wirkt dagegen niedlicher.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/cyber_tribal.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/cyber_tribal.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -59,7 +59,7 @@ Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zur�
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

@@ -20,7 +20,7 @@ Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestim
 
 Offene Arme, weit ausgebreiteter königsblauer Umhang, strahlende Augen und erhobene goldene Smartcard. Der junge Sänger präsentiert sich mit unbeschwerter Begeisterung und einem sicheren, breiten Stand.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/cinematic_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/cinematic_pop.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -58,7 +58,7 @@ Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leich
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Künstlerisch ausgewählt (1-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

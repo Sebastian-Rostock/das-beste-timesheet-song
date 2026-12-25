@@ -24,7 +24,7 @@ Die kecke Hauptfigur spiegelt den Wechsel aus Sprechgesang, melodiöser Energie 
 
 Das freche Lächeln und die spielerisch zeigende freie Pfote passen besonders gut zum Cover. Die stärker aufgefächerten Pfoten der zweiten Promptfamilie wirken weniger natürlich; ihre Kostümdetails bleiben unabhängig davon interessant.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/lazrpop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/lazrpop.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -64,7 +64,7 @@ Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? a
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
-| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

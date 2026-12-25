@@ -24,7 +24,7 @@ Die lebhafte Pose, der Mikrofon-Gestus und der breite Stand passen zur musikalis
 
 Breiter, dynamischer Stand, offene Augen, großes Lachen, hochgehaltene Smartcard und Kabelmikrofon. Bei 1-2 ist durch das Jeansloch am Knie Fell statt menschlich wirkender Haut zu erkennen. Der rote Lichtsaum wird als Bestandteil der Bühnenbeleuchtung berücksichtigt; links im Bild ein rot-warmes Gegenlicht vorsehen und den zusätzlichen SVG-Saum sparsam einstellen.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpunk.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpunk.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -62,7 +62,7 @@ Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
-| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |

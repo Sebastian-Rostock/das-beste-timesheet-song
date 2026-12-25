@@ -24,7 +24,7 @@ Die weiche Wolle, die kompakte Silhouette und das leise Lächeln der Hauptfigur 
 
 Die kleinere Sängerin wirkt mit kompakten Proportionen, leicht nach innen gerichteter Beinstellung und der am Herzen gehaltenen Smartcard besonders unbeschwert und authentisch. Die größere Variante 2-2 wird als große Schwester und Zweitbesetzung (*Understudy*) in die fiktive Welt aufgenommen: Sie steht bei Lampenfieber bereit. Die Hauptbesetzung bleibt 2-1; 2-2 ist keine zweite aktive Referenz für deren Kostüm.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/dreamy_electropop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
+- [Ganzkörper-Figurenprompt](../prompts/characters/dreamy_electropop.md) – Produktionsprompt der ausgewählten Figur.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
@@ -64,7 +64,7 @@ Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter u
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1a) |
-| Figur | Künstlerisch ausgewählt (2-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
