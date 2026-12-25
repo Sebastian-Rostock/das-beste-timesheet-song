@@ -1,14 +1,14 @@
 ## Dixieland
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/dixieland_1.mp3)
-* [➜ Track 2 anhören](../audio/dixieland_2.mp3)
-* [➜ ComfyUI-Workflow](../workflows/dixieland.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Dixieland](covers/dixieland.webp)
+Historisch vorgesehener Cover-Pfad: `covers/dixieland.webp` (kein neuer freigegebener Master).
 
 ```text
 Square 1:1 vintage jazz 78rpm sleeve, photorealistic cinematic still, 1920s New Orleans aesthetic, large-format camera look, warm halation, paper texture, faded litho print with slight registration offset.

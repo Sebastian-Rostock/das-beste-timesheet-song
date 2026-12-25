@@ -1,16 +1,14 @@
 ## Oktoberfest
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/oktoberfest_1.mp3)
-* [➜ Track 2 anhören](../audio/oktoberfest_2.mp3)
-* [➜ Track 3 anhören](../audio/oktoberfest_3.mp3)
-* [➜ Track 4 anhören](../audio/oktoberfest_4.mp3)
-* [➜ ComfyUI-Workflow](../workflows/oktoberfest.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Oktoberfest](covers/oktoberfest.webp)
+Historisch vorgesehener Cover-Pfad: `covers/oktoberfest.webp` (kein neuer freigegebener Master).
 
 ```text
 SCENE: An extreme wide, high-angle night shot across the interior of a packed Bavarian beer tent, camera positioned high and far back near the tent gable. Square 1:1 Volksmusik LP sleeve, photorealistic cinematic still, Wiesn aesthetic, shot on 50mm, shallow-ish depth of field, warm tungsten halation, fine film grain. Endless rows of wooden trestle tables below, blue-and-white chequered banners, a brass band platform glowing in the background, string lights overhead.

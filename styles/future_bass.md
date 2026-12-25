@@ -1,14 +1,14 @@
 ## Future Bass
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/future_bass_1.mp3)
-* [➜ Track 2 anhören](../audio/future_bass_2.mp3)
-* [➜ ComfyUI_Workflow](../workflows/future_bass.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Future Bass](covers/future_bass.webp)
+Historisch vorgesehener Cover-Pfad: `covers/future_bass.webp` (kein neuer freigegebener Master).
 
 ```text
 SCENE: An extreme wide, high-angle shot from the scaffolding above a massive open-air EDM festival mainstage at night, camera positioned high and far back. Square 1:1 future bass album cover, photorealistic cinematic still, epic festival-drop aesthetic, shot on 35mm, massive euphoric supersaw light beams, crisp horizontal lens flares, fine grain. A sea of thousands of raised hands and glowing wristbands far below, giant stadium laser arrays slicing through dense atmospheric festival smoke.

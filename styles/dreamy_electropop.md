@@ -1,24 +1,35 @@
-## Dreamy Electropop
+# Dreamy Electropop
 
-#### Tracks & Workflow
-
-* [➜ Track 1 anhören](../audio/dreamy_electropop_1.mp3)
-* [➜ Track 2 anhören](../audio/dreamy_electropop_2.mp3)
-* [➜ ComfyUI_Workflow](../workflows/dreamy_electropop.json)
-
-#### Genre-Cover & Bild-Prompt
+*Ein warmer Moment zwischen Herzschlag und Synthesizer.*
 
 ![Cover – Dreamy Electropop](covers/dreamy_electropop.webp)
 
-```text
-SCENE: An extreme wide, high-angle interior shot of a minimalist, sun-drenched bedroom at early dawn, camera positioned high and far back near the ceiling looking down. Square 1:1 indie electropop album cover, photorealistic cinematic still, cozy lo-fi aesthetic, shot on 35mm, soft focus, gentle light bloom, fine vintage film grain. Pale morning sun filtering through sheer curtains, filling the room with a warm, soft embrace ambiance and floating dust motes.
-A photorealistic small anthropomorphic kitten girl — petite and youthful, rounded fluffy kitten head with anatomically believable structure, large oversized ears with soft inner fur tufts, very soft plush short pale brindle fur with visible individual hairs — stands on the edge of a neat unmade platform bed in the lower left corner of the frame, the polished light-wood floor beneath reflecting the soft morning light. She wears oversized, cozy knitted pastel socks and an oversized soft white cotton t-shirt that drapes loosely over her small frame. Her body is seen in a three-quarter rear view, her back and one shoulder turned toward the camera. Her head is turned back over her shoulder toward the camera in a charming three-quarter view, large bright eyes catching the morning light, mouth open in a delighted, breathy open-mouthed cheer, a joyful squint. She is posed in pure euphoric excitement — mid-leap on tiptoes, back arched, ears perked straight up, her slender tail whipping upward in a playful, energetic curl. Her RIGHT arm is stretched fully vertical above her head, presenting a SMARTCARD heroically aloft in her paw — a clean, minimalist pastel-pink card with a glowing soft white chip, casting a gentle, warm practical light on her paw, forearm, and face. Her LEFT arm lags behind, bent playfully at the elbow at half height.
-Palette: soft pastels, warm cream, gentle blush pink, soft sage green, and airy morning-white highlights against soft shadows. Translucent, glowing pastel text overlay graphics on the window panes spell out a three-step sequence, staggered in depth from near to far: "BUCHEN" closest, "FREIGEBEN" mid-distance, "SICHERN" deepest in the soft background haze. Elegant modern sans-serif caps, glowing softly.
-Mid-ground center-right: on a minimalist wooden bedside table, a sleek glowing analog-style digital alarm clock clearly displays the numerals "7.8" in a warm, amber-glowing soft-font font.
-Typography composited cleanly over the image: large title "Das beste Timesheet" across the top, modern thin sans-serif, crisp white with a subtle soft pink outer glow. Below it, smaller subtitle "Masterpiece" in thin letterspaced caps. Bottom-right: a slightly tilted soft-stamped matte badge "LET'S GO!" in bold caps, and just beneath it, smaller and semi-transparent, "AGAIN?".
-Mood: intimate, angelic, serene morning euphoria. Gentle dawn light, soft dreamlike bloom, comforting warm-tone grade.
-```
+## Musikalische Identität und Inszenierung
+
+Sanfter elektronischer Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop verbinden sich mit intimer, luftiger Frauenstimme und einem aufblühenden melodischen Refrain. Der Fokus liegt auf Geborgenheit statt maximaler Neonenergie.
+
+Die ausgewählte weichere Woll- und Pastellwelt unterscheidet sich bewusst von den glitzernden Synth- und K-Pop-Besetzungen. Tasse, Globuslampe, Launchpad und Kopfhörer machen den vertrauten musikalischen Rückzugsort erkennbar.
+
+## Musik & Songtext
+
+- <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Track 1](../audio/dreamy_electropop_1.mp3) · [Track 2](../audio/dreamy_electropop_2.mp3)
+- <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
+
+Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Produktion & Making-of
+
+- <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/dreamy_electropop.md)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/dreamy_electropop.md)
+- <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/dreamy_electropop.json)
+- [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
+
+## Hinter den Kulissen
+
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/dreamy_electropop.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
+
+Cover künstlerisch ausgewählt (2-1a); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)

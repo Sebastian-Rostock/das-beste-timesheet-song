@@ -1,16 +1,14 @@
 ## Darkwave-Goth
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/darkwave_goth_1.mp3)
-* [➜ Track 2 anhören](../audio/darkwave_goth_2.mp3)
-* [➜ Track 3 anhören](../audio/darkwave_goth_3.mp3)
-* [➜ Track 4 anhören](../audio/darkwave_goth_4.mp3)
-* [➜ ComfyUI_Workflow](../workflows/darkwave_goth.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Darkwave-Goth](covers/darkwave_goth.webp)
+Historisch vorgesehener Cover-Pfad: `covers/darkwave_goth.webp` (kein neuer freigegebener Master).
 
 ```text
 Square 1:1 darkwave 12" sleeve, photorealistic cinematic still, 1980s post-punk gothic aesthetic, shot on 28mm, heavy grain, near-monochrome with one cold accent.

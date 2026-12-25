@@ -6,8 +6,8 @@ Es handelt sich um dieselbe Requisite wie in den freigegebenen Referenzen, nicht
 
 Das Objekt soll vollständig sichtbar und entsprechend dem Requisiten-Prompt ausgerichtet sein.
 
-Keine Kätzchen, keine Pfoten, keine Halterungen, keine Umgebung und keine zusätzliche Typografie.
+Keine Kätzchen, keine Pfoten, keine zusätzlichen Präsentationshalterungen, keine Umgebung und keine zusätzliche Typografie.
 
-Transparenter Hintergrund mit echtem Alphakanal. Kein eingebrannter Bodenschatten. Charakteristische Leuchteffekte des Objekts dürfen erhalten bleiben, sofern sie sich sauber in andere Bildkompositionen integrieren lassen.
+Transparenter Hintergrund mit echtem Alphakanal. Kein eingebrannter Bodenschatten. Funktional erforderliche Standfüße oder Gestelle sind zulässig, wenn die freigegebene Requisitenbeschreibung sie ausdrücklich vorsieht. Charakteristische Leuchteffekte des Objekts dürfen erhalten bleiben, sofern sie sich sauber in andere Bildkompositionen integrieren lassen.
 
 Bitte generiere jetzt das Requisiten-Asset.

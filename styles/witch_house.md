@@ -1,16 +1,14 @@
 ## Witch House
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/witch_house_1.mp3)
-* [➜ Track 2 anhören](../audio/witch_house_2.mp3)
-* [➜ Track 3 anhören](../audio/witch_house_3.mp3)
-* [➜ Track 4 anhören](../audio/witch_house_4.mp3)
-* [➜ ComfyUI_Workflow](../workflows/witch_house.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Witch House](covers/witch_house.webp)
+Historisch vorgesehener Cover-Pfad: `covers/witch_house.webp` (kein neuer freigegebener Master).
 
 ```text
 SCENE: An extreme wide, high-angle night shot from the rusting rafters of an abandoned, flooded industrial shipyard warehouse, camera positioned high and far back among broken corrugated metal sheets. Square 1:1 witch house 12" sleeve, photorealistic cinematic still, cyber-goth aesthetic, shot on 35mm, distorted wide-angle perspective, harsh glitch artifacts, heavy analog grain. Broken industrial machinery, a dark standing pool of water far below reflecting flashing glitch synths, a thick layer of industrial-shadowed fog.

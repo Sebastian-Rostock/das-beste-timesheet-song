@@ -1,16 +1,14 @@
 ## Acid
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/acid_1.mp3)
-* [➜ Track 2 anhören](../audio/acid_2.mp3)
-* [➜ Track 3 anhören](../audio/acid_3.mp3)
-* [➜ Track 4 anhören](../audio/acid_4.mp3)
-* [➜ ComfyUI-Workflow](../workflows/acid.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Acid](covers/acid.webp)
+Historisch vorgesehener Cover-Pfad: `covers/acid.webp` (kein neuer freigegebener Master).
 
 ```text
 SCENE: An extreme wide, high-angle 4am shot from atop a towering speaker stack in a derelict warehouse, camera positioned high and far back among the girders. Square 1:1 acid house 12" sleeve, photorealistic cinematic still, late-1980s rave aesthetic, shot on 24mm, wide and slightly distorted, hard strobe-lit foreground, heavy grain, chromatic fringing. Steel girders, strobe-lit smoke, walls of stacked speaker cabinets, a heaving crowd of silhouettes far below.

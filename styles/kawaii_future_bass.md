@@ -1,14 +1,14 @@
 ## Kawaii Future Bass
 
+> **Ideenstand:** Historische Stilskizze, noch keine gerenderte Musik und kein neu ausgewählter Cover-Master. Vorhandene Bildideen und Verweise sind keine Produktionsfreigabe.
+
 #### Tracks & Workflow
 
-* [➜ Track 1 anhören](../audio/kawaii_future_bass_1.mp3)
-* [➜ Track 2 anhören](../audio/kawaii_future_bass_2.mp3)
-* [➜ ComfyUI_Workflow](../workflows/kawaii_future_bass.json)
+Noch nicht realisiert. Die Audio- und Workflow-Links werden erst bei tatsächlicher Produktion ergänzt.
 
-#### Genre-Cover & Bild-Prompt
+#### Historische Bildidee und Prompt
 
-![Cover – Kawaii Future Bass](covers/kawaii_future_bass.webp)
+Historisch vorgesehener Cover-Pfad: `covers/kawaii_future_bass.webp` (kein neuer freigegebener Master).
 
 ```text
 SCENE: An extreme wide, high-angle shot from the ceiling rafters of a vibrant, hyper-styled Kawaii pop concert stage filled with soft-sculpture clouds, camera positioned high and far back. Square 1:1 neon-pop future bass album cover, photorealistic cinematic still, hyper-cute future-bass aesthetic, shot on 35mm, candy-colored horizontal light rays, soft dreamy depth of field, pristine fine grain. A massive pastel-colored crowd shaking glowsticks far below, shimmering confetti drifting through cross-cutting pink and mint-green laser planes.

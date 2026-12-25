@@ -1,10 +1,13 @@
-## In Arbeit
+## Ideenraum – geplante Musikrichtungen
 
 #### Tracks & Workflow
 
-* *In Arbeit – Tracks und ComfyUI-Workflow folgen in Kürze.*
+* Musikrichtungen auf der Ideenliste dürfen weiterentwickelt, zusammengeführt oder verworfen werden. Es gibt keinen zugesagten Veröffentlichungstermin.
+* [Übersicht der geplanten Musikrichtungen](styles.md#geplante-musikrichtungen--ideenraum).
 
-#### Genre-Cover & Bild-Prompt
+#### Historischer Platzhalter – die Bauarbeiterkatze
+
+Die bisherige Bauarbeiterkatze bleibt als historische Bildidee erhalten. Vielleicht findet sie später ihre Berufung im Bühnenbau; die Besetzung ist offen.
 
 ![Cover – TODO](covers/todo.webp)
 
