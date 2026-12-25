@@ -10,6 +10,8 @@ Schneller, melodischer Punkrock mit verzerrten Gitarren, druckvollem Bass, rasan
 
 Die springende Katze ist klar zentriert, hält die rote Katzen-Smartcard und ein Mikrofon. Abgerissene Papierkanten, rot-cremefarbene Typografie und die Clubkulisse verbinden DIY-Charakter mit purem Jubel.
 
+*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
+
 ## Musik & Songtext
 
 - <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Track 1](../audio/deutschpunk_1.mp3) · [Track 2](../audio/deutschpunk_2.mp3)
@@ -28,7 +30,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 <img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/deutschpunk.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
 
-Cover künstlerisch ausgewählt (1-1); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover (1-1) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

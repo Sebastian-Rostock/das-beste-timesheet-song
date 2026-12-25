@@ -54,7 +54,7 @@ Hinter der Bühne öffnet sich nun das [Timesheet-Theateruniversum](backstage/TH
 * <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [➜ Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
 * <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [➜ CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
 
-[Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Arabian Trap folgte; die Cover der übrigen neun gerenderten Musikrichtungen sind inzwischen künstlerisch ausgewählt. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
+[Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Arabian Trap folgte; die Cover und Ganzkörperfiguren der übrigen neun gerenderten Musikrichtungen sind inzwischen künstlerisch ausgewählt. Die [Ensemble-Galerie](backstage/README.md) zeigt ihre individuellen Persönlichkeiten; Fundus- und Bühnenassets folgen. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
 
 ## Forschung & Entwicklung
 

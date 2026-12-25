@@ -12,12 +12,28 @@ Die Sängerin hält die Smartcard mit beiden Pfoten vor der Brust. Halbmond und 
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/desert_dream_pop.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/desert_dream_pop.webp" width="340" alt="Desert Dream Pop – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1-2** (unabhängig von der Cover-Variante 1-2). Sanfte, träumerische Zuversicht.
+
+Die stehende Sängerin hält die Smartcard mit beiden Pfoten nahe am Herzen. Der leichte Wind im Schleier und in den Stoffbahnen wirkt plausibel; der Blick ist ruhig und erwartungsvoll. Die stehende Variante wird für die Vorstellung im Ensemble bevorzugt, nicht weil sitzende Posen grundsätzlich ungeeignet wären.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/desert_dream_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Fließendes elfenbeinfarbenes, goldbesticktes Gewand mit weitem Schnitt, rosé- und pflaumenfarbene transparente Schleierstoffe und goldene Borten. Feine goldene Stirnkette, Armreifen und Münzanhänger am Gürtel; kleine pflaumenfarbene bestickte Schuhe. Die Smartcard zeigt Mond und Palastsilhouette.
+
+**Fundus und alternative Besetzungen:** Die sitzende Variante 2-2 wirkt besonders bequem und bleibt eine mögliche spätere Erzählszene; die hellen Schuhe können im Fundus wiederkehren. Ein separates Sitzkissen ist optional.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -44,10 +60,10 @@ Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; A
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

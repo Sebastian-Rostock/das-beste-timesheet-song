@@ -12,12 +12,28 @@ Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektu
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/neon_synth_wave.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/neon_synth_wave.webp" width="340" alt="Neon-Synth-Wave – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 2-1** (unabhängig von der Cover-Variante 1-2). Freche, jugendlich-lässige Einladung.
+
+Freundlicher Augenkontakt, offene zugewandte Pfote und eine im Vergleich zur ersten Reihe tiefer gehaltene Smartcard vermitteln: geschafft, alles gut. Der Triumph ist bereits erlebt; nun lädt die Sängerin das Publikum ein. Eine zusätzliche sichtbare Zehe der geöffneten Pfote wurde künstlerisch akzeptiert. Eine polydaktyle Figur ist als spielerische Erklärung denkbar, nicht als zwingender Kanon; technische Eignung separat prüfen.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/neon_synth_wave.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Violette, locker ausgestellte Hose mit cyanfarbenen Seitenlinien, holografische kurze Jacke mit betonten Schultern, dunkles Netzstruktur-Oberteil, Gürtel mit geometrischer Schnalle. Violette hochgeschobene Brille, breite Armreifen und Kopfhörer mit Cyan-/Magenta-Lichtringen. Futuristische dunkelviolette Stiefeletten mit breiter Sohle und Leuchtelementen; Smartcard mit diagonalen Neonlichtbahnen.
+
+**Fundus und alternative Besetzungen:** Die schmaleren Hosen und alternativen Stiefeletten aus der ersten Reihe können aus dem Fundus stammen. Die eigene Retro-Silhouette bleibt von der Cargo-Streetwear der Lazrpop-Figur unterscheidbar.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -35,6 +51,8 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 Weite futuristische Stadt mit leuchtenden Architekturkurven und freier Bühne. Equalizer und Zahlensymbole später separat, falls nötig.
 
+Die Figur trägt bereits farbige Lichtakzente. Zusätzliche Konturbeleuchtung erst in der SVG-Komposition beurteilen und nicht pauschal verstärken.
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
 Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? klarer cyanfarbener Kontrast.
@@ -44,10 +62,10 @@ Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? 
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (2-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

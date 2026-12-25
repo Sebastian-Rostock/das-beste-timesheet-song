@@ -369,6 +369,12 @@ Nicht ausgewählte Renderings können im privaten Archiv mit Auswahlgrund und m�
 
 Der aktuelle Cover-Master und die historisch dokumentierten Prompts bleiben unterscheidbar. Siehe [Theateruniversum](../backstage/THEATER_UNIVERSE.md).
 
+## 28. Künstlerpersönlichkeit, alternative Garderobe und Zweitbesetzung
+
+Die Coverrolle und die Figurenvorstellung im Ensemble sind unterschiedliche Inszenierungsebenen. Die praktischen Regeln zu Pose, Kleidung und gezielten Promptänderungen stehen im [Figurenhandbuch](characters/CHARACTER_MANUAL.md).
+
+Die Hauptbesetzung hat eine eindeutige kanonische Referenz. Alternativen können als Fundusvarianten oder eigenständige Besetzungen mit eigener Identität bewahrt werden. Eine Zweitbesetzung ersetzt die Hauptfigur nicht automatisch. Die konkrete Regie und Auswahlkennung werden auf den [Backstage-Seiten](../backstage/README.md) geführt; die [Kostümproduktion](costumes/COSTUME_MANUAL.md) unterscheidet Hauptgarderobe und optionale Fundus-Erweiterung.
+
 ---
 
 *Different cats. Different costumes. Same mission.*

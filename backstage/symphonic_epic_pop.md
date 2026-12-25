@@ -12,12 +12,26 @@ Die Hauptfigur zeigt stille, stolze Zufriedenheit. Der bordeauxrote Umhang, elfe
 
 Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/symphonic_epic_pop.md) – vorbereitet; Rendering und Auswahl stehen aus.
+### Die Figur im Ensemble
+
+<img src="../assets/characters/symphonic_epic_pop.webp" width="340" alt="Symphonic Epic Pop – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 2-2** (unabhängig von der Cover-Variante 1-1). Feierliche Würde und tief empfundener Stolz.
+
+Eine Pfote liegt am Herzen, die andere erhebt die dunkelblaue Lorbeer-Smartcard. Der aufwärts gerichtete Blick und das leise Lächeln vermitteln Stolz auf das Meisterwerk, nicht bloß lautstarken Jubel. Die Pose unterscheidet den Darsteller von der jugendlichen Begeisterung des Cinematic-Pop-Kätzchens.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/symphonic_epic_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Elfenbeinfarbenes mehrlagiges Festgewand mit goldener floraler Stickerei, nachvollziehbar gerafften Ärmeln und breiten, reich verzierten Manschetten. Weinroter Samtumhang mit goldfarbenem Innenfutter, goldene Gewandschließe und passender Gürtel. Locker geschnittene weinrote Hose und weinrote Stiefel mit gestickten Goldmanschetten vervollständigen die festliche Silhouette.
+
+**Fundus und alternative Besetzungen:** Die längeren Gewänder und hellen bzw. weinroten flachen Schuhe der ersten Reihe bleiben mögliche Garderoben vergangener oder zukünftiger Aufführungen. Chor, Duett, Orchester und Dirigent sind gesonderte mögliche Besetzungen.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -45,10 +59,10 @@ Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruh
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (2-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

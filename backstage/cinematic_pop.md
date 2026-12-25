@@ -12,12 +12,26 @@ Offene Arme, fröhliche Mimik, festliche elfenbeinfarbene Stoffe, königsblauer 
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/cinematic_pop.md) – vorbereitet; Rendering und Auswahl stehen aus.
+### Die Figur im Ensemble
+
+<img src="../assets/characters/cinematic_pop.webp" width="340" alt="Cinematic Pop – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1-1** (unabhängig von der Cover-Variante 1-2). Jugendlicher, ansteckender Jubel.
+
+Offene Arme, weit ausgebreiteter königsblauer Umhang, strahlende Augen und erhobene goldene Smartcard. Der junge Sänger präsentiert sich mit unbeschwerter Begeisterung und einem sicheren, breiten Stand.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/cinematic_pop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Elfenbeinfarbener, goldbestickter Festmantel über königsblauer Weste mit Goldketten und weißem Hemd mit Rüschenmanschetten; blaues Halstuch. Der Umhang ist mit champagnergoldenem Futter und goldener Ornamentik ausgestattet. Die hellen, großzügig geschnittenen Hosen passen zur plüschigen Körperform und zum Cover. Dunkelblaue Stiefeletten mit goldenen Kanten und Knöpfen schließen das Kostüm ab.
+
+**Fundus und alternative Besetzungen:** Die blauen Hosen und creme-blauen Stiefeletten der zweiten Promptfamilie bleiben als mögliche Ersatzgarderobe oder Kostüm einer anderen Aufführung erhalten.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -44,10 +58,10 @@ Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leich
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

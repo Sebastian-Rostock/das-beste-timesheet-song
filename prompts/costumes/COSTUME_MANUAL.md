@@ -21,6 +21,14 @@ Das vollständige Kostüm, seine Materialien, Accessoires und den katzenohrigen 
 
 Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/costumes/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
+### Hauptgarderobe und erweiterter Fundus
+
+Das kanonische Fundusbild zeigt die tatsächlich ausgewählte Kleidung einschließlich Schuhe und Accessoires in nachvollziehbarer Aufhängung. Die Kleidung darf ungetragen andere Falten werfen, ihr Schnitt, Material und ihre wesentlichen Details bleiben jedoch erhalten.
+
+Schöne, nicht ausgewählte Kostümvarianten können in einer zusätzlichen Fundusszene auf einem Kleiderständer mit dazugehörigen Schuhen erscheinen. Sie können aus vergangenen oder zukünftigen Aufführungen stammen, als Proben- oder Ersatzkostüm dienen oder zu einer anderen Besetzung gehören. Die Auswahl der dafür zugelassenen Referenzen erfolgt ausdrücklich; die Hauptgarderobe wird nicht aus unkontrolliert vermischten Varianten rekonstruiert.
+
+Für optionale Zusatzbilder kann später ein eigener Asset-Name vereinbart werden. Sie ersetzen das kanonische Kostümbild nicht und sind keine Voraussetzung für die SVG-Bühne. Die konkreten Kandidaten stehen auf den Backstage-Seiten. Für Dreamy Electropop erhält die Zweitbesetzung bei Bedarf eine eigene Kostümreferenz.
+
 ## 2. Bild-Chat – Kostümfundus
 
 In einem frischen Bild-Chat ausschließlich die für diesen Auftrag benötigten Dateien anhängen:

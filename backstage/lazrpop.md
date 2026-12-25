@@ -12,12 +12,28 @@ Die freche Mimik, der pinke Haarakzent und die kleinen Kronen in der Grafik gebe
 
 Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/lazrpop.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/lazrpop.webp" width="340" alt="Lazrpop – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1-2** (unabhängig von der Cover-Variante 2-1). Kecke, mitreißende Popstar-Energie.
+
+Das freche Lächeln und die spielerisch zeigende freie Pfote passen besonders gut zum Cover. Die stärker aufgefächerten Pfoten der zweiten Promptfamilie wirken weniger natürlich; ihre Kostümdetails bleiben unabhängig davon interessant.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/lazrpop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Kurze holografische Jacke, schwarzes Oberteil mit pinkem Pixel-Katzenmotiv, weit geschnittene dunkle holografische Cargo-Hose mit magentafarbenen Riemen und Metallringen. Fingerlose Handschuhe, leuchtende Kopfhörer mit Pfotenmotiv, goldene Ohrklammer und Sternanhänger. Dunkle Sneaker mit pinken Schnürsenkeln, cyanfarbenen Details und Pfotenemblem.
+
+**Fundus und alternative Besetzungen:** Die glänzenden High-Top-Sneaker der zweiten Reihe dürfen als alternative Bühnenschuhe im Fundus bleiben.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -35,6 +51,8 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 Bunte Pop-Arena mit LED-Pixelmotiven und Magenta/Cyan. Die Hauptfigur und die digitale Auszeichnung sollen frei positionierbar bleiben.
 
+Die Figur trägt bereits farbige Lichtakzente. Zusätzliche Konturbeleuchtung erst in der SVG-Komposition beurteilen und nicht pauschal verstärken.
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
 Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? als kleinere digitale Sprechblase oder kompakter Schriftzug.
@@ -44,10 +62,10 @@ Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? a
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

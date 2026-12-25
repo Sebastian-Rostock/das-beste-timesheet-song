@@ -12,18 +12,34 @@ Die ausgewählte weichere Woll- und Pastellwelt unterscheidet sich bewusst von d
 
 Die künstlerische Auswahl fiel auf Cover **2-1a**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/dreamy_electropop.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/dreamy_electropop.webp" width="340" alt="Dreamy Electropop – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 2-1** (unabhängig von der Cover-Variante 2-1a). Leise, kindlich-unbeschwerte Freude.
+
+Die kleinere Sängerin wirkt mit kompakten Proportionen, leicht nach innen gerichteter Beinstellung und der am Herzen gehaltenen Smartcard besonders unbeschwert und authentisch. Die größere Variante 2-2 wird als große Schwester und Zweitbesetzung (*Understudy*) in die fiktive Welt aufgenommen: Sie steht bei Lampenfieber bereit. Die Hauptbesetzung bleibt 2-1; 2-2 ist keine zweite aktive Referenz für deren Kostüm.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/dreamy_electropop.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Weiche mauvefarbene Kapuzen-Strickjacke mit Sternapplikation und pfirsichfarbenen Ärmeldetails, darunter Strickoberteil. Mauvefarbener Faltenrock, gerippte graubraune Strumpfhose, cremefarbene kuschelige Strickschuhe mit violetten Riemen und kleinen Schnallen. Roségoldene Kopfhörer und leuchtende rosa-pfirsichfarbene Smartcard mit Herzschlaglinie und Häkchen.
+
+**Fundus und alternative Besetzungen:** Die kuscheligen Hosenanzüge aus der ersten Promptfamilie bleiben als Alternativgarderobe im Fundus. Die große Schwester hat ein eigenes, verwandtes Kostüm; eine separate Galerie oder Bühnenrolle kann später eingerichtet werden.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
 | Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
 |---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Rosa-pfirsichfarben mit Chip und Motiv des Masters. |
+| `smartcard` | Smartcard | Zentral | Rosa-pfirsichfarben mit Chip, Herzschlaglinie und Häkchen. |
 | `cup` | Tasse | Atmosphärisch | Warme Keramiktasse mit dezentem Motiv; optional ohne separate Dampfeffekte. |
 | `orb_lamp` | Globuslampe | Atmosphärisch | Weich glühende Kugellampe statt grellem Neon. |
 | `launchpad` | Launchpad | Musikalisch | Kompaktes Pad-Controller-Gerät mit sanft beleuchteten Tasten. |
@@ -46,10 +62,10 @@ Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter u
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1a) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (2-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

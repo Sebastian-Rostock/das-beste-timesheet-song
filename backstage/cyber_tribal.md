@@ -12,12 +12,26 @@ Die Sängerin lächelt mit geschlossenen Augen, während sie die Smartcard an ei
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/cyber_tribal.md) – vorbereitet; Rendering und Auswahl stehen aus.
+### Die Figur im Ensemble
+
+<img src="../assets/characters/cyber_tribal.webp" width="340" alt="Cyber-Tribal – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1-2** (unabhängig von der Cover-Variante 1-2). Erhabener, vertrauensvoller Stolz.
+
+Die aufrechte, etwas längere Silhouette, das gehobene Kinn und die geschlossenen Augen vermitteln Stolz, Vertrauen und innere Ruhe. Die Smartcard wird mit ausgestreckter Pfote präsentiert; die freie Pfote hängt entspannt. Die kompaktere 2-2 wirkt dagegen niedlicher.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/cyber_tribal.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Nachtblaues, japanisch inspiriertes Schichtgewand mit gold-rosafarbenen Kirschblüten, elfenbeinfarbenen Stoffbahnen und weinrotem Untergewand. Rote Kordeln, lange Quasten, ein rundes Kirschblütenmedaillon am Gürtel und ein florales Kopfaccessoire mit Metallanhängern und flatternden Bändern verbinden Zeremonie und Technik. Kleine cyanfarbene Leuchtelemente setzen Akzente. Dunkelblaue Schuhe mit goldener Blüte und weinroter Sohle.
+
+**Fundus und alternative Besetzungen:** Ein optionaler zusätzlicher Kleiderständer mit mehreren Gewandvarianten und Schuhpaaren kann frühere oder zukünftige Aufführungen andeuten. Die alternative kurze Silhouette ist keine aktive Hauptreferenz.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -45,10 +59,10 @@ Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zur�
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

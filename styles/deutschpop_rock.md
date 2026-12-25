@@ -10,6 +10,8 @@ Klaviergetriebener Deutschpop-Rock mit rauer, emotionaler Männerstimme, treiben
 
 Die sitzende Katze mit geschlossenen Augen und der Smartcard am Herzen vermittelt stille Zufriedenheit. Klavier, Schlagzeug, Patina und warmes Abendlicht geben dem Erfolg einen vertrauten, handgemachten Rahmen.
 
+*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
+
 ## Musik & Songtext
 
 - <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Track 1](../audio/deutschpop_rock_1.mp3) · [Track 2](../audio/deutschpop_rock_2.mp3) · [Track 3](../audio/deutschpop_rock_3.mp3)
@@ -28,7 +30,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 <img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/deutschpop_rock.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
 
-Cover künstlerisch ausgewählt (2-1); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover (2-1) und Ganzkörperfigur (1b-1) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

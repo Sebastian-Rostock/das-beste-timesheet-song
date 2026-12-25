@@ -12,12 +12,28 @@ Die sitzende Katze mit geschlossenen Augen und der Smartcard am Herzen vermittel
 
 Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpop_rock.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/deutschpop_rock.webp" width="340" alt="Deutschpop-Rock – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1b-1** (unabhängig von der Cover-Variante 2-1). Bodenständige, warme Entschlossenheit.
+
+Die erhobene Faust, die Smartcard am Herzen und der offene, freundliche Blick verbinden Stärke und persönliche Freude. 1b-1 wirkt kräftiger und maskuliner als die anderen Varianten; die Hose sitzt ausreichend locker. Die offenen Augen wurden durch den zusätzlichen Promptabschnitt „Last Changes“ gezielt erprobt, ohne das übrige Motiv neu zu entwerfen.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpop_rock.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Patinierte braune Jacke mit hochgeschobenen Ärmeln, lockeres beige-graues T-Shirt, gewaschene Jeans mit Riss am Knie und umgeschlagenem Saum. Robuste braune Schnürstiefel, mehrlagiges Lederarmband und schlichte Halsketten. Blau-graue, zurückhaltende Smartcard. Die Gebrauchsspuren wirken in dieser Probenraumwelt glaubwürdig statt unfestlich.
+
+**Fundus und alternative Besetzungen:** Die Stoff-Sneaker aus der zweiten Promptfamilie sind mögliche Probenschuhe. Die geschlossenen Augen der ursprünglichen Varianten bleiben für eine spätere emotionale Auftrittsszene denkbar.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -44,10 +60,10 @@ Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut le
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1b-1); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

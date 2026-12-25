@@ -6,7 +6,7 @@ Ein Meisterwerk entsteht nicht allein durch diejenigen, die im Rampenlicht stehe
 
 ## Die Mission
 
-Die monatliche Zeiterfassung ist der augenzwinkernde Anlass unseres Theaters. Unterschiedliche Kätzchen und Musikwelt-Besetzungen vollbringen dieselbe persönliche Mission. Das Theater würdigt zugleich die Vielfalt der Mitwirkenden, wie sie auch hinter einem erfolgreichen Softwareprojekt steht.
+Die monatliche Zeiterfassung ist der augenzwinkernde Anlass unseres Theaters. Der Anlass ist das eine – das Abenteuer das andere. Unterschiedliche Kätzchen und Musikwelt-Besetzungen vollbringen dieselbe persönliche Mission. Das Theater würdigt zugleich die Vielfalt der Mitwirkenden, wie sie auch hinter einem erfolgreichen Softwareprojekt steht.
 
 ## Die Abteilungen
 
@@ -22,6 +22,7 @@ Die monatliche Zeiterfassung ist der augenzwinkernde Anlass unseres Theaters. Un
 | Regie und Dramaturgie | Künstlerische Entscheidungen, Bewegungsführung und emotionale Wirkung werden aufeinander abgestimmt. |
 | Inspizienz | Auftritte und Bühnenwechsel werden koordiniert. |
 | Archiv | Historische Besetzungen, Plakate, Bildvarianten und Geschichten werden bewahrt. |
+| Bibliothek und Recherchewerkstatt | Bildbände, historische Kostümzeichnungen, Stoffproben und Skizzen inspirieren die Werkstätten; kulturelle Vorbilder werden differenziert betrachtet. |
 | Theaterbetrieb | Verwaltung und Produktionsleitung halten den Betrieb am Laufen. Auch hier werden selbstverständlich Zeiten gebucht. |
 
 ## Zwei miteinander verbundene Ebenen
@@ -37,6 +38,18 @@ Ausgewählte Besetzungen haben eine verbindliche gestalterische Identität für 
 Ein möglicher Erzählbogen entstand bei Cyber Tribal: Eine Katze hält vor den Toren ihre Smartcard fest und sammelt Mut. In einer späteren Szene vollzieht sie die Handlung mit geschlossenen Augen und voller Vertrauen. Ob es dieselbe Figur ist, bleibt eine erzählerische Möglichkeit, keine kanonische Festlegung.
 
 Nicht jedes Bild, das heute keine Bühne bekommt, hat deshalb seine Geschichte verloren.
+
+## Garderoben mit Geschichte
+
+Im Kostümfundus kann neben der aktuellen Hauptgarderobe ein zusätzlicher Kleiderständer mit alternativen Kostümen und passenden Schuhen stehen. Vielleicht sind sie Ersatzgarderoben, vielleicht waren sie bereits in einer anderen Aufführung zu sehen, vielleicht warten sie noch auf ihre Premiere. Nicht jede Geschichte muss sofort festgelegt werden.
+
+Die Werkstätten dürfen auch Traditionen haben. Eine erfahrene Schneiderkatze könnte einer jüngeren zeigen, wie ein Ärmel eingesetzt wird; eine Recherchekatze entdeckt in einem alten Bildband ein Ornament für eine neue Inszenierung. Solche Szenen sind erzählerische Möglichkeiten, keine Aufträge zur sofortigen Asset-Produktion.
+
+## Zweitbesetzungen und Beziehungen im Ensemble
+
+Die kleine [Dreamy-Electropop-Sängerin](dreamy_electropop.md) (2-1) erhält ihre große Schwester (2-2) als Zweitbesetzung. Sollte die Kleine Lampenfieber haben, steht die Schwester bereits im passenden eigenen Kostüm bereit. Das ist eine erste festgelegte familiäre Beziehung im fiktiven Ensemble; mögliche gemeinsame Proben oder eine Szene am Vorhang bleiben offene Erzählideen.
+
+Nicht jede alternative Figur ist eine Zweitbesetzung: Die Zuordnung wird bewusst entschieden. Historische Darsteller, künftig auftretende Künstler und Angehörige dürfen ebenso zur Welt gehören.
 
 ## Die Welt darf wachsen
 

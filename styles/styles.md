@@ -12,7 +12,7 @@ Alle Varianten dieses Songs wurden lokal mit **ACE-Step 1.5 in ComfyUI** gerende
 
 ## Realisierte Musikrichtungen
 
-Elf Musikrichtungen mit 32 Tracks; alle neuen Cover sind künstlerisch ausgewählt. Die folgende Übersicht sortiert die Musikrichtungen nach dem dramaturgischen Verlauf eines perfekten Erfassungstages. Ein Klick auf die Musikrichtung führt direkt zur jeweiligen Unterseite mit den Beschreibungen, Musikvarianten und Produktionsinformationen.
+Elf Musikrichtungen mit 32 Tracks; alle Cover und Ganzkörperfiguren sind künstlerisch ausgewählt. Die [Ensemble-Galerie](../backstage/README.md) stellt die Darsteller vor. Die folgende Übersicht sortiert die Musikrichtungen nach dem dramaturgischen Verlauf eines perfekten Erfassungstages. Ein Klick auf die Musikrichtung führt direkt zur jeweiligen Unterseite mit den Beschreibungen, Musikvarianten und Produktionsinformationen.
 
 |Cover|Musikrichtung, Emotion & Bezug zur Story|
 |:---:|:---|

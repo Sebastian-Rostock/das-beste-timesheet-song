@@ -28,7 +28,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 <img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/cyber_tribal.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
 
-Cover künstlerisch ausgewählt (1-2); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover (1-2) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

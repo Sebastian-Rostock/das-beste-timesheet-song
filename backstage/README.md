@@ -21,21 +21,23 @@ Auch hinter den Kulissen leben viele Kätzchen: Kostümbildner, Maskenbildner, R
 
 Der Fundus wächst mit jeder neu aufbereiteten Musikwelt. Jedes Kätzchen übernimmt seine eigene Version derselben Mission.
 
-## Weitere Besetzungen – in Vorbereitung
+## Das Ensemble – die neun neuen Besetzungen
 
-Alle Cover sind künstlerisch ausgewählt. Die neun neuen Besetzungen erhalten nun ihre modularen Figuren und anschließend die zugehörigen Fundus- und Bühnenassets.
+Alle neuen Cover und Ganzkörperfiguren sind künstlerisch ausgewählt. Die Figuren stellen sich dem Publikum als Künstlerpersönlichkeiten vor; die Cover zeigen sie in ihren Rollen. Der gemeinsame Fundus und die Bühnenausstattung wachsen nun auf dieser Grundlage.
 
-| Musikwelt | Cover-Auswahl | Regie |
-|---|---|---|
-| [Deutschpop-Rock](deutschpop_rock.md) | 2-1 | Ein persönlicher Triumph im Probenraum. |
-| [Deutschpunk](deutschpunk.md) | 1-1 | Punk ist, wenn man seine Zeiten trotzdem bucht. |
-| [Dreamy Electropop](dreamy_electropop.md) | 2-1a | Ein warmer Moment zwischen Herzschlag und Synthesizer. |
-| [Lazrpop](lazrpop.md) | 2-1 | Popstar-Energie mit einem schelmischen Lächeln. |
-| [Neon-Synth-Wave](neon_synth_wave.md) | 1-2 | Elektrisierender Aufbruch in die leuchtende Stadt. |
-| [Desert Dream Pop](desert_dream_pop.md) | 1-2 | Arabian Trap tanzt durch die Nacht. Desert Dream Pop träumt in ihr. |
-| [Cyber-Tribal](cyber_tribal.md) | 1-2 | Wenn Technologie zum Ritual und Rhythmus zur Zeremonie wird. |
-| [Cinematic Pop](cinematic_pop.md) | 1-2 | Mitreißende, jugendliche Begeisterung. |
-| [Symphonic Epic Pop](symphonic_epic_pop.md) | 1-1 | Gemeinschaftlich erlebte Erhabenheit. |
+| Figur | Musikwelt und Besetzung |
+|:---:|:---|
+| [<img src="../assets/characters/cinematic_pop.webp" width="120" alt="Cinematic Pop">](cinematic_pop.md) | **[Cinematic Pop](cinematic_pop.md)** – Jugendlicher, ansteckender Jubel.<br>Cover: 1-2 · Figur: 1-1 |
+| [<img src="../assets/characters/cyber_tribal.webp" width="120" alt="Cyber-Tribal">](cyber_tribal.md) | **[Cyber-Tribal](cyber_tribal.md)** – Erhabener, vertrauensvoller Stolz.<br>Cover: 1-2 · Figur: 1-2 |
+| [<img src="../assets/characters/lazrpop.webp" width="120" alt="Lazrpop">](lazrpop.md) | **[Lazrpop](lazrpop.md)** – Kecke, mitreißende Popstar-Energie.<br>Cover: 2-1 · Figur: 1-2 |
+| [<img src="../assets/characters/desert_dream_pop.webp" width="120" alt="Desert Dream Pop">](desert_dream_pop.md) | **[Desert Dream Pop](desert_dream_pop.md)** – Sanfte, träumerische Zuversicht.<br>Cover: 1-2 · Figur: 1-2 |
+| [<img src="../assets/characters/deutschpop_rock.webp" width="120" alt="Deutschpop-Rock">](deutschpop_rock.md) | **[Deutschpop-Rock](deutschpop_rock.md)** – Bodenständige, warme Entschlossenheit.<br>Cover: 2-1 · Figur: 1b-1 |
+| [<img src="../assets/characters/deutschpunk.webp" width="120" alt="Deutschpunk">](deutschpunk.md) | **[Deutschpunk](deutschpunk.md)** – Freche, ungehemmte Lebensfreude.<br>Cover: 1-1 · Figur: 1-2 |
+| [<img src="../assets/characters/neon_synth_wave.webp" width="120" alt="Neon-Synth-Wave">](neon_synth_wave.md) | **[Neon-Synth-Wave](neon_synth_wave.md)** – Freche, jugendlich-lässige Einladung.<br>Cover: 1-2 · Figur: 2-1 |
+| [<img src="../assets/characters/dreamy_electropop.webp" width="120" alt="Dreamy Electropop">](dreamy_electropop.md) | **[Dreamy Electropop](dreamy_electropop.md)** – Leise, kindlich-unbeschwerte Freude.<br>Cover: 2-1a · Figur: 2-1 |
+| [<img src="../assets/characters/symphonic_epic_pop.webp" width="120" alt="Symphonic Epic Pop">](symphonic_epic_pop.md) | **[Symphonic Epic Pop](symphonic_epic_pop.md)** – Feierliche Würde und tief empfundener Stolz.<br>Cover: 1-1 · Figur: 2-2 |
+
+Dreamy Electropop besitzt zusätzlich eine große Schwester als Zweitbesetzung (2-2). Weitere Varianten können als Garderoben, historische oder künftige Besetzungen und eigenständige Erzählungen wiederkehren. Siehe [Theateruniversum](THEATER_UNIVERSE.md). Die Galerie verweist auf die kanonisch abgelegten Hauptfiguren.
 
 ## Die Abteilung für normgerechte Katzenisierung
 

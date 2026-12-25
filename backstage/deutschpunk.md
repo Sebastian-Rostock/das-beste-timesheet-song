@@ -12,12 +12,28 @@ Die springende Katze ist klar zentriert, hält die rote Katzen-Smartcard und ein
 
 Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpunk.md) – vorbereitet; Rendering und Auswahl stehen aus.
+*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/deutschpunk.webp" width="340" alt="Deutschpunk – ausgewählte Ganzkörperfigur">
+
+**Figurenauswahl: 1-2** (unabhängig von der Cover-Variante 1-1). Freche, ungehemmte Lebensfreude.
+
+Breiter, dynamischer Stand, offene Augen, großes Lachen, hochgehaltene Smartcard und Kabelmikrofon. Bei 1-2 ist durch das Jeansloch am Knie Fell statt menschlich wirkender Haut zu erkennen. Der rote Lichtsaum wird als Bestandteil der Bühnenbeleuchtung berücksichtigt; links im Bild ein rot-warmes Gegenlicht vorsehen und den zusätzlichen SVG-Saum sparsam einstellen.
+
+- [Ganzkörper-Figurenprompt](../prompts/characters/deutschpunk.md) – kanonischer Prompt nach Ablage durch den Projektinhaber.
 - [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung
 
-Die auf dem Cover erkennbare Garderobe bildet die Referenz. Verdeckte Details, insbesondere Schuhe und untere Kostümbestandteile, werden im Ganzkörper-Rendering erprobt. Das Kostümfoto für den Fundus folgt erst nach Auswahl der Figur.
+Ausgefranste Jeansweste mit Schachbrett- und Sternbuttons, schwarzes Motivshirt mit Katzenkopf und gekreuzten Knochen, brauner Gürtel, lockere zerrissene Jeans mit aufgerollten Säumen. Abgetragene schwarze Stoff-Sneaker mit hellen Kappen und Schnürsenkeln, Nietenarmband und silberner Ohrring. Frech hochgestyltes Fell in der Maske. Cremefarbene Smartcard mit rotem Katzenlogo, roten Streifen und goldenem Chip.
+
+**Fundus und alternative Besetzungen:** Die Werkstatt kann den DIY-Look einschließlich der bewusst hergestellten Gebrauchsspuren dokumentieren. Alternative Buttons und Sneakers sind Fundusoptionen.
+
+Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+
+[Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
 ## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
 
@@ -44,10 +60,10 @@ Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich
 | Asset | Stand |
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
-| Figur | Englischer Render-Prompt vorbereitet, Auswahl offen |
-| Kostüm | Geplant nach Figurenfreigabe |
+| Figur | Künstlerisch ausgewählt (1-2); kanonische Ablage erfolgt laut Projektinhaber |
+| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet, Komposition nach Figurenfreigabe |
+| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

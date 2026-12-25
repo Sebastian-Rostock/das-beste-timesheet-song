@@ -10,6 +10,8 @@ Treibender futuristischer 4/4-Dance-Pop, helle Synthesizer-Plucks und atmosphär
 
 Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektur machen diese Variante besonders einladend. Das etwas tiefer wirkende linke Ohr kann eine individuelle Eigenheit sein; eine dazu erfundene Vorgeschichte bleibt optional.
 
+*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
+
 ## Musik & Songtext
 
 - <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Track 1](../audio/neon_synth_wave_1.mp3) · [Track 2](../audio/neon_synth_wave_2.mp3) · [Track 3](../audio/neon_synth_wave_3.mp3)
@@ -28,7 +30,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 <img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/neon_synth_wave.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
 
-Cover künstlerisch ausgewählt (1-2); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover (1-2) und Ganzkörperfigur (2-1) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

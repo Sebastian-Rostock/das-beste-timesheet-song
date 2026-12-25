@@ -511,6 +511,24 @@ Die konkreten künstlerischen Auswahlgründe und Requisitenplanungen stehen auf 
 
 Die reale Entwicklung und die fiktive Welt beginnen einander zu spiegeln. Schneider, Requisiteure, Beleuchter und Bühnenbauer können in kleinen Geschichten die Arbeit verkörpern, die tatsächlich im Produktionsprozess geschieht. Der Gedanke würdigt auch die weniger sichtbaren Mitwirkenden in echten Projekten. Das [Theateruniversum](../backstage/THEATER_UNIVERSE.md) hält diese Möglichkeiten bewusst offen.
 
+## Die Künstler zeigen sich – 25. Dezember 2026
+
+Nach der Cover-Auswahl wurden für neun weitere Musikwelt-Besetzungen zwei Promptfamilien mit jeweils mehreren Renderings erkundet. Die künstlerische Auswahl der Ganzkörperfiguren ist abgeschlossen; der Projektinhaber hat Bilder und zugehörige Prompts einsortiert. Die [Ensemble-Galerie](../backstage/README.md) hält die Auswahl getrennt von den Cover-Varianten fest.
+
+Eine wichtige Unterscheidung entstand bei Desert Dream Pop: Das Cover zeigt die Katze in ihrer Rolle, die modulare Figur präsentiert auch ihre eigene Persönlichkeit. Stehende Posen erleichtern die Vorstellung; andere Posen bleiben für passende Szenen verfügbar. Bei Cyber Tribal drückt der aufrechte Körper ruhigen Stolz aus, bei Neon-Synth-Wave vermittelt die geöffnete Pfote mit tiefer gehaltener Smartcard eine Einladung statt einer Triumphgeste. Cinematic Pop und Symphonic Epic Pop zeigen zwei verschiedene Formen von Stolz.
+
+Die Auswahl lenkte den Blick auf handwerkliche Feinheiten: weite Hosen für plüschiges Fell, logisch geraffte Ärmel und Manschetten, passend bestickte Schuhe, glaubwürdige Seide im Wind und Fell in den Löchern einer Punk-Jeans. Materialwirkung hängt vom Zusammenhang ab: Jeans können im Festkostüm zu alltäglich, im Probenraum genau richtig wirken. Bereits im Bild vorhandene Lichtkanten gehören zur Regie; ein zusätzlicher SVG-Saum ist im Bühnenkontext zu kalibrieren.
+
+Bei Deutschpop-Rock wurde mit einem gezielt angehängten Abschnitt „Last Changes“ der Blickkontakt verändert, ohne das übrige Motiv grundsätzlich neu zu entwerfen. Bei Neon-Synth-Wave wurde eine kleine anatomische Abweichung bewusst akzeptiert, weil die beabsichtigte Gesamtwirkung überzeugte. Die Erkenntnisse fließen in das [Figurenhandbuch](../prompts/characters/CHARACTER_MANUAL.md) ein. Die technischen Prüfungen, Referenz- und Publikationsfreigaben bleiben getrennt.
+
+## Der Fundus bekommt eine Geschichte
+
+Die Geschwister aus Dreamy Electropop machen aus zwei schönen Rendering-Varianten eine Haupt- und Zweitbesetzung mit einer familiären Beziehung. Alternative Kleidungsstücke und Schuhe können in einem erweiterten Kostümfundus erscheinen, als Garderoben vergangener oder zukünftiger Aufführungen. Bibliothek, Recherchewerkstatt und die Weitergabe handwerklichen Wissens eröffnen weitere Möglichkeiten für das [Theateruniversum](../backstage/THEATER_UNIVERSE.md).
+
+Der Anlass ist das eine – das Abenteuer das andere. Aus der maßlosen Überhöhung eines alltäglichen Vorgangs entsteht Raum für die Entdeckung musikalischer Dramaturgie, visueller Wahrnehmung, Handwerk und gemeinsamer kreativer Entwicklung.
+
+Als Nächstes folgen die eigenständigen Kostüm-, Requisiten-, Hintergrund- und Typografie-Assets. Die konkrete Auswahl steht auf den Backstage-Seiten; noch ausstehende persönliche Hörbeobachtungen werden bei Bedarf ergänzt.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

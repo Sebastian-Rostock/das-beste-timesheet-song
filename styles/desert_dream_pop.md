@@ -10,6 +10,8 @@ Schwebende, romantische Balladenklänge mit Oud, Qanun-Arpeggien, sanften Streic
 
 Die Sängerin hält die Smartcard mit beiden Pfoten vor der Brust. Halbmond und Palast auf der Karte, fließende violett-roséfarbene Stoffe, Laternen, Sitzkissen und die offene Wüstenlandschaft bilden eine stimmige Nachtwelt.
 
+*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
+
 ## Musik & Songtext
 
 - <img src="../caticons/icons/headphones.svg" width="20" height="20" alt=""> [Track 1](../audio/desert_dream_pop_1.mp3) · [Track 2](../audio/desert_dream_pop_2.mp3) · [Track 3](../audio/desert_dream_pop_3.mp3) · [Track 4](../audio/desert_dream_pop_4.mp3)
@@ -28,7 +30,7 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 <img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/desert_dream_pop.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
 
-Cover künstlerisch ausgewählt (1-2); die modularen Assets werden schrittweise produziert. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover (1-2) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 
