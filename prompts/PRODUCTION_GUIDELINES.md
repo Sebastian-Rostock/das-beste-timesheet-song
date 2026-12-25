@@ -355,6 +355,14 @@ Der Zweck eines Prototyps ist es, zu entdecken, was gebaut werden soll, bevor pe
 
 Jede Musikwelt besitzt ihre eigene räumliche Integrität. Charaktere, Requisiten, Typografie und atmosphärische Effekte respektieren ihre Grenzen. Das Überschreiten dieser Grenzen ist keine technische Selbstverständlichkeit, sondern eine bewusste dramaturgische Entscheidung.
 
+## 24. Eigenständigkeit im Ensemble
+
+Ein Asset ist nicht allein nach seiner individuellen Qualität zu beurteilen, sondern auch nach seinem Beitrag zur Vielfalt des gesamten Ensembles. Wiederkehrende Gestaltungsmittel dürfen je nach Musikwelt unterschiedliche emotionale Bedeutungen erhalten.
+
+## 25. ...
+
+Jeder wahrnehmbare Gestaltungskanal ist ein potenzieller Bedeutungsträger. Seine bewusste Gestaltung ermöglicht es, nicht nur Informationen zu vermitteln, sondern auch das emotionale Erleben des Betrachters zu unterstützen.
+
 ---
 
 *Different cats. Different costumes. Same mission.*

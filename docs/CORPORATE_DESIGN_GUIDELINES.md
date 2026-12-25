@@ -300,6 +300,14 @@ Eine musikalische Welt darf über ihren aktuell sichtbaren Ausschnitt hinaus aus
 
 Die zeitweilige Unsichtbarkeit einer Darstellerin stellt keine Einschränkung ihrer Existenzberechtigung dar.
 
+## § – Die Selbstbeschreibungsfähigkeit
+
+Konfigurationen und generierte Strukturen sollen ihre Bedeutung möglichst aus sich selbst heraus vermitteln. Implizites Wissen ist zu minimieren. Ein Mensch soll das System auch ohne spezialisierte Entwicklungswerkzeuge verstehen, untersuchen und verändern können.
+
+## § – Plattformunabhängigkeit
+
+Die Engine darf sich nicht auf implizite Einstellungen des Betriebssystems verlassen. Zeichenkodierung, Zeilenenden und andere plattformabhängige Eigenschaften sind ausdrücklich festzulegen.
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*
