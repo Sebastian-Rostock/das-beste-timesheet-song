@@ -6,11 +6,9 @@
 
 ## Musikalische Identität und Inszenierung
 
-Treibender futuristischer 4/4-Dance-Pop, helle Synthesizer-Plucks und atmosphärische Vocoder- bzw. Gesangsharmonien führen in einen eingängigen elektronischen Hook. Die musikalische Energie wirkt offen, optimistisch und technikbegeistert.
+Die Style-Tags beschreiben futuristischen 4/4-Dance-Pop mit leuchtenden Synthesizerklängen und eingängiger Hook. Beim Hören entsteht ein angenehm ruhiger, gleichmäßig treibender, beinahe unaufhaltsamer Eindruck.
 
 Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektur machen diese Variante besonders einladend. Das etwas tiefer wirkende linke Ohr kann eine individuelle Eigenheit sein; eine dazu erfundene Vorgeschichte bleibt optional.
-
-*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
 
 ## Musik & Songtext
 
@@ -18,6 +16,24 @@ Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektu
 - <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Höranalyse der realisierten Tracks
+
+*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/neon_synth_wave.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+
+Die melodische Frauenstimme und männlicher Sprechgesang bzw. Chant wechseln sich ab. Die Energie entsteht aus dem gleichmäßigen Puls, der Melodieführung und gezielten Akzenten – nicht aus einem ständig steigenden Tempo.
+
+### Track 1
+
+Ein kräftiger „Hey yeah“-Ruf einer jungen Frau eröffnet den Track. Im Intro wechselt die Stimme zum jungen Mann, in der Mitte des ersten Verses wieder zur Frau. Ein kurzes Schlagzeugmotiv kündigt den Refrain an; Männer übernehmen den Hey-Hey-Ho-Chant, die Frau den restlichen Gesang. Der Einsatz von „Lass die Zeit raus“ wirkt besonders kraftvoll: Der Akzent auf „Lass“ vermittelt den Impuls einer Bewegung, als müsse etwas mit spürbarer Anstrengung schwungvoll hinausgeworfen werden. Vers 2 beginnt mit dem Mann; über zwei Takte geht der Gesang in die Frauenstimme über. Das Outro wirkt wie ein hastiger Abschiedsgruß von der Bühne, mit zweimaligem „We’re done“.
+
+### Track 2
+
+Das weiche „Hey yeah, attention“ bildet eine Textvariation im Intro. Eine Frau singt melodisch und führt in einen energischen, eingängigen Refrain. Den zweiten Vers übernimmt ein Mann im Sprechgesang. Die Frau steigert sich in der Bridge bis zu einer hohen Note, ruft „Ab geht’s“ und singt den Schlussrefrain und das Outro.
+
+### Track 3
+
+Ähnlicher Charakter wie Track 2: Die Frau trägt den Gesang, während ein Mann nur den ersten Teil des zweiten Verses im Sprechgesang übernimmt. Am Bridge-Ende steht erneut ein schöner hoher Ton. Im Outro klingt an den Zeilenenden die Männerstimme durch.
 
 ## Produktion & Making-of
 

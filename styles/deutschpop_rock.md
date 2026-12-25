@@ -6,11 +6,9 @@
 
 ## Musikalische Identität und Inszenierung
 
-Klaviergetriebener Deutschpop-Rock mit rauer, emotionaler Männerstimme, treibendem Bass und Schlagzeug sowie hymnischem Refrain. Melancholie und Optimismus greifen ineinander; der Erfolg darf sich ehrlich und persönlich anfühlen.
+Die Style-Tags beschreiben klaviergetriebenen Deutschpop-Rock mit treibendem Bass, Schlagzeug und hymnischem Refrain. Die realisierten Tracks vermitteln mit freundlichem, klarem Männergesang die Wärme eines deutschen Liebeslieds, einer Ballade oder eines angenehmen Schlagers.
 
 Die sitzende Katze mit geschlossenen Augen und der Smartcard am Herzen vermittelt stille Zufriedenheit. Klavier, Schlagzeug, Patina und warmes Abendlicht geben dem Erfolg einen vertrauten, handgemachten Rahmen.
-
-*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
 
 ## Musik & Songtext
 
@@ -18,6 +16,24 @@ Die sitzende Katze mit geschlossenen Augen und der Smartcard am Herzen vermittel
 - <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Höranalyse der realisierten Tracks
+
+*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/deutschpop_rock.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+
+Das Klavier und der emotionale Gesang lassen die Musik wie eine Liebeserklärung wirken – nicht zwingend an eine bestimmte Person oder Sache, sondern an die Freude selbst. Der Wechsel zwischen leiser Zuwendung, rhythmischem Sprechgesang und kraftvollem Refrain trägt diesen Eindruck.
+
+### Track 1
+
+Das Klavier mit seinem klaren rhythmischen Begleiter eröffnet den Track. Ein Mann singt sehr verständlich, freundlich und zunächst weich; die Energie steigt bis zum melodischen, emotional betonten Refrain. Nach dem Refrain folgt eine kleine Pause. Vers 2 ist schneller Sprechgesang bzw. Rap. Die Bridge nimmt die Bewegung rasch zurück und steigert sich erneut in einen energischeren Schlussrefrain. Das Outro nimmt diese Energie mit und endet mit einem hohen, melodisch variierten „We’re done“.
+
+### Track 2
+
+Ein Mann eröffnet das Intro emotional und weich gesprochen, der Vers ist bereits melodisch. Im Refrain tritt eine Chor-Stimme hinzu; vor „perfekt gemacht“ liegt eine Pause. Nach einer kleinen Pause setzt der zweite Vers gesungen ein. Die Bridge beginnt mit gesenkter Stimme und steigert sich leicht, bevor der zweite Refrain die Ruhe kraftvoll durchbricht. Das Outro nimmt sich deutlich zurück, mit Klavier zwischen den Zeilen. „We’re done“ erklingt auf einer hohen Note; anschließend wird ein „oh“-Vokalsample melodisch eingesetzt.
+
+### Track 3
+
+Ein Mann eröffnet das Intro im Sprechgesang. Der erste Vers beginnt leicht melodisch und wird im zweiten Teil dynamischer; eine Pause hebt „exakt ab“ hervor. Der Refrain klingt warm, harmonisch und mitreißend. Vers 2 ist Rap. Die Bridge verlangsamt den melodischen Fluss, steigert dann Tempoeindruck und Stimme in den energischeren Schlussrefrain. Kleine Pausen betonen „legendär gemacht“ und „im ganzen Jahr“. Das Outro nimmt die Energie im Sprechgesang mit.
 
 ## Produktion & Making-of
 

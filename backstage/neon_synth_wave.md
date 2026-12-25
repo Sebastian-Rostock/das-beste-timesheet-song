@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Treibender futuristischer 4/4-Dance-Pop, helle Synthesizer-Plucks und atmosphärische Vocoder- bzw. Gesangsharmonien führen in einen eingängigen elektronischen Hook. Die musikalische Energie wirkt offen, optimistisch und technikbegeistert.
+Die Style-Tags beschreiben futuristischen 4/4-Dance-Pop mit leuchtenden Synthesizerklängen und eingängiger Hook. Beim Hören entsteht ein angenehm ruhiger, gleichmäßig treibender, beinahe unaufhaltsamer Eindruck.
 
 Die offene Jubelgeste, die glänzende Smartcard und die futuristische Architektur machen diese Variante besonders einladend. Das etwas tiefer wirkende linke Ohr kann eine individuelle Eigenheit sein; eine dazu erfundene Vorgeschichte bleibt optional.
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Die lässige, offene Präsentationspose passt zur angenehm unaufhaltsamen Energie. Männliche Chant- und Sprechgesangspartien bieten Möglichkeiten für einen musikalischen Partner. Der Wechsel über zwei Takte, die High Notes und das hastige Abschieds-Outro sind unterschiedliche Regieideen, keine verbindlichen Animationen.
+
+[Höranalyse der einzelnen Tracks](../styles/neon_synth_wave.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 

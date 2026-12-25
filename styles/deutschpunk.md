@@ -6,11 +6,9 @@
 
 ## Musikalische Identität und Inszenierung
 
-Schneller, melodischer Punkrock mit verzerrten Gitarren, druckvollem Bass, rasanten Drums und rauer Männerstimme. Die rebellische Energie bleibt spielerisch und richtet sich gegen den Abgabestress, nicht gegen Menschen.
+Die Style-Tags beschreiben schnellen, melodischen Punkrock mit verzerrten Gitarren, druckvollem Bass und rasanten Drums. Die realisierten Tracks klingen laut, kräftig, jung und rebellisch. Die Energie bleibt spielerisch und richtet sich gegen den Abgabestress, nicht gegen Menschen.
 
 Die springende Katze ist klar zentriert, hält die rote Katzen-Smartcard und ein Mikrofon. Abgerissene Papierkanten, rot-cremefarbene Typografie und die Clubkulisse verbinden DIY-Charakter mit purem Jubel.
-
-*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
 
 ## Musik & Songtext
 
@@ -18,6 +16,20 @@ Die springende Katze ist klar zentriert, hält die rote Katzen-Smartcard und ein
 - <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Höranalyse der realisierten Tracks
+
+*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/deutschpunk.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+
+Beide Tracks besitzen einen männlichen Hauptgesang und mitreißende melodische Refrains. Schreigesang, Sprechgesang und trotzig fallende Tonbewegungen schaffen verschiedene Formen von punkiger Entschlossenheit.
+
+### Track 1
+
+Ein Mann singt melodisch und energetisch; bei „SAP CATS“ geht der Gesang ins Schreien über. Der Refrain ist kräftig, melodisch und mitreißend. Der zweite Refrain beginnt ohne Instrumente, mit klar hörbarem Gesang bzw. Chor. Die Zeile über das perfekt gemachte Timesheet wird trotzig betont, mit absinkender Stimme am Ende.
+
+### Track 2
+
+Das Intro steht im Sprechgesang. Ein Mann führt mit einfacher Melodie durch den Vers und in den mitreißend gesungenen Refrain. Die lang gezogenen Zeilen der Bridge bereiten den Schlussrefrain vor. Das Outro ist zunächst Sprechgesang; „We’re done“ wird zum kräftigen melodischen Schlussruf.
 
 ## Produktion & Making-of
 

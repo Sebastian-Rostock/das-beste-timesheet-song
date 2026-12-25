@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Glänzender, energiegeladener K-Pop mit elektronischen Gaming-Klangfarben, rhythmisch schnellen Passagen, R&B-Harmonien und explosivem Synth-Pop-Refrain. Die musikalische Identität lebt von spielerischer Selbstsicherheit und Bühnenenergie.
+Die Style-Tags beschreiben glänzenden K-Pop mit Gaming-Klangfarben, rhythmisch schnellen Passagen und einem eingängigen Synth-Pop-Refrain. Die realisierten Tracks wirken frisch, jung, übermütig und laden zum Mitsingen ein.
 
 Die freche Mimik, der pinke Haarakzent und die kleinen Kronen in der Grafik geben der ausgewählten Besetzung einen charakteristischen Popstar-Auftritt. Holografische Stoffe, Magenta und Cyan werden durch goldene Auszeichnungssymbole ergänzt.
 
 Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Die kecke Hauptfigur spiegelt den Wechsel aus Sprechgesang, melodiöser Energie und spielerischer Selbstsicherheit. Die fallende Tonbewegung bei Let’s Go! und Again? in Track 2 liefert besonders interessante Regie für unterschiedliche typografische Gesten – ohne eine bestimmte Animation bereits festzulegen.
+
+[Höranalyse der einzelnen Tracks](../styles/lazrpop.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 

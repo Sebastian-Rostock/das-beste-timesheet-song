@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Schneller, melodischer Punkrock mit verzerrten Gitarren, druckvollem Bass, rasanten Drums und rauer Männerstimme. Die rebellische Energie bleibt spielerisch und richtet sich gegen den Abgabestress, nicht gegen Menschen.
+Die Style-Tags beschreiben schnellen, melodischen Punkrock mit verzerrten Gitarren, druckvollem Bass und rasanten Drums. Die realisierten Tracks klingen laut, kräftig, jung und rebellisch. Die Energie bleibt spielerisch und richtet sich gegen den Abgabestress, nicht gegen Menschen.
 
 Die springende Katze ist klar zentriert, hält die rote Katzen-Smartcard und ein Mikrofon. Abgerissene Papierkanten, rot-cremefarbene Typografie und die Clubkulisse verbinden DIY-Charakter mit purem Jubel.
 
 Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Die lebhafte Pose, der Mikrofon-Gestus und der breite Stand passen zur musikalischen Direktheit. Besonders der unvermittelte Einsatz des unbegleiteten Refrains lässt sich als möglicher Moment der Ensemble-Regie verstehen: Stimmen treten in den Vordergrund, bevor die volle Energie zurückkehrt.
+
+[Höranalyse der einzelnen Tracks](../styles/deutschpunk.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 

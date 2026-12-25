@@ -6,11 +6,9 @@
 
 ## Musikalische Identität und Inszenierung
 
-Sanfter elektronischer Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop verbinden sich mit intimer, luftiger Frauenstimme und einem aufblühenden melodischen Refrain. Der Fokus liegt auf Geborgenheit statt maximaler Neonenergie.
+Die Style-Tags beschreiben einen weichen elektronischen Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop. Beim Hören wirkt die Musik ruhig, langsam und sanft, zugleich gleichmäßig treibend und beinahe einschläfernd – kuschelig wie der Wollpullover der kleinen Sängerin.
 
 Die ausgewählte weichere Woll- und Pastellwelt unterscheidet sich bewusst von den glitzernden Synth- und K-Pop-Besetzungen. Tasse, Globuslampe, Launchpad und Kopfhörer machen den vertrauten musikalischen Rückzugsort erkennbar.
-
-*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
 
 ## Musik & Songtext
 
@@ -18,6 +16,20 @@ Die ausgewählte weichere Woll- und Pastellwelt unterscheidet sich bewusst von d
 - <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Höranalyse der realisierten Tracks
+
+*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/dreamy_electropop.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+
+Die sanfte Frauenstimme bewegt sich um einen verlässlichen elektronischen Puls. Pausen machen einzelne Worte bedeutsam, während Vokalsamples die Stimme aus ihrer reinen Textfunktion lösen und in das Arrangement integrieren.
+
+### Track 1
+
+Ein durchgehender Synth-Beat trägt die Frauenstimme. Ein rhythmisches „aha“ zwischen den Introzeilen – möglicherweise ein Fragment von „Again“ – wird auch im melodischen Vers fortgeführt. Der Refrain bleibt weich und melodisch; eine kleine Pause hebt „perfekt gemacht“ hervor, die Jahres-Zeile wird mit einer langen Note belohnt. Das „aha“ kehrt im zweiten Vers zurück. Die Bridge nimmt Instrumente zurück, vor „Ab geht’s“ entsteht eine spürbare Pause; auch „legendär gemacht“ wird durch eine kurze Pause betont. Das Timing hebt die Bedeutung des Textes hervor. Das lange melodische Outro kommt ohne Worte aus, verwendet aber ein Stimm-Sample als musikalisches Instrument.
+
+### Track 2
+
+Der Grundcharakter ähnelt Track 1, jedoch ohne dessen wiederkehrendes „aha“. Im Refrain erscheint eine zusätzliche, hohl-perkussive Klangfarbe, die an ein angeschlagenes Kunststoffrohr erinnert; das konkrete Instrument bzw. die Syntheseart ist nicht identifiziert. Nach dem ersten Refrain folgt ein instrumentaler Abschnitt mit melodischem „ha“-Vokalsample. Der zweite Vers setzt weich gesungen ein und geht nahtlos in die Bridge über. Bei „Ab geht’s“ steigt die Stimme; der Schlussrefrain führt die Energie auf dem weiterhin sanften Beat fort. Im Outro folgt Sprechgesang mit Pausen zwischen den kurzen Zeilen.
 
 ## Produktion & Making-of
 

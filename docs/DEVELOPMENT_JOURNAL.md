@@ -527,7 +527,19 @@ Die Geschwister aus Dreamy Electropop machen aus zwei schönen Rendering-Variant
 
 Der Anlass ist das eine – das Abenteuer das andere. Aus der maßlosen Überhöhung eines alltäglichen Vorgangs entsteht Raum für die Entdeckung musikalischer Dramaturgie, visueller Wahrnehmung, Handwerk und gemeinsamer kreativer Entwicklung.
 
-Als Nächstes folgen die eigenständigen Kostüm-, Requisiten-, Hintergrund- und Typografie-Assets. Die konkrete Auswahl steht auf den Backstage-Seiten; noch ausstehende persönliche Hörbeobachtungen werden bei Bedarf ergänzt.
+Als Nächstes folgen die eigenständigen Kostüm-, Requisiten-, Hintergrund- und Typografie-Assets. Die konkrete Auswahl steht auf den Backstage-Seiten; die persönlichen Hörbeobachtungen der übrigen sechs Musikrichtungen wurden anschließend ergänzt.
+
+## Wiederhören als musikalische Regie – 25. Dezember 2026
+
+Nach der Figurenauswahl folgte ein erneuter Hörgang durch die sechs noch offenen Musikrichtungen mit insgesamt 18 Tracks. Die persönlichen Hörnotizen werden auf den [Musikseiten](../styles/styles.md) pro Track bewahrt; die Backstage-Seiten leiten daraus mögliche Regieideen ab. Damit liegen für alle elf realisierten Musikwelt-Stile persönliche Hörbeobachtungen vor.
+
+Instrumentenwahl und stilistische Absicht sind in den unveränderten Style-Tags dokumentiert. Die tatsächlich realisierte Gesangsverteilung, Stimmführung, Betonung, Pausen, Textabweichungen und Übergänge werden dagegen durch das Hören sichtbar. Auch wo Tags eine bestimmte Art von Gesang anregen, ist die konkrete Verteilung zwischen Stimmen und Songabschnitten damit noch nicht festgelegt. Eine unbekannte Klangquelle darf als Höreindruck beschrieben werden, ohne ihr eine ungesicherte Instrumentenbezeichnung zu geben.
+
+Die Wahrnehmung musikalischer Bedeutung hängt von vielen kleinen Entscheidungen ab. In Lazrpop kann eine fallende Tonbewegung trotz euphorischer Musik Erschöpfung oder Einsicht ausdrücken; in Dreamy Electropop geben Pausen den Textakzenten Raum. Desert Dream Pop und Neon-Synth-Wave zeigen, dass ruhige Gesangslinien mit einem stetig treibenden Beat zusammenwirken können. Eine kräftige Betonung kann in Neon-Synth-Wave eine körperliche Geste suggerieren. Deutschpunk nutzt den Kontrast des unbegleiteten Gesangs, während Deutschpop-Rock mit emotionaler Wärme, Rap und hymnischen Refrains spielt.
+
+Wortlose Vokalisen, melodisch eingesetzte Stimm-Samples, Chorstimmen, hohe Töne und melismatische Dehnungen eröffnen zusätzliche klangliche Gestaltungsmöglichkeiten. Das gesungene Outro kann fehlen, gesprochen erscheinen, hastig nachgerufen werden oder als lange melodische Verabschiedung ausklingen. Diese Unterschiede sind Beobachtungen zu den Renderings, keine Nachweise über die inneren Absichten des Audiomodells.
+
+Für die fiktive Bühne entstehen daraus Optionen für Lichtführung, Auftrittsgesten, typografisches Timing und weitere Besetzungen. Sie werden bei Bedarf erprobt, ohne aus jeder hörbaren Stimme eine neue Pflichtfigur oder aus jeder Pause eine technisch verbindliche Animation abzuleiten.
 
 ---
 

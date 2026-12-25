@@ -6,11 +6,9 @@
 
 ## Musikalische Identität und Inszenierung
 
-Schwebende, romantische Balladenklänge mit Oud, Qanun-Arpeggien, sanften Streichern, tiefem Ambient-Bass und ätherischem, lang getragenem Gesang. Die Energie entfaltet sich in Sehnsucht und Ruhe statt im rhythmischen Vorwärtsdrang.
+Die Style-Tags beschreiben eine romantische, nahöstlich inspirierte Balladenwelt mit gezupften Saiten und schwebenden Klangfarben. In den realisierten Tracks verbindet sich ruhiger, sanfter Gesang mit einem stetig vorwärtstreibenden Beat.
 
 Die Sängerin hält die Smartcard mit beiden Pfoten vor der Brust. Halbmond und Palast auf der Karte, fließende violett-roséfarbene Stoffe, Laternen, Sitzkissen und die offene Wüstenlandschaft bilden eine stimmige Nachtwelt.
-
-*Die musikalische Beschreibung basiert auf der Style-Regie; eine eigene Höranalyse der konkreten Tracks kann ergänzt werden.*
 
 ## Musik & Songtext
 
@@ -18,6 +16,28 @@ Die Sängerin hält die Smartcard mit beiden Pfoten vor der Brust. Halbmond und 
 - <img src="../caticons/icons/lyrics.svg" width="20" height="20" alt=""> [Songtext](../lyrics/lyrics_format.md)
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
+
+## Höranalyse der realisierten Tracks
+
+*Redaktionell aufbereitete persönliche Hörnotizen des Projektinhabers. Die Instrumentierung ist in den [Style-Tags](../prompts/music/desert_dream_pop.md) dokumentiert; die ergänzenden Klangeindrücke sind als solche zu verstehen. Aussagen über die konkrete Umsetzung beruhen auf dem Höreindruck, nicht auf einer technischen Analyse der Audiodateien.*
+
+Sanfter Gesang und rhythmischer Vorwärtsdrang widersprechen sich hier nicht. Die Abschnitte gehen weich ineinander über; auch Steigerungen bleiben in die fließende Klangwelt eingebettet. Weibliche und männliche Stimmen ergänzen sich je nach Variante, ohne dass daraus eine andere Hauptfigur abgeleitet werden muss.
+
+### Track 1
+
+Sanftes Saitenzupfen und die Frauenstimme eröffnen das Intro. Ein junger Mann übernimmt den melodischen Vers mit einem vibrierenden, an arabisch geprägten Gesang erinnernden Stimmklang. Die Frau singt den harmonisch ruhigen Refrain; der zweite Vers gehört wieder dem Mann. In der Bridge singt die Frau und flüstert dann den Hinweis auf die Freigabe und den Aufbruch, bevor sie gesungen in den Refrain zurückkehrt. Die zentrale Meisterwerk-Zeile wird besonders zart, nahezu ohne Instrumentalbegleitung, gesungen. Auch das Outro singt die Frau. Der Song fließt ohne ausgeprägte Abschnittspausen in einem gleichmäßigen Tempo.
+
+### Track 2
+
+Eine junge Frauenstimme trägt den gesamten Hauptgesang; ein Frauenchor übernimmt die Einwürfe im Refrain. Die Trommel treibt den Song voran und setzt in der Bridge aus. Ein streicherartig wahrgenommener gehaltener Grundton trägt dort die Stimme. Lang gezogene „uh“-Vokalisen durchziehen das Outro.
+
+### Track 3
+
+Das Intro beginnt wortlos mit emotional gesungenen Vokalisen („ah“, „uh“, „oh“). Die Frauenstimme übernimmt Introtext, Verse und Refrain; ein Männerchor fügt den Hey-Ho-Chant weich ein. Die Meisterwerk-Zeile erhält am Refrainende einen leichten Echoeffekt. Der ruhige zweite Vers führt in eine etwas energischere Bridge und einen kräftigeren Schlussrefrain. Besonders die Jahres-Zeile wird melismatisch ausgedehnt, also mit vielen Tönen auf dem Silbenklang. Der vorgesehene Outrotext fehlt.
+
+### Track 4
+
+Eine Frau singt durchgehend in der sanften, fließenden Klangwelt; im Intro werden einzelne Worte umgestellt. Ein junger Mann singt das Hey-Ho mit klarer Stimme. Das Outro fehlt.
 
 ## Produktion & Making-of
 

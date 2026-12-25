@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Klaviergetriebener Deutschpop-Rock mit rauer, emotionaler Männerstimme, treibendem Bass und Schlagzeug sowie hymnischem Refrain. Melancholie und Optimismus greifen ineinander; der Erfolg darf sich ehrlich und persönlich anfühlen.
+Die Style-Tags beschreiben klaviergetriebenen Deutschpop-Rock mit treibendem Bass, Schlagzeug und hymnischem Refrain. Die realisierten Tracks vermitteln mit freundlichem, klarem Männergesang die Wärme eines deutschen Liebeslieds, einer Ballade oder eines angenehmen Schlagers.
 
 Die sitzende Katze mit geschlossenen Augen und der Smartcard am Herzen vermittelt stille Zufriedenheit. Klavier, Schlagzeug, Patina und warmes Abendlicht geben dem Erfolg einen vertrauten, handgemachten Rahmen.
 
 Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Der offene Blick des Sängers, die Faust und die Smartcard am Herzen verbinden das Kraftvolle mit der freundlichen, persönlichen Zuwendung des Gesangs. Das Klavier im Probenraum erhält dadurch noch mehr Bedeutung. Die Dynamik zwischen ruhigen Passagen, hochgezogenen Schlussnoten und energischem Refrain bietet mehrere Regieoptionen.
+
+[Höranalyse der einzelnen Tracks](../styles/deutschpop_rock.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 

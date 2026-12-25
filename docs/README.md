@@ -15,7 +15,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 | [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
 | [CATICONS Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Katzenisierte Piktogramme und Ohrenspezifikation |
 
-Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl. Persönliche Hörnotizen liegen für Retro Synth Wave, Arabian Trap, Cyber Tribal, Cinematic Pop und Symphonic Epic Pop vor; bei Deutschpop-Rock, Deutschpunk, Dreamy Electropop, Lazrpop, Neon-Synth-Wave und Desert Dream Pop können sie bei Gelegenheit ergänzt werden.
+Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl. Persönliche Hörnotizen liegen nun für alle elf realisierten Musikrichtungen vor. Die ausführlichen Track-Notizen der zuletzt gehörten sechs Musikrichtungen stehen auf den jeweiligen [Musikseiten](../styles/styles.md); die Backstage-Seiten greifen ihre Bedeutung für die musikalische und visuelle Regie auf.
 
 Die vollständige Dokumentationspflicht bleibt freiwillig.
 

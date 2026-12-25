@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Schwebende, romantische Balladenklänge mit Oud, Qanun-Arpeggien, sanften Streichern, tiefem Ambient-Bass und ätherischem, lang getragenem Gesang. Die Energie entfaltet sich in Sehnsucht und Ruhe statt im rhythmischen Vorwärtsdrang.
+Die Style-Tags beschreiben eine romantische, nahöstlich inspirierte Balladenwelt mit gezupften Saiten und schwebenden Klangfarben. In den realisierten Tracks verbindet sich ruhiger, sanfter Gesang mit einem stetig vorwärtstreibenden Beat.
 
 Die Sängerin hält die Smartcard mit beiden Pfoten vor der Brust. Halbmond und Palast auf der Karte, fließende violett-roséfarbene Stoffe, Laternen, Sitzkissen und die offene Wüstenlandschaft bilden eine stimmige Nachtwelt.
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Die ruhige Sängerin kann den stetigen Puls mit weichen Stoffbewegungen und ruhiger Präsenz verkörpern. Ein männlicher Duettpartner, ein Frauen- oder Männerchor sowie Momente fast unbegleiteter Stimme sind mögliche spätere Inszenierungsoptionen. Die sanfte Zuversicht der gewählten Hauptfigur bleibt erhalten.
+
+[Höranalyse der einzelnen Tracks](../styles/desert_dream_pop.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 

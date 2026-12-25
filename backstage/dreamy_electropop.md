@@ -6,13 +6,15 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Sanfter elektronischer Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop verbinden sich mit intimer, luftiger Frauenstimme und einem aufblühenden melodischen Refrain. Der Fokus liegt auf Geborgenheit statt maximaler Neonenergie.
+Die Style-Tags beschreiben einen weichen elektronischen Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop. Beim Hören wirkt die Musik ruhig, langsam und sanft, zugleich gleichmäßig treibend und beinahe einschläfernd – kuschelig wie der Wollpullover der kleinen Sängerin.
 
 Die ausgewählte weichere Woll- und Pastellwelt unterscheidet sich bewusst von den glitzernden Synth- und K-Pop-Besetzungen. Tasse, Globuslampe, Launchpad und Kopfhörer machen den vertrauten musikalischen Rückzugsort erkennbar.
 
 Die künstlerische Auswahl fiel auf Cover **2-1a**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-*Die musikalische Beschreibung basiert auf der Style-Regie; die konkreten Hörbeobachtungen können ergänzt werden.*
+Die weiche Wolle, die kompakte Silhouette und das leise Lächeln der Hauptfigur entsprechen der Geborgenheit im Klang. Zurückhaltende Lichtbewegungen, bewusst freigelassene Momente und eine sanft aufblühende Refrain-Geste wären passende Inszenierungsmöglichkeiten. Die große Schwester bleibt Zweitbesetzung, nicht eine aus dem Audio abgeleitete zweite Sängerin.
+
+[Höranalyse der einzelnen Tracks](../styles/dreamy_electropop.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 
