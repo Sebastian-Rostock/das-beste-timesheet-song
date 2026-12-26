@@ -42,7 +42,7 @@ Das Kostüm ist geliehen. Der Triumph bleibt persönlich.
 
 Eine tiefviolette Karte mit goldenem Kontaktchip und einer geometrischen Goldrosette. Das zentrale Arbeitsmittel aller musikalischen Welten erhält seine eigene genrespezifische Erscheinung. Ihr Design orientiert sich an der Smartcard in der Pfote des freigegebenen Characters.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Smartcard-Prompt](../prompts/props/arabian_trap-smartcard.md)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Smartcard-Prompt](../prompts/props/arabian_trap-smartcard-direction.txt)
 
 ### Darbuka – Musical Prop
 
@@ -50,7 +50,7 @@ Eine tiefviolette Karte mit goldenem Kontaktchip und einer geometrischen Goldros
 
 Die auf dem Cover sichtbare Bühnentrommel stellt eine Verbindung zwischen der Bildwelt und der hörbaren Percussion her. Ihr violetter Körper, goldene Verzierungen und das hell schimmernde Trommelfell greifen die Material- und Farbwelt des Kostüms auf. Die im Cover teilweise verdeckte Form wurde als eigenständige, Darbuka-inspirierte Requisite ausgestaltet.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Darbuka-Prompt](../prompts/props/arabian_trap-darbuka.md)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Darbuka-Prompt](../prompts/props/arabian_trap-darbuka-direction.txt)
 
 ### Laterne – Atmospheric Prop
 
@@ -58,7 +58,7 @@ Die auf dem Cover sichtbare Bühnentrommel stellt eine Verbindung zwischen der B
 
 Warm leuchtendes Gold, Sternornamente und eine violett akzentuierte Kuppel übersetzen die Kostümfarben in atmosphärisches Licht. Die Laterne verleiht der nächtlichen Bühne Wärme und Tiefe.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Laternen-Prompt](../prompts/props/arabian_trap-lantern.md)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Laternen-Prompt](../prompts/props/arabian_trap-lantern-direction.txt)
 
 Alle drei Objekte wurden einzeln als modular verwendbare Requisiten entwickelt. Welche davon auf der gemeinsamen SVG-Bühne eingesetzt werden, entscheidet die Inszenierung.
 
