@@ -53,7 +53,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Gemütliches Synth-Studio über einer pastellfarbenen Wolkenwelt. Warme, weiche Lichtführung, freie Bodenfläche; separat produzierte Tasse, Lampe und Launchpad nicht einbrennen.
+**Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
+
+Pastellfarbene Blumenterrasse über den Wolken. Der Weg rechts um die Blumen, weitere Blüten hinter der kleinen Mauer und benachbarte Arkaden auf ähnlicher Höhe vermitteln Zugang, Sicherheit und räumliche Tiefe für die kleine Sängerin.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -67,7 +71,7 @@ Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter u
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

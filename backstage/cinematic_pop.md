@@ -47,7 +47,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Offene, monumentale Konzertterrasse mit Bögen, Brücke und ferner Stadt im goldenen Licht. Freie Bühne; Orchester als mögliche spätere separate Ebene, keine eingebrannten Zahlen.
+**Künstlerisch ausgewählte Variante: 1-1 (26. Dezember 2026).**
+
+Freundliche, gold-elfenbeinfarbene Konzertterrasse mit seitlichen Treppen, Bögen, Brücke und ferner Stadt. Warmes Licht von links. Der Verzicht auf blaue Banner lässt den Sänger mit seinem Blau selbst feiern; die Bühne wirkt nah und als Bühnenszenerie vor Prospekt baubar.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -61,7 +65,7 @@ Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leich
 | Figur | Künstlerisch ausgewählt (1-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

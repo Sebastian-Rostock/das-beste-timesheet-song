@@ -51,6 +51,16 @@ Die kleine [Dreamy-Electropop-Sängerin](dreamy_electropop.md) (2-1) erhält ihr
 
 Nicht jede alternative Figur ist eine Zweitbesetzung: Die Zuordnung wird bewusst entschieden. Historische Darsteller, künftig auftretende Künstler und Angehörige dürfen ebenso zur Welt gehören.
 
+## Die Zeit vergeht auch hinter dem Vorhang
+
+Während wir unsere Zeit erfassen, vergeht auch in der kleinen Welt der Kätzchen die Zeit. Das Timesheet-Theater ist nicht nur eine Abfolge von Solisten vor wechselnden Kulissen. Die Truppe probt, baut auf, spielt, räumt um und bereitet die nächste Aufführung vor. Die Gegenstände haben ebenso eine Geschichte wie die Garderoben.
+
+Eine Laterne kann noch vom vorherigen Auftritt stehen; ein gerollter Teppich wartet auf seinen Einsatz; ein Verstärker wurde vielleicht zu früh aufgestellt. Die Kätzchen sind engagierte Amateure und dürfen kleine, sympathische Fehler machen. Solche Spuren sind bewusst gesetzte Regie und keine zufälligen Bildfehler. Ein Wiedererkennen desselben Gegenstands verbindet Aufführungen, ohne dass jede Verbindung erklärt oder tatsächlich animiert werden muss.
+
+Die Folge der Aufführungen bleibt offen. Genreübergreifende Nutzung bedeutet nicht, dass die Genres ihre individuelle Identität verlieren. Was einer bestimmten Szene dient, entscheidet die Regie. Instrumente, Alltagsgegenstände, Dekoration und Bühnentechnik können auf der Bühne oder backstage stehen, gebraucht oder umgeräumt werden. Der [Requisitenfundus](../prompts/props/PROP_MANUAL.md) bildet die Produktionsgrundlage. Eine echte Speicherung über Sitzungen hinweg ist damit noch nicht beschlossen.
+
+**Die Kätzchen dürfen Fehler machen – der Bildgenerator möglichst nicht.**
+
 ## Die Welt darf wachsen
 
 Foyer, Probenraum, Kostümfundus, Werkstätten, Archiv oder Kantine sind mögliche spätere Orte. Keine vollständige Figurenliste, keine Pflicht zur Produktion weiterer Assets. Auch Nebenfiguren brauchen keinen eigenen Song.

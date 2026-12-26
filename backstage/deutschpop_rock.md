@@ -51,7 +51,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Warmer Probenraum mit abgenutzten Oberflächen, hohen Fenstern und Abendlicht. Klavier und Schlagzeug nur in die Kulisse integrieren, wenn sie nicht separat platziert werden.
+**Künstlerisch ausgewählte Variante: 1-1a (26. Dezember 2026).**
+
+Warmer industrieller Altbau mit Ziegeln, verwittertem Putz, Holzdielen und großen Stadtfenstern. Das Sonnenlicht von links hinten entspricht der Beleuchtung des Sängers. Der Generator lieferte zusätzliche Varianten; 1-1a wurde ausgewählt.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -65,7 +69,7 @@ Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut le
 | Figur | Künstlerisch ausgewählt (1b-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (1-1a); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

@@ -6,6 +6,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 
 | Dokument | Inhalt |
 |---|---|
+| [Bühnenregie – Auswahl 26. Dezember](STAGE_SELECTION_20261226.md) | Künstlerische Hintergrundauswahl und Regieerkenntnisse |
 | [Technische Bestandsaufnahme](ASSET_INVENTORY.md) | Dateibestand, Medienprüfung und Audio-Messwerte |
 | [Entwicklungsjournal](DEVELOPMENT_JOURNAL.md) | Entstehungsgeschichte, Experimente und Erkenntnisse |
 | [Corporate Design Guidelines v7.8](CORPORATE_DESIGN_GUIDELINES.md) | Gemeinsame Projektidentität und medienübergreifende Gestaltung |

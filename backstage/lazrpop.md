@@ -51,9 +51,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Bunte Pop-Arena mit LED-Pixelmotiven und Magenta/Cyan. Die Hauptfigur und die digitale Auszeichnung sollen frei positionierbar bleiben.
+**Künstlerisch ausgewählte Variante: 1-1 (26. Dezember 2026).**
 
-Die Figur trägt bereits farbige Lichtakzente. Zusätzliche Konturbeleuchtung erst in der SVG-Komposition beurteilen und nicht pauschal verstärken.
+Konzertbühne mit LED-Equalizern, Lichttraversen und Magenta/Cyan. Die ruhige, schlüssigere Bodenfläche und nachvollziehbare Raumstruktur waren ausschlaggebend gegenüber Varianten mit widersprüchlicher Fugengeometrie.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -67,7 +69,7 @@ Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? a
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

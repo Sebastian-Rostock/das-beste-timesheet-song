@@ -6,6 +6,19 @@ Alle Pfade in Codeformat sind relativ zum Wurzelverzeichnis des öffentlichen Re
 
 Grundlagen: [Visueller Kanon](../VISUAL_CANON.md) · [Produktionsrichtlinien](../PRODUCTION_GUIDELINES.md) · [FAQA-Richtlinien](../FAQA_GUIDELINES.md).
 
+## 0. Requisitenregie – vor der Prompt-Produktion
+
+Pro Genre gemeinsam das freigegebene Cover, die Figur, das Bühnenbild, die Musikseite unter `styles/<genre-id>.md`, die Musikprompts unter `prompts/music/<genre-id>.md` (insbesondere Style-Tags), vorhandene Backstage-Regie und den gemeinsamen Fundus betrachten. Ein Cover ist eine Momentaufnahme, keine abschließende Inventarliste. Style-Tags sind Hinweise auf gewünschte Instrumentierung; tatsächliche klangliche Beobachtungen davon unterscheiden.
+
+Zwei Produktionsfälle:
+
+- **Rekonstruktion:** Ein bereits sichtbarer oder eindeutig spezifizierter Gegenstand wird designgetreu als Einzelobjekt ausgearbeitet.
+- **Erweiterung:** Ein neuer, zur Musik, Persönlichkeit oder Szene passender Gegenstand wird bewusst spezifiziert. Cover und Figur dienen hier als Referenz für Bildsprache, nicht als Nachweis, dass dieses Objekt schon existiert. Vor dem Rendern die konkrete Requisitenregie festlegen.
+
+Zu jedem ausgewählten Gegenstand genügen Name/Asset-ID, Funktion, Herkunft der Idee, Material/Farbe, gewünschter Gebrauchszustand und möglicher Einsatz. Die vorhandenen Regievorschläge sind Ausgangspunkte, keine Pflichtliste. Erst prüfen, ob ein vorhandenes Asset wiederverwendet werden kann.
+
+Vorbereitung, Aufführung, Umbau und Überbleibsel sind mögliche Zustände, keine Pflicht zu vier Renderings. Ein vertrauter Gegenstand darf in einer anderen Musikwelt wieder auftauchen. Wo sich die Silhouette tatsächlich ändert (z. B. gerollter gegenüber ausgebreitetem Teppich), kann ein zweites Masterasset sinnvoll sein. Verschiebung, Skalierung, Verdeckung, Bodenschatten und gegebenenfalls Licht werden bei der Montage gesteuert.
+
 ## 1. Text-Chat – Bildprompt entwickeln
 
 Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 fortfahren. Andernfalls in einem frischen Text-Chat die folgenden Eingabeparameter bereitstellen:
@@ -13,12 +26,12 @@ Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 
 - `prompts/VISUAL_CANON.md` — gemeinsame Bildsprache und übergreifende Anforderungen.
 - `styles/covers/retro_synth_wave.webp` — für die Referenznutzung freigegebenes Cover.
 - `assets/characters/retro_synth_wave.webp` — freigegebenes Ganzkörper-Asset, optional, sofern für das Objekt hilfreich.
-- Optional: `prompts/music/retro_synth_wave.md` — musikalische Style-Tags und gegebenenfalls ergänzende Regievorgaben als Chat-Text.
+- Bei der Auswahl neuer Gegenstände: `prompts/music/retro_synth_wave.md` und `styles/retro_synth_wave.md` — Style-Tags, Hörnotizen und ergänzende Regie als Chat-Text; Bühnenbild und bestehende Requisiten nur soweit erforderlich beifügen.
 - Bei mehreren Requisiten: gewünschtes Objekt ausdrücklich in der Chat-Nachricht benennen.
 
 Den Inhalt von [`prompts/render-queries/prop-generation.txt`](../render-queries/prop-generation.txt) als Chat-Nachricht senden. Optionale Regievorgaben bei Bedarf an den Auftrag anhängen. Keine allgemeine Vorlage überschreiben.
 
-Für Retro Synth Wave ist die Smartcard die Requisite. Form, Chip, Farben, Materialien und Motive aus den freigegebenen Referenzen ableiten. Keine Pfote, Halterung oder Umgebung mitrendern.
+Für den bestehenden Retro-Synth-Wave-Pilot ist die Smartcard die bisher ausgearbeitete Requisite. Form, Chip, Farben, Materialien und Motive aus den freigegebenen Referenzen ableiten. Für neu vereinbarte Requisiten gilt stattdessen deren ausdrücklich festgelegte Beschreibung. Keine Pfote, Halterung oder Umgebung mitrendern.
 
 Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/props/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
@@ -36,7 +49,7 @@ Den Inhalt von [`prompts/render-queries/props.txt`](../render-queries/props.txt)
 ## Auswahl, Prüfung und Ablage
 
 - Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
-- Vollständige Silhouette, Form, Material, Chip, Motiv und echte Transparenz prüfen. Eigene Lichtreflexe dürfen erhalten bleiben; keine fremden Marken oder zusätzlichen Schriftzüge.
+- Vollständige Silhouette, Form, Material, gegebenenfalls Chip/Motiv, funktionale Instrumentenbauweise und echte Transparenz prüfen. Kontaktpunkt, Perspektive und Maßstab in der späteren Komposition beurteilen. Eigene Lichtreflexe dürfen erhalten bleiben; keine fremden Marken oder zusätzlichen Schriftzüge.
 - Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset-Prüfprotokoll](../ASSET_REVIEW_TEMPLATE.md) verwenden.
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
 - Die optimierte, freigegebene WebP-Datei unter `assets/props/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.

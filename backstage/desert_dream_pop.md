@@ -51,7 +51,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Mondhelle Terrasse mit Bögen, sanften Dünen und ferner Stadt. Platz für stehende Hauptfigur und optionale sitzende Alternativbesetzung; Laternen und Kissen als freie Requisiten.
+**Künstlerisch ausgewählte Variante: 1-2 (26. Dezember 2026).**
+
+Warme, offene Terrasse mit rosafarbenen Blüten und weitem Wüstenprospekt. Das Licht fällt von links. Die schmale Stufe und der offene Rand lassen Raum für einen gedachten Zugang; keine nicht sichtbare Treppe als vorhanden behaupten.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -65,7 +69,7 @@ Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; A
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

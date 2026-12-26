@@ -331,6 +331,20 @@ räumliche Tiefe, die visuelle Präsenz der Figur und
 die Lesbarkeit der Typografie haben Vorrang vor der
 spektakulären Wirkung des isoliert betrachteten Bildes.
 
+## § 25 – Architektonische und lichttechnische Plausibilität
+
+Bühnenbilder sind auf eine zusammenhängende, ebene Spielfläche bzw. bewusst getrennte, erkennbare Spielebenen zu prüfen. Bodenfugen, Größenverläufe und Fluchtpunkte müssen zur Kameraperspektive passen; Säulen und Bögen dürfen nicht unbeabsichtigt ineinanderfallen oder ohne nachvollziehbare Unterstützung schweben. Treppen benötigen erkennbare Anschlüsse, Zugänge und Podeste eine glaubwürdige räumliche Funktion.
+
+Lichtquellen, Schatten, Reflexionen und Materialrauheit sind gemeinsam zu bewerten. Eine dargestellte Sonne und zusätzliche Scheinwerfer sind in einer Bühneninszenierung zulässig, wenn ihre Wirkung als unterschiedliche Lichtquellen verständlich ist. Fantastische Architektur im Prospekt darf bestehen; die nutzbare Spielfläche muss dennoch glaubwürdig wirken. Bei aus einem Cover übernommenen Fehlern hat die räumliche Plausibilität Vorrang vor der detailgetreuen Übernahme.
+
+## § 26 – Requisitenkontinuität im Theaterbetrieb
+
+Ein freigegebener Gegenstand muss auch nach dem Umstellen als derselbe Gegenstand erkennbar bleiben. Abweichende Gebrauchszustände werden bewusst spezifiziert. Unterschiedliche Standhöhen, Kontaktpunkte, Größen und Verdeckungen werden in der Zielkomposition geprüft. Ein vergessenes Requisit oder ein verfrüht bereitgestelltes Instrument kann ausdrücklich genehmigte Inszenierung sein.
+
+Eine versehentlich duplizierte Smartcard, eine schwebende Trommel oder eine physikalisch unmotivierte Reflexion ist dagegen kein Nachweis authentischen Amateurtheaters.
+
+Die Requisitenabteilung darf gelegentlich etwas vergessen. Die Qualitätssicherung nicht.
+
 ---
 
 *Geprüfte Qualität. Normgerechte Ohren. Erfolgreiche Monatsabschlüsse.*

@@ -561,6 +561,16 @@ Für die fiktive Bühne entstehen daraus Optionen für Lichtführung, Auftrittsg
 
 Das vollständige Projektarchiv ermöglicht die Prüfung aller vorhandenen Medien und der lokalen Dokumentationsverweise. Alle elf Hauptfiguren und ihre Produktionsprompts sind vorhanden, die 35 MP3-Dateien vollständig decodierbar; die eingebetteten ComfyUI-Metadaten sind lesbar. Die [Bestandsaufnahme](ASSET_INVENTORY.md) hält Dateiformate, Umfang, Messwerte und Prüfgrenzen fest. Künstlerische Entscheidungen und Freigaben bleiben davon getrennt.
 
+## Die Bühne lebt auch zwischen den Auftritten – 26. Dezember 2026
+
+Die künstlerische Auswahl aller elf Bühnenhintergründe ist abgeschlossen. Die [Bühnenregie](STAGE_SELECTION_20261226.md) hält Entscheidungen und Auswahlgründe fest. In den Vergleichsrunden wurden stimmige Bodenperspektive, begehbare Räume, Lichtquellen und nachvollziehbare Reflexionen wichtiger als bloße Monumentalität. Eine Bühnenkulisse darf eine fantastische Welt eröffnen und dabei als bespielbares Theater glaubwürdig bleiben. Die Bühne unterstützt den Künstler in seiner Aussage, ohne sie ihm abzunehmen.
+
+Die nächste Runde erweitert den gemeinsamen Fundus. Das Cover ist eine Momentaufnahme; die Musik, Style-Tags, Hörbeobachtungen, Persönlichkeit und Bühnenwelt können weitere Gegenstände nahelegen. Instrumente und übrige Requisiten dürfen Aufführungen miteinander verbinden. Ein Gegenstand wartet auf seinen Einsatz, wird benutzt, umgestellt oder vergessen. Nicht jede Erzählung benötigt Animation oder ein zusätzliches Bild.
+
+Unsere kleine Fantasie zur Zeiterfassung ist lebendig – zumindest soll sie im Auge des Betrachters so wirken. Während wir unsere Zeit erfassen, vergeht auch in der Welt der Kätzchen die Zeit. Die Amateurtruppe darf bei der Vorbereitung kleine Fehler machen. Die Requisiteure räumen auf, die nächste Aufführung kündigt sich an und der Betrachter kann Spuren früherer Auftritte wiedererkennen.
+
+Die Produktionsregeln für Rekonstruktion und neu vereinbarte Gegenstände sind im [Prop Manual](../prompts/props/PROP_MANUAL.md) dokumentiert. Die typografischen Expressionen entstehen parallel nach den bereits abgestimmten Vorgaben und Dateinamen. Es besteht weiterhin keine Verpflichtung, jede mögliche Idee zu rendern.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

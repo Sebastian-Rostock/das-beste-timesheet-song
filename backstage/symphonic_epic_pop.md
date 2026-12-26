@@ -48,7 +48,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Monumentaler Konzertpalast in Bordeaux, Antikgold und Elfenbein. Freie Hauptbühne; Katzenchor, Orchester und Dirigent später als eigenständige Besetzungen mit eigener Freigabe. Kein in den Hintergrund eingebrannter Chor.
+**Künstlerisch ausgewählte Variante: 2b-2 (26. Dezember 2026).**
+
+Feierlicher Konzertpalast in Elfenbein, Bordeaux und Gold mit großer Treppe und seitlicher Galerie als möglichem Chorplatz. Die rot-goldenen Banner bleiben im Schatten zurückhaltend. Warmer Bühnenstrahler von links und Sonnenuntergang im Prospekt rechts sind als getrennte Lichtquellen lesbar. Nicht jede Architektur ist perfekt; die Variante überzeugt als Theaterkulisse nach einer gezielten Korrekturrunde.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -62,7 +66,7 @@ Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruh
 | Figur | Künstlerisch ausgewählt (2-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (2b-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

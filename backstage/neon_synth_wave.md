@@ -51,9 +51,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Weite futuristische Stadt mit leuchtenden Architekturkurven und freier Bühne. Equalizer und Zahlensymbole später separat, falls nötig.
+**Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
 
-Die Figur trägt bereits farbige Lichtakzente. Zusätzliche Konturbeleuchtung erst in der SVG-Komposition beurteilen und nicht pauschal verstärken.
+Nächtliche Stadt mit geschwungenen Hochstraßen, integrierten Bäumen und leuchtender Bodenringlinie. Die Bepflanzung vermittelt eine bewohnte Welt statt einer reinen Konzertarena. Boden und Komposition im späteren SVG nochmals prüfen.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -67,7 +69,7 @@ Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? 
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

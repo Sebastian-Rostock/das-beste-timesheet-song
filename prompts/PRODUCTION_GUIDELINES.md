@@ -180,6 +180,8 @@ Jede Musikwelt wird als unabhängige, randfüllende rechteckige Umgebung mit aus
 
 Keine diagonalen Grenzen, benachbarten Genres oder verpflichtenden transparenten Randverläufe in den Hintergrundmaster einarbeiten. Das SVG steuert sichtbare Breite, Neigung und weiche Übergänge. Optionale Übergangsassets können später für konkrete künstlerische Zwecke entstehen. Siehe [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md).
 
+Die Kulisse soll als begehbare, räumlich nachvollziehbare Theaterwelt funktionieren. Tragende Elemente, Treppen, Zugänge, Ebenen und Fluchtpunkte müssen im Bildzusammenhang plausibel sein. Fantastische Fernwelten sind zulässig; szenische Illusionen dürfen die spielbare Bühne nicht unverständlich machen. Reflektionen und Schatten müssen zur Lichtsituation passen. Sichtbare natürliche Lichtquellen und zusätzliches Bühnenlicht sind unterscheidbar zu gestalten. Die Bühne unterstützt die Künstlerpersönlichkeit, statt mit ihr um die Aussage zu konkurrieren.
+
 ## 11. Requisitenassets
 
 Requisiten bewahren ihr freigegebenes Erscheinungsbild über alle zugehörigen Assets hinweg.
@@ -189,6 +191,14 @@ Form, Proportionen, Materialien, Farben und charakteristische Details bleiben ko
 Für modulare Nutzung vorgesehene Requisiten sind vollständig sichtbar und unabhängig komponierbar.
 
 Die Beleuchtung der Smartcard bleibt optisch überzeugend, ohne die Erkennbarkeit des Gegenstandes zu beeinträchtigen.
+
+### Requisitenauswahl und zeitliche Regie
+
+Die Requisitenregie erschließt sich aus Cover, Hauptfigur, Bühnenbild, Genre, musikalischen Style-Tags und dokumentierten Hörbeobachtungen sowie dem gemeinsamen Fundus. Die Tags beschreiben musikalische Absichten, keine garantierte Besetzung des tatsächlich erzeugten Audios. Auch ein nicht abgebildetes Instrument oder ein anderer zur Szene passender Gegenstand darf nach bewusster Designentscheidung entstehen. Ein vorhandenes, identifizierbares Objekt wird dagegen designgetreu rekonstruiert.
+
+Requisiten werden nicht nach einer festen Quote pro Genre produziert. Identische Gegenstände werden genreübergreifend aus dem Fundus wiederverwendet; alternative Zustände (z. B. Teppich gerollt/ausgerollt) erhalten bei Bedarf eigene Assets. Die vereinbarte Dateibenennung bleibt bestehen. Bildebene, Funktion, Größenmaßstab, Ausrichtung, Kontaktpunkt, Licht und mögliche Verdeckungen werden im vorgesehenen Szenenkontext geprüft.
+
+Aufbau, Aufführung, Umbau und Überbleibsel sind mögliche erzählerische Zustände. Ein bewusst liegen gelassener oder verfrüht aufgestellter Gegenstand ist zulässige Regie; anatomische, geometrische oder optische Fehler sind es nicht. Keine Pflicht zu Animation, Zufallslogik oder Speicherung. Details: [Prop Manual](props/PROP_MANUAL.md).
 
 ## 12. Typografie und SVG-Produktion
 

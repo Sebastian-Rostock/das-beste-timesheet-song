@@ -48,7 +48,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Japanisch inspirierte futuristische Torarchitektur mit Wasser, Stufen und kupfergoldenem Licht. Freie Standfläche für die Figur und Platz für Terminal und Trommel. Kirschblüten als optionale Animation.
+**Künstlerisch ausgewählte Variante: 1-2 (26. Dezember 2026).**
+
+Kupfergoldenes Licht von links oben, Kirschblüten, Wasserfälle und Architektur mit Bannern, deren Farbklang die Garderobe aufnimmt. Feierliche, ausgewogene Raumwirkung statt übergroßer Prozessionskulisse. Die Figur bringt bereits eigene Konturbeleuchtung mit.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -62,7 +66,7 @@ Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zur�
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

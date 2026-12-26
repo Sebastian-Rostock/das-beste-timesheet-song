@@ -32,10 +32,14 @@ In einem frischen Bild-Chat ausschließlich die für diesen Auftrag benötigten 
 
 Den Inhalt von [`prompts/render-queries/backgrounds.txt`](../render-queries/backgrounds.txt) als Chat-Nachricht senden. Die TXT-Datei ist der ausführbare Render-Auftrag; der genrespezifische Markdown-Prompt bleibt die Motivbeschreibung.
 
+### Ergänzende Regie bei geometrischen oder optischen Fehlern
+
+Bei Bedarf den [optionalen Korrekturzusatz](BACKGROUND_COHERENCE.md) an den genrespezifischen Prompt anhängen. Die Bildreferenz vermittelt Identität, nicht die Pflicht zur Übernahme ihrer Fehler. Die 2×2-Methode (zwei gezielte Promptvarianten mit je bis zu zwei unabhängigen Renderings) dient sowohl der Fehlerreduktion als auch dem Entdecken überraschender, geeigneter Raumlösungen. Ein überzeugendes Ergebnis darf unabhängig vom theoretischen Optimierungspotenzial ausgewählt werden.
+
 ## Auswahl, Prüfung und Ablage
 
 - Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
-- Freie Standfläche, Perspektive, Licht, Horizont und seitliche Reserven für die Expansion prüfen. Keine künstliche Alphakante, kein Rahmen.
+- Freie Standfläche, Perspektive, Licht, Horizont und seitliche Reserven für die Expansion prüfen. Zusätzlich Bodenfugen, tragende Architektur, begehbare Zugänge, mögliche Spielebenen und nachvollziehbare Reflexionen betrachten. Keine künstliche Alphakante, kein Rahmen.
 - Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset-Prüfprotokoll](../ASSET_REVIEW_TEMPLATE.md) verwenden.
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.
 - Die optimierte, freigegebene WebP-Datei unter `assets/backgrounds/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.

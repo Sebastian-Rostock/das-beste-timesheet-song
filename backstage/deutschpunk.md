@@ -51,7 +51,11 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
-Kleiner Punkclub mit warmem rot-amberfarbenem Bühnenlicht und sichtbarer Standfläche; Publikum gegebenenfalls später als eigene Ebene. Verstärker nicht doppelt abbilden.
+**Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
+
+Kleiner, rauer Club mit rotem Licht links und Amber rechts, abgenutztem Boden und erhöhtem hinterem Podest. Der kleine Punk kann vor dem Podest näher am Publikum stehen; Bandinstrumente können erhöht hinter ihm stehen. Zwei getrennte Spielebenen sind eine Option für die Montage.
+
+Die spätere technische Komposition und Freigabe bleiben getrennt.
 
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
@@ -65,7 +69,7 @@ Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
-| Hintergrund | Regie vorbereitet; Rendering und Komposition offen |
+| Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
 | SVG-Integration | Geplant |
 

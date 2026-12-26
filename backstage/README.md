@@ -39,6 +39,12 @@ Alle neuen Cover und Ganzkörperfiguren sind künstlerisch ausgewählt. Die Figu
 
 Dreamy Electropop besitzt zusätzlich eine große Schwester als Zweitbesetzung (2-2). Weitere Varianten können als Garderoben, historische oder künftige Besetzungen und eigenständige Erzählungen wiederkehren. Siehe [Theateruniversum](THEATER_UNIVERSE.md). Die Galerie verweist auf die kanonisch abgelegten Hauptfiguren.
 
+## Die elf Bühnenwelten
+
+Die künstlerische Auswahl der Bühnenbilder ist am 26. Dezember 2026 für alle elf Musikrichtungen abgeschlossen. Die [Auswahlnotizen](../docs/STAGE_SELECTION_20261226.md) dokumentieren die neun neuen Entscheidungen sowie die beiden bereits erarbeiteten Pilotbühnen. Requisiten und typografische Expressionen folgen; die technische Ensemble-Integration bleibt ein eigener Schritt.
+
+Die Requisiten stehen in einem gemeinsamen Fundus. Sie dürfen Spuren früherer Aufführungen oder Vorbereitungen auf spätere Auftritte vermitteln. Siehe [Theateruniversum](THEATER_UNIVERSE.md).
+
 ## Die Abteilung für normgerechte Katzenisierung
 
 Unsere Piktogramme entstehen nach den [CATICONS Design Guidelines v7.8](../caticons/DESIGN_GUIDELINES.md). Die Katzenisierung erfolgt mit größtmöglicher Ernsthaftigkeit.
