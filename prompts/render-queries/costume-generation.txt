@@ -8,4 +8,6 @@ Die Umgebung darf den warmen Backstage-Charakter unterstützen, soll jedoch nich
 
 Falls musikalische Style-Tags oder besondere Regievorgaben beigefügt sind, berücksichtige sie im Rahmen der Referenzhierarchie. Verwende keine nicht freigegebenen Bilder als Designreferenz. Ein gegebenenfalls bereitgestelltes Prompt-Beispiel eines anderen Genres dient nur als Strukturvorlage.
 
+Weitere im Kostümfundus dargestellte Aufbewahrungs- und Einrichtungsgegenstände dürfen dezent katzenisiert werden. Schmuckkästchen, Truhen, Regale und andere geeignete Gegenstände können konstruktiv integrierte Katzenohren oder andere zurückhaltende feline Gestaltungselemente besitzen. Funktionalität, Materialität und genrespezifische Ästhetik bleiben erhalten. Es besteht keine Verpflichtung, zusätzliche Gegenstände allein zum Zweck ihrer Katzenisierung einzuführen.
+
 Erstelle ausschließlich den eigenständigen englischsprachigen Bildprompt als Markdown-Dokument. Generiere noch kein Bild.
