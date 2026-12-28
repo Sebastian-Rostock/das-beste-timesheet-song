@@ -54,7 +54,7 @@ Drei Stimmen und ein Chor teilen sich die Zeilen im Intro. Der Hauptsänger ruft
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/symphonic_epic_pop.md)
 - <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/symphonic_epic_pop.md)
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/symphonic_epic_pop.json)
-- [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
+- <img src="../caticons/icons/archive.svg" width="20" height="20" alt=""> [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
 
 ## Hinter den Kulissen
 

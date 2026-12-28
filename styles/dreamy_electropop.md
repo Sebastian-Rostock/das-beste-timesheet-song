@@ -38,7 +38,7 @@ Der Grundcharakter ähnelt Track 1, jedoch ohne dessen wiederkehrendes „aha“
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/dreamy_electropop.md)
 - <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/dreamy_electropop.md)
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/dreamy_electropop.json)
-- [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
+- <img src="../caticons/icons/archive.svg" width="20" height="20" alt=""> [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
 
 ## Hinter den Kulissen
 

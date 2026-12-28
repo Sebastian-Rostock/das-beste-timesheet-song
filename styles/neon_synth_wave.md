@@ -42,7 +42,7 @@ Das weiche „Hey-Yeah, attention“ bildet eine Textvariation im Intro. Eine Fr
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/neon_synth_wave.md)
 - <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/neon_synth_wave.md)
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/neon_synth_wave.json)
-- [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
+- <img src="../caticons/icons/archive.svg" width="20" height="20" alt=""> [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
 
 ## Hinter den Kulissen
 

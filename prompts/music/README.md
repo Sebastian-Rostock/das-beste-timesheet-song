@@ -35,6 +35,6 @@ Für diese Stilseiten fehlten die zugehörigen Workflow-JSON-Dateien im letzten 
 
 ## Vorgeschichte
 
-[Historischer Prototyp](prototyp.md) – die fünf gesondert dokumentierten musikalischen Experimente des Erinnerungsgedichts.
+<img src="../../caticons/icons/archive.svg" width="20" height="20" alt=""> [Historischer Prototyp](prototyp.md) – die fünf gesondert dokumentierten musikalischen Experimente des Erinnerungsgedichts.
 
 [Zur Produktionsübersicht](../README.md) · [Zu den Musikrichtungen](../../styles/README.md)

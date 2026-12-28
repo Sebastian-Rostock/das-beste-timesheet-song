@@ -38,7 +38,7 @@ Das Intro steht im Sprechgesang. Ein Mann führt mit einfacher Melodie durch den
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/deutschpunk.md)
 - <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Bildprompt des neuen Covers](../prompts/covers/deutschpunk.md)
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [ComfyUI-Workflow](../workflows/deutschpunk.json)
-- [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
+- <img src="../caticons/icons/archive.svg" width="20" height="20" alt=""> [Historischer Cover-Prompt](../prompts/covers/historical/README.md)
 
 ## Hinter den Kulissen
 
