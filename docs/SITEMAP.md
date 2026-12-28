@@ -1,6 +1,6 @@
 # Sitemap – Räume des Timesheet-Theaters
 
-*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr. Planungsgrundlage, keine neue Navigation.*
+*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr. Planungsgrundlage, keine neue Navigation. Requisitenübersicht nach der Auswahlrunde vom selben Tag ergänzt.*
 
 ## Vorhandene Seiten und Bereiche
 
@@ -10,7 +10,7 @@
 | Musik | [Musikrichtungen](../styles/styles.md) | Elf realisierte Genre-Seiten mit 32 Tracks, acht Ideenraum-Seiten, [historischer Prototyp](../styles/prototyp.md) |
 | Preview | [Preview-Motive](../styles/preview.md) | Historische Panorama-Prompts, Bilder |
 | Songtext | [Formatierter Text](../lyrics/lyrics_format.md), [Interpretation](../lyrics/lyrics_meaning.md), [Prompt](../lyrics/lyrics_prompt.md) | Drei Ebenen desselben Textes |
-| Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie |
+| Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie; Requisitenübersicht mit sechs ausgewählten Musikwelt-Fundusgruppen |
 | Theateruniversum | [Werkstätten und Geschichten](../backstage/THEATER_UNIVERSE.md) | Fiktive Welt, Abteilungen und mögliche weitere Räume |
 | CATICONS | [Galerie](../caticons/README.md), [Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Piktogramme und Gestaltungsregeln |
 | Forschung & Entwicklung | [Dokumentationsübersicht](README.md) | Journal, Corporate Design, Bestandsaufnahme, Bühnenauswahl |

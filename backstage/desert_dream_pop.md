@@ -41,15 +41,53 @@ Fließendes elfenbeinfarbenes, goldbesticktes Gewand mit weitem Schnitt, rosé- 
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Halbmond und Palastsilhouette auf violett-roséfarbener Karte. |
-| `lantern` | Laterne | Atmosphärisch | Filigranes Metallgitter, warmes Licht, sanfter Kontrast. |
-| `cushions` | Sitzkissen | Atmosphärisch | Bestickte violett-roséfarbene Kissen, einzeln oder als zusammenhängendes Set. |
+Smartcard, Teppich und helle Sitzkissen knüpfen an die Cover- und Kostümwelt an. Oud und Qanun erweitern die musikalische Szene auf Grundlage der Style-Tags; die Hörnotizen machen daraus keine gesicherte Instrumentenbestimmung.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `desert_dream_pop-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/desert_dream_pop-smartcard-2-1.webp" width="340" alt="Smartcard – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Das schöne Licht auf den Dünen überzeugt gegenüber der ebenfalls hübschen, unverformten 1-2. Das Motiv der Karte verbindet die warme, träumerische Welt mit der persönlichen Mission.
+
+[Regievorgabe](../prompts/props/desert_dream_pop-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/desert_dream_pop-smartcard-2.md)
+
+### Teppich – Scenic Prop
+
+<img src="../assets/props/desert_dream_pop-rug-1-1.webp" width="340" alt="Teppich – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Gute Proportionen und Kontraste machen den ausgebreiteten Teppich zu einem glaubwürdigen Platz für die kleine Musikergruppe.
+
+[Regievorgabe](../prompts/props/desert_dream_pop-rug-direction.txt) · [Bildprompt 1](../prompts/props/desert_dream_pop-rug-1.md)
+
+### Qanun – Musical Prop
+
+<img src="../assets/props/desert_dream_pop-qanun-2-2.webp" width="340" alt="Qanun – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Die Perspektive und der Aufbau wirken im Vergleich am glaubwürdigsten. Eine abschließende instrumentenbauliche Prüfung wird damit nicht behauptet.
+
+[Regievorgabe](../prompts/props/desert_dream_pop-qanun-direction.txt) · [Bildprompt 2](../prompts/props/desert_dream_pop-qanun-2.md)
+
+### Oud – Musical Prop
+
+<img src="../assets/props/desert_dream_pop-oud-2-2.webp" width="340" alt="Oud – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Floraler Schmuck, feine Gebrauchsspuren und glaubwürdige Stimmwirbel machen das Instrument zum Charakterstück des Fundus.
+
+[Regievorgabe](../prompts/props/desert_dream_pop-oud-direction.txt) · [Bildprompt 2](../prompts/props/desert_dream_pop-oud-2.md)
+
+### Bodensitzkissen – Scenic Prop
+
+<img src="../assets/props/desert_dream_pop-floor_cushion-1-1.webp" width="260" alt="Bodensitzkissen – Auswahl 1-1"> <img src="../assets/props/desert_dream_pop-floor_cushion-1-2.webp" width="260" alt="Bodensitzkissen – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-1, 1-2.** Beide Kissen zeigen eine Sitzmulde und eine passende Perspektive – sie wirken bereits benutzt. Die sanfteren Farben ergänzen die dunkelvioletten Kissen aus Arabian Trap.
+
+[Regievorgabe](../prompts/props/desert_dream_pop-floor_cushion-direction.txt) · [Bildprompt 1](../prompts/props/desert_dream_pop-floor_cushion-1.md)
+
+Die vorhandene Arabian-Trap-Laterne und die dunkleren Sitzkissen sind wiederverwendbar. Auch die Rahmentrommel kann bei Bedarf ausgeliehen werden. Ein möglicher Abend auf der Terrasse: Die Musiker haben sich gerade erhoben, ihre Kissen tragen noch die Sitzmulden.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Karten in der Pfote werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -82,7 +120,7 @@ Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; A
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 6 Assets (5 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

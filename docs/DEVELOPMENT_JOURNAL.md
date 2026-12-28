@@ -587,6 +587,18 @@ Die individuellen Hörnotizen zu allen 32 regulären Tracks sind auf den Musikse
 
 Die Bühne braucht nur wenige Requisiten; im Fundus dürfen weitere Varianten und ihre Geschichten warten. Die Idee eines über den Auftritt hinaus geöffneten Theaters ist im [Theateruniversum](../backstage/THEATER_UNIVERSE.md) festgehalten.
 
+## Requisitenregie und der wachsende Fundus – 28. Dezember 2026
+
+Aus der gemeinsamen Betrachtung von Cover, Figur, Kostüm, Bühne, Style-Tags und Hörnotizen entstehen konkrete Direction-Dateien. Die sichtbaren Gegenstände werden rekonstruiert, andere bewusst ergänzt. Ein Style-Tag ist eine musikalische Produktionsvorgabe, kein sicherer Nachweis für ein Instrument im fertigen Track. Die Regievorgabe bleibt von den englischen Renderprompts getrennt.
+
+Die Requisitenexploration übernimmt die zwei unabhängigen Dimensionen aus der Kostümproduktion: zwei Bildprompts mit je zwei Renderings. Ein erster Render darf überzeugen, aber die zweite Umsetzung desselben Prompts bleibt Teil der kleinen Exploration; ein späterer Gewinner nach 1-1 zeigt unmittelbar den Nutzen des Vergleichs. Bei der Arabian-Trap-Rahmentrommel reichten zwei Ergebnisse der ersten Promptfamilie. Auch beim stark verdeckten Deutschpop-Rock-Schlagzeug erwies sich 2×2 als ausreichend. Eine größere Exploration ist bei Bedarf möglich, nicht verpflichtend. Die Produktion kann automatisiert werden, die künstlerische Auswahl bleibt ein bewusster Dialog.
+
+Die Auswahl berücksichtigt nicht nur Motivtreue, sondern auch plausible Mechanik, tatsächliche Materialwirkung, Nutzungsspuren, Perspektive und verschiedene Gebrauchszustände. So passen die offene Klavierklaviatur, die Sitzmulden in den Bodenkissen und ein abgenutzter E-Bass zu einer bewohnten Welt. Eine schöne Perspektive im Fundus muss nicht zwangsläufig für die SVG-Bühne geeignet sein.
+
+Nach Retro-Synth-Wave und Arabian Trap sind nun auch die Requisiten für Cyber-Tribal, Cinematic Pop, Desert Dream Pop und Deutschpop Rock ausgewählt. Die [Backstage-Galerien](../backstage/README.md) zeigen 38 ausgewählte Einzelassets über sechs Musikwelt-Fundusgruppen. Namen mit Prompt- und Renderingnummer bleiben nachvollziehbar; die unveränderten Originale sowie nicht verwendete Renderings und Promptvarianten bleiben im privaten Produktionsarchiv. Die verwendeten Regievorgaben und Bildprompts werden öffentlich verlinkt. Das WebP-Exportskript übernimmt die Konvertierung. Die künstlerische Auswahl ist keine vollständige technische oder instrumentenbauliche Abnahme.
+
+Die kleine Geschichte des Musikers, der vor dem Auftritt zur Kantine geht, entstand aus einer praktischen Frage der Platzierung einer Rahmentrommel. So können Gestaltung, praktische Montage und Erzählung einander ergänzen. Das Theater wird gemütlich, auch wenn gerade keine Katze im Rampenlicht steht.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

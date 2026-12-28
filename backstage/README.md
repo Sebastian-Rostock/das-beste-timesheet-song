@@ -30,6 +30,23 @@ Auch hinter den Kulissen leben viele Kätzchen: Kostümbildner, Maskenbildner, R
 
 Der Fundus wächst mit jeder neu aufbereiteten Musikwelt. Jedes Kätzchen übernimmt seine eigene Version derselben Mission.
 
+## Der Requisitenfundus
+
+Hier warten die Instrumente und übrigen Requisiten auf ihren nächsten Einsatz. Nicht jeder Gegenstand muss jemals auf der gemeinsamen SVG-Bühne stehen. Die einzelnen Garderoben führen zu den vollständigen Auswahlgalerien samt Regievorgaben und Produktionsprompts.
+
+| Aus dem Fundus | Musikwelt | Ausgewählte Assets |
+|:---:|:---|---:|
+| [<img src="../assets/props/retro_synth_wave.webp" width="130" alt="Retro-Synth-Wave – Requisite">](retro_synth_wave.md) | **[Retro-Synth-Wave](retro_synth_wave.md)** – Smartcard | 1 |
+| [<img src="../assets/props/arabian_trap-frame_drum-1-2.webp" width="130" alt="Arabian Trap – Requisite">](arabian_trap.md) | **[Arabian Trap](arabian_trap.md)** – Smartcard, Darbuka, Laterne, Bodenkissen und Rahmentrommel | 8 |
+| [<img src="../assets/props/cinematic_pop-french_horn-1-2.webp" width="130" alt="Cinematic Pop – Requisite">](cinematic_pop.md) | **[Cinematic Pop](cinematic_pop.md)** – Smartcard, Standarten, Pauke, Waldhorn, Violinen und Notenpulte | 9 |
+| [<img src="../assets/props/cyber_tribal-cherry_tree-2-2.webp" width="130" alt="Cyber-Tribal – Requisite">](cyber_tribal.md) | **[Cyber-Tribal](cyber_tribal.md)** – Smartcard, Kirschbäume, Taiko und Terminal | 5 |
+| [<img src="../assets/props/desert_dream_pop-oud-2-2.webp" width="130" alt="Desert Dream Pop – Requisite">](desert_dream_pop.md) | **[Desert Dream Pop](desert_dream_pop.md)** – Smartcard, Teppich, Qanun, Oud und Bodenkissen | 6 |
+| [<img src="../assets/props/deutschpop_rock-bass_guitar-1-2.webp" width="130" alt="Deutschpop-Rock – Requisite">](deutschpop_rock.md) | **[Deutschpop-Rock](deutschpop_rock.md)** – Smartcard, Klavier, Schlagzeug, E-Bässe, Verstärker und Flightcases | 9 |
+
+**38 künstlerisch ausgewählte Einzelassets in sechs Musikwelt-Fundusgruppen.** Fünf weitere Genres warten auf ihre Requisitenrunde. Die gezählten Varianten sind nicht gleichbedeutend mit 38 unterschiedlichen Objekttypen. Die SVG-Montage ist ein eigener Arbeitsschritt.
+
+[Requisitenhandbuch](../prompts/props/PROP_MANUAL.md) · [Theateruniversum](THEATER_UNIVERSE.md)
+
 ## Das Ensemble – die neun neuen Besetzungen
 
 Alle neuen Cover und Ganzkörperfiguren sind künstlerisch ausgewählt. Die Figuren stellen sich dem Publikum als Künstlerpersönlichkeiten vor; die Cover zeigen sie in ihren Rollen. Alle elf Hauptkostüme sind inzwischen abgelegt, ebenso die Bühnenbilder und beiden typografischen Expressionen pro Genre.

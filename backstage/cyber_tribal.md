@@ -39,16 +39,45 @@ Nachtblaues, japanisch inspiriertes Schichtgewand mit gold-rosafarbenen Kirschbl
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Dunkles Material, goldener Chip und Kirschblüte. |
-| `taiko` | Taiko-Trommel | Musikalisch | Große Trommel mit funktionalem Stand, separat platzierbar. |
-| `terminal` | Buchungsterminal | Szenisch | Zeremonielles technisches Podest mit warmem Licht; Karte nicht mitrendern. |
-| `cherry_tree` | Kirschbaum | Szenisch, optional | Blühender Baum, freigestellte Zweige/Blüten nur bei Bedarf als weitere Ebenen. |
+Die zeremonielle Welt erhält vier eigenständige Requisitentypen. Smartcard, Taiko und Terminal rekonstruieren die Coveridee; die blühenden Bäume erweitern die Bühne räumlich.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `cyber_tribal-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/cyber_tribal-smartcard-2-2.webp" width="340" alt="Smartcard – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Die Perspektive, das Licht und die Details der Kirschblüte stimmen. Dunkle Karte, goldener Chip und Blütenmotiv verbinden Technik und Ritual.
+
+[Regievorgabe](../prompts/props/cyber_tribal-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/cyber_tribal-smartcard-2.md)
+
+### Kirschbaum – Scenic Prop
+
+<img src="../assets/props/cyber_tribal-cherry_tree-1-2.webp" width="260" alt="Kirschbaum – Auswahl 1-2"> <img src="../assets/props/cyber_tribal-cherry_tree-2-2.webp" width="260" alt="Kirschbaum – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-2, 2-2.** Beide Bäume besitzen große, gut erkennbare Blüten und eine dekorative Wirkung. Als mobile Bühnenrequisiten lassen sie sich auch neben dem Auftritt oder im Fundus aufstellen.
+
+[Regievorgabe](../prompts/props/cyber_tribal-cherry_tree-direction.txt) · [Bildprompt 1](../prompts/props/cyber_tribal-cherry_tree-1.md) · [Bildprompt 2](../prompts/props/cyber_tribal-cherry_tree-2.md)
+
+### Taiko – Musical Prop
+
+<img src="../assets/props/cyber_tribal-taiko-2-2.webp" width="340" alt="Taiko – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Die ausgewählte Trommel bringt den Cyber-Aspekt mit, ohne ihren Charakter als traditionelles Instrument zu verlieren. 1-1 war eine attraktive kompakte Alternative, bleibt aber im privaten Archiv.
+
+[Regievorgabe](../prompts/props/cyber_tribal-taiko-direction.txt) · [Bildprompt 2](../prompts/props/cyber_tribal-taiko-2.md)
+
+### Buchungsterminal – Hero Prop
+
+<img src="../assets/props/cyber_tribal-terminal-2-2.webp" width="340" alt="Buchungsterminal – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Der Blumenschmuck verbindet das zeremonielle Terminal mit dem Kirschbaum und dem Kostüm. Die Scanfläche bleibt in der Montage für die Pfote bzw. die Smartcard frei.
+
+[Regievorgabe](../prompts/props/cyber_tribal-terminal-direction.txt) · [Bildprompt 2](../prompts/props/cyber_tribal-terminal-2.md)
+
+Die Bäume können am Bühnenrand stehen, das Terminal unter der präsentierenden Pfote. Es bleibt offen, welche Gegenstände tatsächlich in der SVG-Komposition erscheinen.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Karten in der Pfote werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -81,7 +110,7 @@ Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zur�
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 5 Assets (4 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

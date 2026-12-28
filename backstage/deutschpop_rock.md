@@ -41,15 +41,61 @@ Patinierte braune Jacke mit hochgeschobenen Ärmeln, lockeres beige-graues T-Shi
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Blaugrau, Chip sichtbar, schlicht; auch separat für den Fundus. |
-| `piano` | Aufrechtes Klavier | Musikalisch | Gebrauchtes Holz, Patina und glaubwürdige Tasten; großformatiges Szenenelement. |
-| `drum_kit` | Schlagzeug | Musikalisch, optional | Ein kleines Set oder eine einzelne Trommel als platzsparende Alternative. |
+Klavier, Schlagzeug, Smartcard und Flightcase stammen aus dem Cover bzw. seiner plausiblen Ergänzung. Der E-Bass und sein Verstärker erweitern die klaviergetriebene Rock-Welt auf Grundlage der Style-Tags, insbesondere der treibenden Basslinie.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `deutschpop_rock-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/deutschpop_rock-smartcard-2-1.webp" width="340" alt="Smartcard – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Das Licht macht die Kunststofftextur erkennbar, beinahe wie altes PVC. Gerade die zurückhaltende Gestaltung passt zum bodenständigen Künstler.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/deutschpop_rock-smartcard-2.md)
+
+### Aufrechtes Klavier – Musical Prop
+
+<img src="../assets/props/deutschpop_rock-piano-2-1.webp" width="340" alt="Aufrechtes Klavier – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Deckel und Pedale wirken mechanisch integer; die Klaviatur wirkt insgesamt überzeugend. Eine vollständige Zählung der Tasten war nicht Teil der Auswahl.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-piano-direction.txt) · [Bildprompt 2](../prompts/props/deutschpop_rock-piano-2.md)
+
+### Schlagzeug – Musical Prop
+
+<img src="../assets/props/deutschpop_rock-drum_kit-2-2.webp" width="340" alt="Schlagzeug – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Die Perspektive eignet sich besonders für die Bühnenmitte. Die verdeckten Teile des Cover-Instruments wurden plausibel ergänzt; die Montage und Detailmechanik bleiben separat zu prüfen.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-drum_kit-direction.txt) · [Bildprompt 2](../prompts/props/deutschpop_rock-drum_kit-2.md)
+
+### E-Bass – Musical Prop
+
+<img src="../assets/props/deutschpop_rock-bass_guitar-1-2.webp" width="260" alt="E-Bass – Auswahl 1-2"> <img src="../assets/props/deutschpop_rock-bass_guitar-2-1.webp" width="260" alt="E-Bass – Auswahl 2-1">
+
+**Künstlerische Auswahl: 1-2, 2-1.** 1-2 steht überzeugend; 2-1 zeigt dasselbe Modell abgelegt, mit erwartbaren Gebrauchsspuren hinter den Saiten. Zwei Gebrauchszustände verbinden Auftritt und Fundus.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-bass_guitar-direction.txt) · [Bildprompt 1](../prompts/props/deutschpop_rock-bass_guitar-1.md) · [Bildprompt 2](../prompts/props/deutschpop_rock-bass_guitar-2.md)
+
+### Bassverstärker – Musical Prop
+
+<img src="../assets/props/deutschpop_rock-bass_amp-1-1.webp" width="260" alt="Bassverstärker – Auswahl 1-1"> <img src="../assets/props/deutschpop_rock-bass_amp-2-1.webp" width="260" alt="Bassverstärker – Auswahl 2-1">
+
+**Künstlerische Auswahl: 1-1, 2-1.** Beide Gehäuse überzeugen durch Perspektive, Licht und Nutzungsspuren. Als transportable Probenraumgeräte sind sie auch für andere Rock-Welten geeignet.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-bass_amp-direction.txt) · [Bildprompt 1](../prompts/props/deutschpop_rock-bass_amp-1.md) · [Bildprompt 2](../prompts/props/deutschpop_rock-bass_amp-2.md)
+
+### Flightcase – Scenic Prop
+
+<img src="../assets/props/deutschpop_rock-flight_case-1-1.webp" width="260" alt="Flightcase – Auswahl 1-1"> <img src="../assets/props/deutschpop_rock-flight_case-2-2.webp" width="260" alt="Flightcase – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-1, 2-2.** Zwei Blickrichtungen; 2-2 ist höher und kompakter. Es dürfen zwei eigenständige Transportkisten sein. Die Kiste ist zugleich eine Sitzgelegenheit, wie auf dem Cover, und ein genreübergreifendes Fundusobjekt.
+
+[Regievorgabe](../prompts/props/deutschpop_rock-flight_case-direction.txt) · [Bildprompt 1](../prompts/props/deutschpop_rock-flight_case-1.md) · [Bildprompt 2](../prompts/props/deutschpop_rock-flight_case-2.md)
+
+Eine mögliche Szene nach der Probe: Der Bass ist abgestellt, das Schlagzeug schweigt. Der Sänger bleibt noch auf dem Flightcase sitzen, hält die Smartcard ans Herz und genießt im Abendlicht seinen persönlichen Triumph. Diese Lesart ist eine kleine Theatergeschichte, keine zusätzliche kanonische Besetzung.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Karten in der Pfote werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -82,7 +128,7 @@ Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut le
 | Cover | Künstlerisch ausgewählt (2-1) |
 | Figur | Künstlerisch ausgewählt (1b-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 9 Assets (6 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (1-1a); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

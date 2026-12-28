@@ -76,3 +76,19 @@ Die technische Prüfung ersetzt weder die persönliche Höranalyse noch FAQA-Fre
 ## Nachtrag – Archivstand 28. Dezember 2026, 02:00 Uhr
 
 Das neue Arbeitsarchiv enthält absichtlich keine Audiodateien. Alle elf Hauptkostüme, Figuren, Hintergründe und je zwei typografische Expressionen sind als WebP vorhanden; die zugehörigen genrespezifischen Bildprompts sind abgelegt. Im Requisitenfundus liegen sieben WebP-Dateien: eine Retro-Synth-Wave-Smartcard und sechs Arabian-Trap-Assets (vier Requisitentypen). Die bisherigen Audio-Messwerte oben bleiben historische Messwerte vom 25. Dezember; es wurde keine erneute Audioprüfung durchgeführt.
+
+## Fortschreibung der Requisitenauswahl – 28. Dezember 2026
+
+Das aktualisierte Arbeitsarchiv vom 28. Dezember 2026, 20:40 Uhr, enthält alle 38 ausgewählten WebP-Requisiten. Die folgenden Zahlen wurden direkt am bereitgestellten Archiv überprüft.
+
+| Musikwelt | Requisitentypen | Ausgewählte Einzelassets |
+|---|---:|---:|
+| Retro-Synth-Wave | 1 | 1 |
+| Arabian Trap | 5 | 8 |
+| Cyber-Tribal | 4 | 5 |
+| Cinematic Pop | 6 | 9 |
+| Desert Dream Pop | 5 | 6 |
+| Deutschpop-Rock | 6 | 9 |
+| **Summe** | **27** | **38** |
+
+Die Varianten sind auf den [Backstage-Seiten](../backstage/README.md) mit ihren Originalnummern oder den älteren kanonischen Dateinamen dokumentiert. Die neuen PNG-Renderings entstanden als freigestellte Assets; die WebP-Konvertierung und Ablage erfolgten laut Projektinhaber lokal. Alle 38 Requisiten-WebP-Dateien konnten vollständig mit Pillow decodiert werden. Sie besitzen einen Alphakanal mit tatsächlich transparenten Pixeln. Alle 38 Bilddateien sind in den Backstage-Genreseiten verlinkt; auch die zugehörigen ausgewählten Bildprompts und Regievorgaben sind im Archiv vorhanden. Die technische Prüfung ersetzt keine künstlerische Abnahme, Prüfung der Instrumentenmechanik oder Live-Prüfung der GitHub-Pages-Darstellung. Das Archiv enthält keine Audiodateien; die historischen Audiodaten bleiben unverändert.

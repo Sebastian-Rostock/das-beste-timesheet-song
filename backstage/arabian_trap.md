@@ -78,7 +78,17 @@ Drei ausgewählte Einzelkissen in tiefviolettem Samt mit Goldstickerei stehen zu
 
 - [Bildprompt 1](../prompts/props/arabian_trap-floor_cushion-1.md) · [Bildprompt 2](../prompts/props/arabian_trap-floor_cushion-2.md) · [Regievorgabe](../prompts/props/arabian_trap-floor_cushion-direction.txt)
 
-Alle vier Requisitentypen (sechs Einzelassets) wurden modular entwickelt. Welche davon auf der gemeinsamen SVG-Bühne eingesetzt werden, entscheidet die Inszenierung.
+### Rahmentrommel – Musical Prop
+
+<img src="../assets/props/arabian_trap-frame_drum-1-1.webp" width="260" alt="Rahmentrommel – Auswahl 1-1"> <img src="../assets/props/arabian_trap-frame_drum-1-2.webp" width="260" alt="Rahmentrommel – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-1 und 1-2.** Die kleine Rahmentrommel ergänzt die Darbuka. Style-Tags und zwei unterschiedlich hoch klingende Trommeln in Track 2 gaben den Anstoß; die konkrete Instrumentenart ist eine szenische Erweiterung. Beide Varianten genügen. 1-2 lässt sich halb über ein Kissen oder an eine Wand lehnen, 1-1 mit einem Kissen dahinter abstützen.
+
+[Regievorgabe](../prompts/props/arabian_trap-frame_drum-direction.txt) · [Bildprompt 1](../prompts/props/arabian_trap-frame_drum-1.md)
+
+*Eine kleine Theatergeschichte:* Ein Musiker saß auf dem Kissen, legte seine Trommel ab und ging in die Kantine. Unser junger Künstler konnte nicht warten und begann bereits zu performen, bevor das Bühnenbild vollständig eingerichtet war.
+
+Alle fünf Requisitentypen (acht Einzelassets) wurden modular entwickelt. Welche davon auf der gemeinsamen SVG-Bühne eingesetzt werden, entscheidet die Inszenierung.
 
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [Prop Manual](../prompts/props/PROP_MANUAL.md)
 
@@ -127,7 +137,7 @@ Für die interaktive Montage ist die Übernahme der in Retro-Synth-Wave erprobte
 
 ## Produktionsstand
 
-Cover, Figur, Kostüm, sechs Requisitenassets (vier Typen), Hintergrund und beide Expressionen wurden künstlerisch ausgewählt. Die zugehörigen Bildprompts dokumentieren die Produktionsgrundlage. Die statische Komposition wurde erprobt; die interaktive Ensemble-Integration und abschließende technische Asset-Prüfungen bleiben davon getrennt.
+Cover, Figur, Kostüm, acht Requisitenassets (fünf Typen), Hintergrund und beide Expressionen wurden künstlerisch ausgewählt. Die zugehörigen Bildprompts dokumentieren die Produktionsgrundlage. Die statische Komposition wurde erprobt; die interaktive Ensemble-Integration und abschließende technische Asset-Prüfungen bleiben davon getrennt.
 
 ---
 

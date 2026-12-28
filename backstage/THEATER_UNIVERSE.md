@@ -61,6 +61,14 @@ Die Folge der Aufführungen bleibt offen. Genreübergreifende Nutzung bedeutet n
 
 **Die Kätzchen dürfen Fehler machen – der Bildgenerator möglichst nicht.**
 
+## Dinge, die Geschichten erzählen
+
+Der Fundus wächst nicht allein aufgrund der Bühnenanforderungen. Eine kleine Rahmentrommel kann auf einem Kissen abgelegt oder an eine Wand gelehnt sein, ein Notenpult trägt die Spuren einer Probe, und ein Bodenkissen zeigt noch eine Sitzmulde. Die beiden ausgewählten Bilder des Deutschpop-Rock-Basses zeigen dasselbe Modell in zwei Gebrauchszuständen. Solche Kontinuität macht die Welt glaubwürdig, auch wenn zwischen den Ansichten nicht animiert wird.
+
+Eine mögliche Geschichte aus Arabian Trap ist die kurze Kantinenpause des Musikers, dessen Rahmentrommel noch neben dem Kissen liegt. Der junge Künstler beginnt bereits mit seinem Auftritt, obwohl die Requisiteure noch nicht fertig sind. Im Probenraum von Deutschpop Rock könnte ein Sänger nach der Probe auf einem Flightcase sitzen und bei Sonnenuntergang seinen persönlichen Triumph genießen. Das sind kleine fiktive Szenen, keine Festlegungen über die Entstehung der Musik oder der Bilder.
+
+Ein Flightcase, Notenpult, Verstärker oder eine Laterne dürfen mehrfach und genreübergreifend eingesetzt werden, wenn Maßstab, Licht und Ort passen. Ob eine freigestellte Perspektive zur Bühnenmontage taugt, wird erst dort entschieden. Selbst wenn sie nicht passt, kann ein schönes Asset authentisch im Fundus sein.
+
 ## Aufführungen statt bloßer Varianten
 
 Die 32 regulären Tracks sind unterschiedliche musikalische Ausprägungen desselben Stücks. Die [Höranalysen](../styles/styles.md) dokumentieren, was beim Hören auffällt. Mit der Katzenbrille können daraus fiktive Auftrittsgeschichten entstehen: Eine junge Retro-Synth-Wave-Sängerin trägt trotz Lampenfieber ihre Bridge nahezu allein; in Cinematic Pop hilft eine Duettpartnerin beim großen Finale; in Symphonic Epic Pop könnte einem Tonmeister am Schluss das Chorband entgleiten. Das sind erzählerische Möglichkeiten, keine Behauptungen über die Entstehung der KI-Aufnahmen oder verbindliche neue Besetzungen.
@@ -71,7 +79,7 @@ Auch der Zeitpunkt, zu dem eine Requisite erscheint, erzählt etwas: Sie kann sc
 
 Eine persönliche Inspiration stammt vom Waldtheater: Nach der Vorstellung blieb das Gelände geöffnet. Grill, Lagerfeuer, Begegnungen mit den Schauspielern in Kostümen und die Idee eines kleinen kostenlosen Bastelstands im Eingangsbereich machten den Besuch zu mehr als dem eigentlichen Stück. Kinder konnten sich selbst an theaterinspirierten Requisiten versuchen.
 
-Auch das digitale Theater kann einen solchen offenen Charakter bekommen: Fundus, Werkstätten und Begegnungen sind eigenständige Erlebnisse. Ein späterer Bastelbereich ist eine Möglichkeit, keine bereits umgesetzte Funktion. Ebenso bleibt der Kirschbaum eine offene Requisitenidee für Cyber-Tribal.
+Auch das digitale Theater kann einen solchen offenen Charakter bekommen: Fundus, Werkstätten und Begegnungen sind eigenständige Erlebnisse. Ein späterer Bastelbereich ist eine Möglichkeit, keine bereits umgesetzte Funktion. Die beiden ausgewählten Cyber-Tribal-Kirschbäume zeigen bereits, wie eine Requisite zugleich Bühnenobjekt und Dekoration sein kann.
 
 ## Die Welt darf wachsen
 

@@ -54,7 +54,7 @@ Alle elf Bühnenbilder sind laut Projektinhaber künstlerisch ausgewählt; die [
 
 1. Vorhandene Requisiten und Regievorschläge prüfen; Wiederverwendung oder gezielte Neuproduktion entscheiden.
 2. Pro ausgewähltem Gegenstand die Regievorgabe als `...-direction.txt` vorbereiten, ihren Inhalt an die Generator-Chatnachricht anhängen und den erzeugten englischsprachigen Bildprompt als `<genre-id>-<asset-id>.md` nach [Prop Manual](props/PROP_MANUAL.md) ablegen. Die Backstage-Seite entsprechend fortschreiben.
-3. Die abgelegten typografischen Expressionen und ausgewählten Kostüme bei Bedarf in der Montage prüfen. Die 2×2-Kostümexploration ist im [Costume Manual](costumes/COSTUME_MANUAL.md) beschrieben.
+3. Requisiten in der Regel mit zwei Promptfamilien und zwei unabhängigen Renderings pro Prompt erkunden. Die nummerierten Originale und Auswahlbegründungen bleiben nachvollziehbar; der [Requisitenfundus](../backstage/README.md) zeigt die ausgewählten Varianten. Die abgelegten typografischen Expressionen und Kostüme bei Bedarf in der Montage prüfen. Die 2×2-Kostümexploration ist im [Costume Manual](costumes/COSTUME_MANUAL.md) beschrieben.
 4. Künstlerische Auswahl, Referenzfreigabe, technische Prüfung und Publikation weiterhin getrennt behandeln.
 
 Alternative Garderoben, Zweitbesetzungen und große Bühnenobjekte bleiben Möglichkeiten, keine Renderquote. Die vorhandene technische SVG-Architektur bleibt unverändert. [Historische Cover-Prompts](covers/historical/README.md) bleiben getrennt von den aktiven Produktionsreferenzen erhalten.

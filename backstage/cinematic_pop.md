@@ -39,15 +39,61 @@ Elfenbeinfarbener, goldbestickter Festmantel über königsblauer Weste mit Goldk
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Goldene Karte mit radialer Gravur und Chip. |
-| `standard` | Lorbeerstandarte | Szenisch | Königsblauer Stoff mit goldener Ornamentik; optional als separate Ebene. |
-| `timpani` | Orchesterpauke | Musikalisch | Kupfergoldene Pauke mit hellem Fell, standfest und ohne Musiker. |
+Neben den sichtbaren Requisiten des Covers erweitern Waldhorn, Violine und Notenpult die Orchesterwelt. Die Style-Tags und Hörbeobachtungen sind Anregungen für die Inszenierung, keine Identifizierung aller tatsächlich hörbaren Instrumente.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `cinematic_pop-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/cinematic_pop-smartcard-1-2.webp" width="340" alt="Smartcard – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-2.** Die radiale Goldgestaltung erzeugt eine optische Täuschung an den Chipkontakten. 1-2 wirkt flacher und die vielen Kontaktflächen moderner; 2-1 bleibt eine attraktive private Alternative.
+
+[Regievorgabe](../prompts/props/cinematic_pop-smartcard-direction.txt) · [Bildprompt 1](../prompts/props/cinematic_pop-smartcard-1.md)
+
+### Lorbeerstandarte – Scenic Prop
+
+<img src="../assets/props/cinematic_pop-standard-1-2.webp" width="260" alt="Lorbeerstandarte – Auswahl 1-2"> <img src="../assets/props/cinematic_pop-standard-2-2.webp" width="260" alt="Lorbeerstandarte – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-2, 2-2.** Beide Standarten überzeugen; 2-2 zeigt eine andere Lage und eine besonders schön geschmückte Stange. Die alternative Ausrichtung erweitert die Möglichkeiten für die Bühne.
+
+[Regievorgabe](../prompts/props/cinematic_pop-standard-direction.txt) · [Bildprompt 1](../prompts/props/cinematic_pop-standard-1.md) · [Bildprompt 2](../prompts/props/cinematic_pop-standard-2.md)
+
+### Orchesterpauke – Musical Prop
+
+<img src="../assets/props/cinematic_pop-timpani-2-2.webp" width="340" alt="Orchesterpauke – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Diese Variante kommt einer plausiblen Orchesterpauke am nächsten. Die Mechanik bleibt ein Prüfpunkt. Die schwere Metallanmutung ist eine Bühnenillusion – hoffentlich müssen die Kätzchen kein Gusseisen schleppen.
+
+[Regievorgabe](../prompts/props/cinematic_pop-timpani-direction.txt) · [Bildprompt 2](../prompts/props/cinematic_pop-timpani-2.md)
+
+### Waldhorn – Musical Prop
+
+<img src="../assets/props/cinematic_pop-french_horn-1-2.webp" width="340" alt="Waldhorn – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-2.** Perspektive, Rohrform und Rohrdicke sind am überzeugendsten. Die Auswahl ist eine visuelle, keine vollständige instrumentenbauliche Prüfung.
+
+[Regievorgabe](../prompts/props/cinematic_pop-french_horn-direction.txt) · [Bildprompt 1](../prompts/props/cinematic_pop-french_horn-1.md)
+
+### Violine – Musical Prop
+
+<img src="../assets/props/cinematic_pop-violin-1-1.webp" width="260" alt="Violine – Auswahl 1-1"> <img src="../assets/props/cinematic_pop-violin-2-1.webp" width="260" alt="Violine – Auswahl 2-1">
+
+**Künstlerische Auswahl: 1-1, 2-1.** Alle Saiten und ihre Farbkodierung sind erkennbar. Zwei Perspektiven desselben Instrumententyps ermöglichen eine unterschiedliche Verwendung im Fundus und bei der Inszenierung.
+
+[Regievorgabe](../prompts/props/cinematic_pop-violin-direction.txt) · [Bildprompt 1](../prompts/props/cinematic_pop-violin-1.md) · [Bildprompt 2](../prompts/props/cinematic_pop-violin-2.md)
+
+### Notenpult – Scenic Prop
+
+<img src="../assets/props/cinematic_pop-music_stand-1-2.webp" width="260" alt="Notenpult – Auswahl 1-2"> <img src="../assets/props/cinematic_pop-music_stand-2-2.webp" width="260" alt="Notenpult – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-2, 2-2.** Gebrauchsspuren lassen eine Geschichte erkennen. Beide Pulte können auch bei anderen Orchesterwelten, etwa Symphonic Epic Pop, eingesetzt werden.
+
+[Regievorgabe](../prompts/props/cinematic_pop-music_stand-direction.txt) · [Bildprompt 1](../prompts/props/cinematic_pop-music_stand-1.md) · [Bildprompt 2](../prompts/props/cinematic_pop-music_stand-2.md)
+
+Das Notenpult kann auf eine gerade unterbrochene Probe hinweisen; das große Orchester muss nicht vollständig in der SVG-Bühne stehen. Auch ein allein im Fundus ausgestelltes Instrument erweitert die Welt.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Karten in der Pfote werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -80,7 +126,7 @@ Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leich
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (2-1a); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 9 Assets (6 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
