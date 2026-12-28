@@ -49,7 +49,7 @@ Arabian Trap war die zweite veröffentlichte musikalische Version. Nach Retro-Sy
 
 ## Hinter den Kulissen
 
-[<img src="../assets/costumes/arabian_trap.webp" width="260" alt="Das violett-goldene Arabian-Trap-Kostüm im Fundus">](../backstage/arabian_trap.md)
+<img src="../assets/costumes/arabian_trap.webp" width="260" alt="Das violett-goldene Arabian-Trap-Kostüm im Fundus">
 
 Wie wird aus einer Smartcard eine goldene Trophäe? Was hat die Trommel mit der Musik zu tun? Und welches Schuhwerk verleiht einem Kätzchen die erforderliche Standfestigkeit im Beat?
 

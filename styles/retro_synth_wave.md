@@ -61,7 +61,7 @@ Retro Synth Wave war die erste veröffentlichte musikalische Version. Bei der sp
 
 ## Hinter den Kulissen
 
-[<img src="../assets/costumes/retro_synth_wave.webp" width="260" alt="Das Retro-Synth-Wave-Kostüm im Fundus">](../backstage/retro_synth_wave.md)
+<img src="../assets/costumes/retro_synth_wave.webp" width="260" alt="Das Retro-Synth-Wave-Kostüm im Fundus">
 
 Was trägt die Darstellerin? Wie sieht ihre Smartcard aus? Wo wartet die Kulisse auf den nächsten Auftritt?
 
