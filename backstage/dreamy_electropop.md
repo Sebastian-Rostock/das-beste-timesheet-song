@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **2-1a**. Das ausgewählte Cover besti
 
 Die weiche Wolle, die kompakte Silhouette und das leise Lächeln der Hauptfigur entsprechen der Geborgenheit im Klang. Zurückhaltende Lichtbewegungen, bewusst freigelassene Momente und eine sanft aufblühende Refrain-Geste wären passende Inszenierungsmöglichkeiten. Die große Schwester bleibt Zweitbesetzung, nicht eine aus dem Audio abgeleitete zweite Sängerin.
 
-[Höranalyse der einzelnen Tracks](../styles/dreamy_electropop.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/dreamy_electropop.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

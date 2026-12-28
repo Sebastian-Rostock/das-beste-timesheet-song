@@ -12,7 +12,7 @@ Die Hauptfigur zeigt stille, stolze Zufriedenheit. Der bordeauxrote Umhang, elfe
 
 Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-[Höranalyse der einzelnen Tracks](../styles/symphonic_epic_pop.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/symphonic_epic_pop.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

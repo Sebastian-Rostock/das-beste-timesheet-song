@@ -2,11 +2,17 @@
 
 *Goldene Ornamente, tiefe Bässe und dieselbe persönliche Mission.*
 
-<img src="../assets/characters/arabian_trap.webp" width="340" alt="Das Arabian-Trap-Kätzchen mit Kapuze, violett-goldenem Kostüm, erhobener Smartcard und einladender Pfote">
+[![Ausgewähltes Cover – Arabian Trap](../styles/covers/arabian_trap.webp)](../styles/arabian_trap.md)
+
+## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Der Darsteller
 
 Die zweite veröffentlichte musikalische Dimension verbindet arabisch geprägte Melodien und hypnotische Percussion mit der Energie moderner Trap- und Pop-Musik. Für den nächsten Auftritt steht ein anderes Kätzchen auf der Bühne. Die Mission bleibt dieselbe: buchen, freigeben, sichern.
 
-## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Der Darsteller
+[Höranalyse der einzelnen Tracks](../styles/arabian_trap.md#trackanalyse)
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/arabian_trap.webp" width="340" alt="Das Arabian-Trap-Kätzchen mit Kapuze, violett-goldenem Kostüm, erhobener Smartcard und einladender Pfote">
 
 Weiches graubraunes Tabby-Fell, lebendige braune Augen, ein freudiges Lächeln und eine weit ausladende Pfotengeste. Die erhobene violett-goldene Smartcard wird zur Trophäe. Der breite Stand bringt Selbstbewusstsein und rhythmische Energie zum Ausdruck.
 
@@ -18,8 +24,6 @@ Die Figur besitzt einen transparenten Hintergrund und kann unabhängig von der K
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [Character Manual](../prompts/characters/CHARACTER_MANUAL.md)
 
 ---
-
-[Höranalyse der einzelnen Tracks](../styles/arabian_trap.md#höranalyse-der-realisierten-tracks)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung – Der Fundus
 

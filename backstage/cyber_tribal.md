@@ -12,7 +12,7 @@ Die Sängerin lächelt mit geschlossenen Augen, während sie die Smartcard an ei
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-[Höranalyse der einzelnen Tracks](../styles/cyber_tribal.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/cyber_tribal.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

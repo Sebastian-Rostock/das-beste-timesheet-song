@@ -2,11 +2,17 @@
 
 *Neonlicht, schimmernde Stoffe und eine persönliche Mission.*
 
-<img src="../assets/characters/retro_synth_wave.webp" width="340" alt="Die Retro-Synth-Wave-Darstellerin mit hochgebundenem Haar, schillernder Jacke, Kopfhörern und erhobener Smartcard">
+[![Ausgewähltes Cover – Retro-Synth-Wave](../styles/covers/retro_synth_wave.webp)](../styles/retro_synth_wave.md)
+
+## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Die Darstellerin
 
 Die erste veröffentlichte musikalische Dimension ist auch die erste, für die das vollständige modulare Bühnen- und Kostümkonzept entwickelt wurde. Das Kätzchen tritt mit der überschwänglichen Energie einer Synth-Pop-Hymne auf: gewöhnliche Zeiterfassung, außergewöhnliche Entschlossenheit.
 
-## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Die Darstellerin
+[Höranalyse der einzelnen Tracks](../styles/retro_synth_wave.md#trackanalyse)
+
+### Die Figur im Ensemble
+
+<img src="../assets/characters/retro_synth_wave.webp" width="340" alt="Die Retro-Synth-Wave-Darstellerin mit hochgebundenem Haar, schillernder Jacke, Kopfhörern und erhobener Smartcard">
 
 Weiches graubraunes Tabby-Fell, olivgrüne Augen, eine voluminöse Achtzigerjahre-Frisur und ein pinkes Haarband. Die erhobene Smartcard wird zur Trophäe, das freudige Lächeln zum Ausdruck des persönlichen Triumphs.
 
@@ -16,8 +22,6 @@ Die Ganzkörperfigur wurde aus dem neuen Cover-Master entwickelt. Sie besitzt ei
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [Character Manual](../prompts/characters/CHARACTER_MANUAL.md)
 
 ---
-
-[Höranalyse der einzelnen Tracks](../styles/retro_synth_wave.md#höranalyse-der-realisierten-tracks)
 
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung – Der Fundus
 

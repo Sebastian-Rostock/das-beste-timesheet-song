@@ -12,7 +12,7 @@ Offene Arme, fröhliche Mimik, festliche elfenbeinfarbene Stoffe, königsblauer 
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
 
-[Höranalyse der einzelnen Tracks](../styles/cinematic_pop.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/cinematic_pop.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

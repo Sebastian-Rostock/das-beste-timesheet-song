@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestim
 
 Die lässige, offene Präsentationspose passt zur angenehm unaufhaltsamen Energie. Männliche Chant- und Sprechgesangspartien bieten Möglichkeiten für einen musikalischen Partner. Der gleitende Übergang der männlichen in die weibliche Stimmfarbe in Track 1 wirkt wie ein „perfektes Duett“ in einer einzigen Gesangslinie. Gemeinsam mit den hohen Tönen und dem hastigen Abschieds-Outro bietet er Ansätze zur Regie, ohne dass daraus verbindliche Animationen folgen.
 
-[Höranalyse der einzelnen Tracks](../styles/neon_synth_wave.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/neon_synth_wave.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

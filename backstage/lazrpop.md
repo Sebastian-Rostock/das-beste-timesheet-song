@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestim
 
 Die kecke Hauptfigur spiegelt den Wechsel aus Sprechgesang, melodiöser Energie und spielerischer Selbstsicherheit. Die fallende Tonbewegung bei Let’s Go! und Again? in Track 2 liefert besonders interessante Regie für unterschiedliche typografische Gesten – ohne eine bestimmte Animation bereits festzulegen.
 
-[Höranalyse der einzelnen Tracks](../styles/lazrpop.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/lazrpop.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

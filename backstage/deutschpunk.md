@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestim
 
 Die lebhafte Pose, der Mikrofon-Gestus und der breite Stand passen zur musikalischen Direktheit. Besonders der unvermittelte Einsatz des unbegleiteten Refrains lässt sich als möglicher Moment der Ensemble-Regie verstehen: Stimmen treten in den Vordergrund, bevor die volle Energie zurückkehrt.
 
-[Höranalyse der einzelnen Tracks](../styles/deutschpunk.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/deutschpunk.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

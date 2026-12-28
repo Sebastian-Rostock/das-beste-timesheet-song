@@ -21,7 +21,7 @@ Die beiden veröffentlichten Varianten teilen dieselbe musikalische Identität u
 
 Kleine Abweichungen zwischen gesungenem und vorgesehenem Text können in den generierten Varianten vorkommen.
 
-## Höranalyse der realisierten Tracks
+## Trackanalyse
 
 Die [Style-Tags](../prompts/music/arabian_trap.md) dokumentieren die musikalische Vorgabe. Die folgenden persönlichen Hörbeobachtungen beschreiben die realisierten Versionen; kursiv gekennzeichnete Theaterdeutungen sind fiktive Lesarten.
 

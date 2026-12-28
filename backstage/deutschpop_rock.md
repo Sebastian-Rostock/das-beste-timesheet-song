@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **2-1**. Das ausgewählte Cover bestim
 
 Der offene Blick des Sängers, die Faust und die Smartcard am Herzen verbinden das Kraftvolle mit der freundlichen, persönlichen Zuwendung des Gesangs. Das Klavier im Probenraum erhält dadurch noch mehr Bedeutung. Die Dynamik zwischen ruhigen Passagen, hochgezogenen Schlussnoten und energischem Refrain bietet mehrere Regieoptionen.
 
-[Höranalyse der einzelnen Tracks](../styles/deutschpop_rock.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/deutschpop_rock.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

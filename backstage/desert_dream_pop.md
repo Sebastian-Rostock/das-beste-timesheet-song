@@ -14,7 +14,7 @@ Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestim
 
 Die ruhige Sängerin kann den stetigen Puls mit weichen Stoffbewegungen und ruhiger Präsenz verkörpern. Ein männlicher Duettpartner, ein Frauen- oder Männerchor sowie Momente fast unbegleiteter Stimme sind mögliche spätere Inszenierungsoptionen. Die sanfte Zuversicht der gewählten Hauptfigur bleibt erhalten.
 
-[Höranalyse der einzelnen Tracks](../styles/desert_dream_pop.md#höranalyse-der-realisierten-tracks)
+[Höranalyse der einzelnen Tracks](../styles/desert_dream_pop.md#trackanalyse)
 
 ### Die Figur im Ensemble
 

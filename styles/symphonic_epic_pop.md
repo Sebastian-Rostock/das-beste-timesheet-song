@@ -17,7 +17,7 @@ Die Hauptfigur zeigt stille, stolze Zufriedenheit. Der bordeauxrote Umhang, elfe
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
 
-## Höranalyse der realisierten Tracks
+## Trackanalyse
 
 Die [Style-Tags](../prompts/music/symphonic_epic_pop.md) dokumentieren die musikalische Vorgabe. Die folgenden persönlichen Hörbeobachtungen beschreiben die realisierten Versionen; kursiv gekennzeichnete Theaterdeutungen sind fiktive Lesarten.
 
