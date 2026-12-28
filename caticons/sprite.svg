@@ -13,4 +13,6 @@
 <symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V4l4 3h2l4-3v7a5 5 0 0 1-10 0Zm10-4 2 1h2l4-4v7a5 5 0 0 1-7 4M2 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M17 16h1a4 4 0 0 1 4 4v1"/></g></symbol>
 <symbol id="background" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7V3l5 4h10l5-4v17H2zM2 15h20M3 18h5m8 0h5"/><path d="M9 15a3 3 0 0 1 6 0"/></g></symbol>
 <symbol id="typography" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5V2l4 3h10l4-3v3M4 5h16M12 5v15M8 20h8M4 5v3M20 5v3"/></g></symbol>
+<symbol id="research" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5l-2 3-3-4v8l-2 4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2l-2-4V7l-3 4-2-3V3M5 16h14"/><circle cx="10" cy="13" r="0.7"/><circle cx="15" cy="18.5" r="0.8"/></g></symbol>
+<symbol id="archive" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7V3l5 4h4l5-4v18H5zM5 13h14M5 7h14M10 10h4M10 17h4"/></g></symbol>
 </svg>

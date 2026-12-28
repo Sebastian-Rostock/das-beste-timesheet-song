@@ -4,7 +4,7 @@ Der Song **Das beste Timesheet – 7,8** ist eine augenzwinkernde Stadion-Hymne 
 
 Was sonst als trockene Pflichtaufgabe gilt, wird hier mit maximalem Pathos, großen Melodien und einer ordentlichen Portion Selbstironie als das größte Tageswerk gefeiert.
 
-**[Musik hören](styles/README.md)** · **[Hinter die Kulissen](backstage/README.md)** · **[Forschung & Entwicklung](docs/README.md)**
+**<img src="caticons/icons/headphones.svg" width="20" height="20" alt=""> [Musik hören](styles/README.md)** · **<img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [Hinter die Kulissen](backstage/README.md)** · **<img src="caticons/icons/research.svg" width="20" height="20" alt=""> [Forschung & Entwicklung](docs/README.md)**
 
 ---
 
