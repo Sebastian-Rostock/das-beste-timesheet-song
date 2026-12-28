@@ -2,7 +2,9 @@
 
 *Goldene Ornamente, tiefe Bässe und dieselbe persönliche Mission.*
 
-[![Ausgewähltes Cover – Arabian Trap](../styles/covers/arabian_trap.webp)](../styles/arabian_trap.md)
+![Ausgewähltes Cover – Arabian Trap](../styles/covers/arabian_trap.webp)
+
+[Zur Musik](../styles/arabian_trap.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Der Darsteller
 

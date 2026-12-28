@@ -4,6 +4,8 @@
 
 ![Cover – Lazrpop](covers/lazrpop.webp)
 
+[Hinter die Kulissen](../backstage/lazrpop.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben glänzenden K-Pop mit Gaming-Klangfarben, rhythmisch schnellen Passagen und einem eingängigen Synth-Pop-Refrain. Die realisierten Tracks wirken frisch, jung, übermütig und laden zum Mitsingen ein.
@@ -54,4 +56,4 @@ Cover, Ganzkörperfigur, Kostüm (1-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

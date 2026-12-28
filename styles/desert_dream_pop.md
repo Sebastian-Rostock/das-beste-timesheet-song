@@ -4,6 +4,8 @@
 
 ![Cover – Desert Dream Pop](covers/desert_dream_pop.webp)
 
+[Hinter die Kulissen](../backstage/desert_dream_pop.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben eine romantische, nahöstlich inspirierte Balladenwelt mit gezupften Saiten und schwebenden Klangfarben. In den realisierten Tracks verbindet sich ruhiger, sanfter Gesang mit einem stetig vorwärtstreibenden Beat.
@@ -54,4 +56,4 @@ Cover, Ganzkörperfigur, Kostüm (2-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

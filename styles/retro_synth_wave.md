@@ -4,6 +4,8 @@
 
 ![Cover – Retro-Synth-Wave](covers/retro_synth_wave.webp)
 
+[Hinter die Kulissen](../backstage/retro_synth_wave.md) · [Alle Musikrichtungen](README.md)
+
 ## Das Meisterwerk im Neonlicht
 
 Die Smartcard leuchtet. Die Stadt erstrahlt in Magenta und Cyan. Zielkoordinaten: 7,8.
@@ -67,4 +69,4 @@ Was trägt die Darstellerin? Wie sieht ihre Smartcard aus? Wo wartet die Kulisse
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

@@ -2,7 +2,9 @@
 
 *Ein persönlicher Triumph im Probenraum.*
 
-[![Ausgewähltes Cover – Deutschpop-Rock](../styles/covers/deutschpop_rock.webp)](../styles/deutschpop_rock.md)
+![Ausgewähltes Cover – Deutschpop-Rock](../styles/covers/deutschpop_rock.webp)
+
+[Zur Musik](../styles/deutschpop_rock.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

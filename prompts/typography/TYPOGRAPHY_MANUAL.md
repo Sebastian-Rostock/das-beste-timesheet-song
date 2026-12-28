@@ -58,6 +58,8 @@ Für beide Schriftzüge die unbearbeiteten Master getrennt im privaten Archiv be
 
 Das gemeinsame Projektlogo gehört nicht zu diesem Prozess. Es ist als eigenständiges, genreunabhängiges SVG unter `assets/shared/typography/` vorgesehen.
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**
 
 Die Schriftzüge sollen die Musik fühlbar machen, bevor die Buchstaben im Detail betrachtet werden.

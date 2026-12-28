@@ -24,6 +24,6 @@ Alle elf Bühnenbilder sind nach der gemeinsamen künstlerischen Auswahl fertig.
 - Die Bühne unterstützt den Künstler in seiner Aussage, ohne sie ihm abzunehmen. Freie Standfläche, Licht und Farbkontrast sind wichtiger als isolierte Monumentalität.
 - Mehrere bewusst unterscheidbare Spielebenen und gerichtete Lichteffekte sind Optionen für die spätere [SVG-Regie](../ensemble/SVG_ARCHITECTURE.md), keine bereits implementierten Funktionen.
 
-[Zum Theater](../backstage/README.md) · [Zum Entwicklungsjournal](DEVELOPMENT_JOURNAL.md)
+[Zum Theater](../backstage/README.md) · [Zum Entwicklungsjournal](DEVELOPMENT_JOURNAL.md) · [Zur Dokumentation](README.md)
 
 **MIAU.**

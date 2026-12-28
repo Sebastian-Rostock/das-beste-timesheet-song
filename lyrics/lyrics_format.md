@@ -69,4 +69,4 @@ Log out! *(We're done!)*
 
 Textlizenz: [CC BY-NC-SA 4.0](../LICENSE) (siehe [Lizenz- und KI-Hinweise](../README.md#lizenz-urheberrecht--markenhinweise)).
 
-Hier geht es weiter zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext als Prompt](lyrics_prompt.md) oder zurück zum [➜ Hauptdokument](../README.md).
+[Songtext mit Interpretation](lyrics_meaning.md) · [Songtext als Prompt](lyrics_prompt.md) · [Zu den Musikrichtungen](../styles/README.md) · [Zum Hauptdokument](../README.md)

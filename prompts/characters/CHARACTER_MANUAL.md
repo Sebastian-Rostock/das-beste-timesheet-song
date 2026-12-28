@@ -56,4 +56,6 @@ Der ausgewählte Prompt erhält bei der kanonischen Ablage den genrespezifischen
 
 Der freigegebene Charakter ergänzt das Cover als verbindliche Referenz für das vollständige Kostüm und die Requisiten. Bei späterer Komposition dient er auch als Perspektiv- und Beleuchtungsreferenz.
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**

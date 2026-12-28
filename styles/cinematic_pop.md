@@ -4,6 +4,8 @@
 
 ![Cover – Cinematic Pop](covers/cinematic_pop.webp)
 
+[Hinter die Kulissen](../backstage/cinematic_pop.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die orchestrale Hybridproduktion verbindet jugendlichen Aufbruch mit großer Kinogeste. Rhythmisch gesprochene Verse, melodische Pop-Refrains, Chorantworten und wechselnde Hauptstimmen steigern die Energie; die konkrete Besetzung variiert zwischen den Tracks.
@@ -50,4 +52,4 @@ Cover, Ganzkörperfigur, Kostüm (2-1a), Hintergrund und beide Expressionen sind
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

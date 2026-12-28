@@ -137,3 +137,5 @@ Noch nicht implementierte Gestaltungsoptionen aus der Hintergrundauswahl vom 26.
 - Vorderbühne und hinteres Podest (Deutschpunk), bei Bedarf weitere Ebenen oder Chor-Empore (Symphonic Epic Pop): Boden-/Kontaktanker, Skalierung, Bodenschatten und Überdeckung pro Ebene prüfen. Eine Balustrade kann bei Bedarf als separate Vordergrundmaske dienen. Gemeinsame Kameratransformation und Ground Lock beibehalten.
 - Gerichtete, getrennt parametrierbare Aura und Konturbeleuchtung: zwei unabhängige alpha-basierte Effektgruppen mit gerichteten Masken/Verläufen und bei Bedarf leicht versetzten Silhouetten. Stärke, Richtung, Farbe und gegebenenfalls zeitlicher Verlauf können pro Szene eingestellt werden. Die vorhandenen Lichtsäume der Figur sind Ausgangspunkt, nicht pauschal zu verstärken.
 - Vorhandene Architektur und Konfigurationsfelder bleiben unverändert, bis die tatsächlichen Anforderungen in weiteren Kompositionsstudien geprüft sind. Die vorstehenden Punkte sind Designoptionen, keine zugesagten technischen Funktionen.
+
+[Zur Dokumentation](../docs/README.md) · [Zum Theater](../backstage/README.md)

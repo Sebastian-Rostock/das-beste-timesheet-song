@@ -2,7 +2,9 @@
 
 *Gemeinschaftlich erlebte Erhabenheit.*
 
-[![Ausgewähltes Cover – Symphonic Epic Pop](../styles/covers/symphonic_epic_pop.webp)](../styles/symphonic_epic_pop.md)
+![Ausgewähltes Cover – Symphonic Epic Pop](../styles/covers/symphonic_epic_pop.webp)
+
+[Zur Musik](../styles/symphonic_epic_pop.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

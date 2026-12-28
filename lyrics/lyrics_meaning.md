@@ -105,4 +105,4 @@ Immer am Monatsersten wird rückwirkend der gesamte vergangene Monat in das Syst
 
 ---
 
-Hier geht es weiter zum [➜ Songtext als Prompt](lyrics_prompt.md), zurück zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).
+[Songtext](lyrics_format.md) · [Songtext als Prompt](lyrics_prompt.md) · [Zu den Musikrichtungen](../styles/README.md) · [Zum Hauptdokument](../README.md)

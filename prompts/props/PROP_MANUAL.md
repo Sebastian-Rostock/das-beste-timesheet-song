@@ -74,4 +74,6 @@ Ein Prompt kann mehrere brauchbare Renderings in unterschiedlichen Ausrichtungen
 
 Große szenische Requisiten (z. B. Taiko-Trommel, Klavier, Standarte oder Terminal) dürfen funktional notwendige Standfüße oder Gestelle beinhalten. Diese sind Teil des Objekts, keine zusätzliche Präsentationshalterung. Boden und Bodenschatten bleiben getrennt. Bei Bedarf diese Vorgabe als konkrete Regie dem Render-Auftrag anhängen; ein textlich eingebettetes Objekt wird nicht zusätzlich als separate Requisite an derselben Position platziert.
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**

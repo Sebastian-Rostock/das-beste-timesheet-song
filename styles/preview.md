@@ -49,4 +49,4 @@ Spell all text exactly as written, no additional text.
 
 ---
 
-Hier geht es zurück zum [➜ Hauptdokument](../README.md).
+[Zu den Musikrichtungen](README.md) · [Zum Hauptdokument](../README.md)

@@ -2,7 +2,9 @@
 
 *Popstar-Energie mit einem schelmischen Lächeln.*
 
-[![Ausgewähltes Cover – Lazrpop](../styles/covers/lazrpop.webp)](../styles/lazrpop.md)
+![Ausgewähltes Cover – Lazrpop](../styles/covers/lazrpop.webp)
+
+[Zur Musik](../styles/lazrpop.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

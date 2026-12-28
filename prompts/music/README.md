@@ -37,4 +37,4 @@ Für diese Stilseiten fehlten die zugehörigen Workflow-JSON-Dateien im letzten 
 
 [Historischer Prototyp](prototyp.md) – die fünf gesondert dokumentierten musikalischen Experimente des Erinnerungsgedichts.
 
-[Zur Produktionsübersicht](../README.md) · [Zu den Musikrichtungen](../../styles/styles.md)
+[Zur Produktionsübersicht](../README.md) · [Zu den Musikrichtungen](../../styles/README.md)

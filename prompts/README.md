@@ -8,6 +8,7 @@ Die Richtlinien und Manuals erklären den Ablauf auf Deutsch; die genrebezogenen
 
 | Dokument | Aufgabe |
 |---|---|
+| [Musikprompts](music/README.md) | Style-Tags der musikalischen Varianten und historische Experimente |
 | [Visueller Kanon](VISUAL_CANON.md) | Gemeinsame CATS-Identität, semi-realistisches cinematic CGI und künstlerische Freiheit |
 | [Produktionsrichtlinien](PRODUCTION_GUIDELINES.md) | Ablauf, Referenzhygiene, Versionierung und Freigabe |
 | [FAQA-Richtlinien](FAQA_GUIDELINES.md) | Künstlerische und technische Qualitätssicherung mit größtmöglicher Ernsthaftigkeit |

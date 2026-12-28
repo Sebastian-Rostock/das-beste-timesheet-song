@@ -45,6 +45,8 @@ Bei mehreren künstlerischen Promptvarianten (z. B. A und B) jeweils unabhängig
 
 Das passende Thumbnail aus dem freigegebenen Master ableiten und unter `styles/thumbs/retro_synth_wave.webp` aktualisieren. Erst nach Freigabe zur Referenznutzung darf dieses Cover Grundlage der Phase B werden. Bei einem neuen Cover prüfen, ob bereits veröffentlichte modulare Assets weiterhin passen.
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**
 
 Der CFDO erteilt den Produktionsauftrag, aber führt nicht persönlich jede Pfote.

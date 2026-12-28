@@ -69,7 +69,7 @@ Die integrierte Lautheit liegt zwischen −12,4 und −11,1 LUFS; die Spitzenwer
 
 ## Prüfgrenzen
 
-Die technische Prüfung ersetzt weder die persönliche Höranalyse noch FAQA-Freigaben, Rechteklärung, visuelle Detailprüfung oder einen Live-Test der interaktiven SVG-Bühne. Style-Tags dokumentieren Produktionsvorgaben; die Hörnotizen auf den [Musikseiten](../styles/styles.md) beschreiben die klangliche Realisierung. Die technische Messung bestätigt nicht die wahrgenommenen Stimmen, Übergänge oder einzelnen Instrumente.
+Die technische Prüfung ersetzt weder die persönliche Höranalyse noch FAQA-Freigaben, Rechteklärung, visuelle Detailprüfung oder einen Live-Test der interaktiven SVG-Bühne. Style-Tags dokumentieren Produktionsvorgaben; die Hörnotizen auf den [Musikseiten](../styles/README.md) beschreiben die klangliche Realisierung. Die technische Messung bestätigt nicht die wahrgenommenen Stimmen, Übergänge oder einzelnen Instrumente.
 
 [Zur Entwicklungsdokumentation](README.md) · [Zum Hauptprojekt](../README.md)
 
@@ -92,3 +92,5 @@ Das aktualisierte Arbeitsarchiv vom 28. Dezember 2026, 20:40 Uhr, enthält alle 
 | **Summe** | **27** | **38** |
 
 Die Varianten sind auf den [Backstage-Seiten](../backstage/README.md) mit ihren Originalnummern oder den älteren kanonischen Dateinamen dokumentiert. Die neuen PNG-Renderings entstanden als freigestellte Assets; die WebP-Konvertierung und Ablage erfolgten laut Projektinhaber lokal. Alle 38 Requisiten-WebP-Dateien konnten vollständig mit Pillow decodiert werden. Sie besitzen einen Alphakanal mit tatsächlich transparenten Pixeln. Alle 38 Bilddateien sind in den Backstage-Genreseiten verlinkt; auch die zugehörigen ausgewählten Bildprompts und Regievorgaben sind im Archiv vorhanden. Die technische Prüfung ersetzt keine künstlerische Abnahme, Prüfung der Instrumentenmechanik oder Live-Prüfung der GitHub-Pages-Darstellung. Das Archiv enthält keine Audiodateien; die historischen Audiodaten bleiben unverändert.
+
+[Zur Dokumentation](README.md)

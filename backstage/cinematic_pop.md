@@ -2,7 +2,9 @@
 
 *Mitreißende, jugendliche Begeisterung.*
 
-[![Ausgewähltes Cover – Cinematic Pop](../styles/covers/cinematic_pop.webp)](../styles/cinematic_pop.md)
+![Ausgewähltes Cover – Cinematic Pop](../styles/covers/cinematic_pop.webp)
+
+[Zur Musik](../styles/cinematic_pop.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

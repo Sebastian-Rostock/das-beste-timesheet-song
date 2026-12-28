@@ -58,4 +58,6 @@ Den Inhalt von [`prompts/render-queries/costumes.txt`](../render-queries/costume
 
 Das Bild benötigt normalerweise keinen Alphakanal. Es wird insbesondere in `backstage/retro_synth_wave.md` verwendet. Bei geringfügigen, nicht störenden Abweichungen gilt § 17 FAQA.
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**

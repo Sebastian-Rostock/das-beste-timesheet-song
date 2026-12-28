@@ -2,7 +2,9 @@
 
 *Punk ist, wenn man seine Zeiten trotzdem bucht.*
 
-[![Ausgewähltes Cover – Deutschpunk](../styles/covers/deutschpunk.webp)](../styles/deutschpunk.md)
+![Ausgewähltes Cover – Deutschpunk](../styles/covers/deutschpunk.webp)
+
+[Zur Musik](../styles/deutschpunk.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

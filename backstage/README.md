@@ -14,10 +14,12 @@ Auch hinter den Kulissen leben viele Kätzchen: Kostümbildner, Maskenbildner, R
 
 ## Der Kostümfundus
 
+Ein Klick auf ein Kostüm oder den Namen der Musikwelt führt zur Garderobe mit Casting, Kostüm, Requisiten, Bühnenbild und Typografie.
+
 | Musikwelt | Aus dem Fundus |
 |:---:|:---|
-| [<img src="../assets/costumes/retro_synth_wave.webp" width="160" alt="Retro-Synth-Wave-Kostüm">](retro_synth_wave.md) | **[Retro-Synth-Wave](retro_synth_wave.md)** – Die erste musikalische Dimension. Schimmernde Achtzigerjahre-Garderobe, leuchtende Smartcard und ein Auftritt im Neonlicht.<br><img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> [Casting, Kostüm, Requisiten, Bühnenbild und Typografie](retro_synth_wave.md) |
-| [<img src="../assets/costumes/arabian_trap.webp" width="160" alt="Arabian-Trap-Kostüm">](arabian_trap.md) | **[Arabian Trap](arabian_trap.md)** – Die zweite musikalische Dimension. Violett-goldene Garderobe, hypnotische Percussion und ein Auftritt im warmen Licht der nächtlichen Stadt.<br><img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> [Casting, Kostüm, Requisiten, Bühnenbild und Typografie](arabian_trap.md) |
+| [<img src="../assets/costumes/retro_synth_wave.webp" width="160" alt="Retro-Synth-Wave-Kostüm">](retro_synth_wave.md) | **[Retro-Synth-Wave](retro_synth_wave.md)** – Die erste musikalische Dimension. Schimmernde Achtzigerjahre-Garderobe, leuchtende Smartcard und ein Auftritt im Neonlicht. |
+| [<img src="../assets/costumes/arabian_trap.webp" width="160" alt="Arabian-Trap-Kostüm">](arabian_trap.md) | **[Arabian Trap](arabian_trap.md)** – Die zweite musikalische Dimension. Violett-goldene Garderobe, hypnotische Percussion und ein Auftritt im warmen Licht der nächtlichen Stadt. |
 | [<img src="../assets/costumes/cinematic_pop.webp" width="160" alt="Cinematic Pop – Kostüm">](cinematic_pop.md) | **[Cinematic Pop](cinematic_pop.md)** – Kostümauswahl: 2-1a. Breite, relativ kurze Hosen passen zur Körperform; der Kleiderbügel ist glaubwürdig konstruiert. |
 | [<img src="../assets/costumes/cyber_tribal.webp" width="160" alt="Cyber-Tribal – Kostüm">](cyber_tribal.md) | **[Cyber-Tribal](cyber_tribal.md)** – Kostümauswahl: 2-2. Das katzenisierte Tablett bietet Schmuck und Smartcard eine plausible waagerechte Ablage. Das Kostüm bleibt im Mittelpunkt; ein Blick in die Garderobe schafft Tiefe. Die Laterne aus 2-1 bleibt eine mögliche Regieidee. |
 | [<img src="../assets/costumes/desert_dream_pop.webp" width="160" alt="Desert Dream Pop – Kostüm">](desert_dream_pop.md) | **[Desert Dream Pop](desert_dream_pop.md)** – Kostümauswahl: 2-2. Die offenen Ärmel stimmen mit der Figur überein. Das Querformat der Smartcard ist korrekt; die Laterne unterstützt die warme Lichtstimmung. |
@@ -85,4 +87,4 @@ Der nächste Monatsabschluss kommt bestimmt.
 
 **7,8. AGAIN?**
 
-[➜ Hauptdokument](../README.md)
+[Zu den Musikrichtungen](../styles/README.md) · [➜ Hauptdokument](../README.md)

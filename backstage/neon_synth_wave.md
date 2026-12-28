@@ -2,7 +2,9 @@
 
 *Elektrisierender Aufbruch in die leuchtende Stadt.*
 
-[![Ausgewähltes Cover – Neon-Synth-Wave](../styles/covers/neon_synth_wave.webp)](../styles/neon_synth_wave.md)
+![Ausgewähltes Cover – Neon-Synth-Wave](../styles/covers/neon_synth_wave.webp)
+
+[Zur Musik](../styles/neon_synth_wave.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

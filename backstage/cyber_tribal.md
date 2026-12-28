@@ -2,7 +2,9 @@
 
 *Wenn Technologie zum Ritual und Rhythmus zur Zeremonie wird.*
 
-[![Ausgewähltes Cover – Cyber-Tribal](../styles/covers/cyber_tribal.webp)](../styles/cyber_tribal.md)
+![Ausgewähltes Cover – Cyber-Tribal](../styles/covers/cyber_tribal.webp)
+
+[Zur Musik](../styles/cyber_tribal.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

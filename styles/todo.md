@@ -3,7 +3,7 @@
 #### Tracks & Workflow
 
 * Musikrichtungen auf der Ideenliste dürfen weiterentwickelt, zusammengeführt oder verworfen werden. Es gibt keinen zugesagten Veröffentlichungstermin.
-* [Übersicht der geplanten Musikrichtungen](styles.md#geplante-musikrichtungen--ideenraum).
+* [Übersicht der geplanten Musikrichtungen](README.md#geplante-musikrichtungen--ideenraum).
 
 #### Historischer Platzhalter – die Bauarbeiterkatze
 
@@ -23,4 +23,4 @@ Spell all text exactly as written, no additional text.
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).

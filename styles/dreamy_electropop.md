@@ -4,6 +4,8 @@
 
 ![Cover – Dreamy Electropop](covers/dreamy_electropop.webp)
 
+[Hinter die Kulissen](../backstage/dreamy_electropop.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben einen weichen elektronischen Herzschlag, warme analoge Synthesizer und Lo-Fi-Pop. Beim Hören wirkt die Musik ruhig, langsam und sanft, zugleich gleichmäßig treibend und beinahe einschläfernd – kuschelig wie der Wollpullover der kleinen Sängerin.
@@ -46,4 +48,4 @@ Cover, Ganzkörperfigur, Kostüm (1-1), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

@@ -2,7 +2,9 @@
 
 *Neonlicht, schimmernde Stoffe und eine persönliche Mission.*
 
-[![Ausgewähltes Cover – Retro-Synth-Wave](../styles/covers/retro_synth_wave.webp)](../styles/retro_synth_wave.md)
+![Ausgewähltes Cover – Retro-Synth-Wave](../styles/covers/retro_synth_wave.webp)
+
+[Zur Musik](../styles/retro_synth_wave.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting – Die Darstellerin
 

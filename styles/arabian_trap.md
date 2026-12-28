@@ -4,6 +4,8 @@
 
 ![Cover – Arabian Trap](covers/arabian_trap.webp)
 
+[Hinter die Kulissen](../backstage/arabian_trap.md) · [Alle Musikrichtungen](README.md)
+
 ## Das Meisterwerk im goldenen Takt
 
 Die Smartcard leuchtet in Gold. Über der nächtlichen Stadt spannen sich Lichterbögen, während der nächste Beat einsetzt. Ziel: 7,8.
@@ -55,4 +57,4 @@ Wie wird aus einer Smartcard eine goldene Trophäe? Was hat die Trommel mit der 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

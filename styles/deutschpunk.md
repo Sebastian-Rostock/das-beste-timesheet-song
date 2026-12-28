@@ -4,6 +4,8 @@
 
 ![Cover – Deutschpunk](covers/deutschpunk.webp)
 
+[Hinter die Kulissen](../backstage/deutschpunk.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben schnellen, melodischen Punkrock mit verzerrten Gitarren, druckvollem Bass und rasanten Drums. Die realisierten Tracks klingen laut, kräftig, jung und rebellisch. Die Energie bleibt spielerisch und richtet sich gegen den Abgabestress, nicht gegen Menschen.
@@ -46,4 +48,4 @@ Cover, Ganzkörperfigur, Kostüm (2-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

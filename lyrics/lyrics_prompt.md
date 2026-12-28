@@ -69,4 +69,4 @@ Log out! (We're done!)
 
 ---
 
-Hier geht es zurück zum [➜ Songtext mit Interpretation](lyrics_meaning.md) oder zurück zum [➜ Hauptdokument](../README.md).
+[Songtext](lyrics_format.md) · [Songtext mit Interpretation](lyrics_meaning.md) · [Zu den Musikrichtungen](../styles/README.md) · [Zum Hauptdokument](../README.md)

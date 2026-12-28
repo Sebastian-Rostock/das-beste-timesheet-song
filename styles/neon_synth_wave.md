@@ -4,6 +4,8 @@
 
 ![Cover – Neon-Synth-Wave](covers/neon_synth_wave.webp)
 
+[Hinter die Kulissen](../backstage/neon_synth_wave.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben futuristischen 4/4-Dance-Pop mit leuchtenden Synthesizerklängen und eingängiger Hook. Beim Hören entsteht ein angenehm ruhiger, gleichmäßig treibender, beinahe unaufhaltsamer Eindruck.
@@ -50,4 +52,4 @@ Cover, Ganzkörperfigur, Kostüm (1-1), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

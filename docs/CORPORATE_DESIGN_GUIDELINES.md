@@ -320,6 +320,8 @@ Auch die Mitwirkenden außerhalb des Rampenlichts gehören zur Welt des Theaters
 
 Die erzählerischen Möglichkeiten werden im [Theateruniversum](../backstage/THEATER_UNIVERSE.md) gepflegt. Eine verpflichtende Darstellung aller Mitwirkenden ist nicht vorgesehen.
 
+[Zur Dokumentation](README.md) · [Zum Hauptprojekt](../README.md)
+
 ---
 
 *Erst buchen. Dann freigeben. Dann sichern. Und gelegentlich staunen, was daraus geworden ist.*

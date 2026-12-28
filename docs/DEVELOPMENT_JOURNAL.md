@@ -547,7 +547,7 @@ Als Nächstes folgen die eigenständigen Kostüm-, Requisiten-, Hintergrund- und
 
 ## Wiederhören als musikalische Regie – 25. Dezember 2026
 
-Nach der Figurenauswahl folgte ein erneuter Hörgang durch die sechs noch offenen Musikrichtungen mit insgesamt 18 Tracks. Die persönlichen Hörnotizen werden auf den [Musikseiten](../styles/styles.md) pro Track bewahrt; die Backstage-Seiten leiten daraus mögliche Regieideen ab. Damit liegen für alle elf realisierten Musikwelt-Stile persönliche Hörbeobachtungen vor.
+Nach der Figurenauswahl folgte ein erneuter Hörgang durch die sechs noch offenen Musikrichtungen mit insgesamt 18 Tracks. Die persönlichen Hörnotizen werden auf den [Musikseiten](../styles/README.md) pro Track bewahrt; die Backstage-Seiten leiten daraus mögliche Regieideen ab. Damit liegen für alle elf realisierten Musikwelt-Stile persönliche Hörbeobachtungen vor.
 
 Instrumentenwahl und stilistische Absicht sind in den unveränderten Style-Tags dokumentiert. Die tatsächlich realisierte Gesangsverteilung, Stimmführung, Betonung, Pausen, Textabweichungen und Übergänge werden dagegen durch das Hören sichtbar. Auch wo Tags eine bestimmte Art von Gesang anregen, ist die konkrete Verteilung zwischen Stimmen und Songabschnitten damit noch nicht festgelegt. Eine unbekannte Klangquelle darf als Höreindruck beschrieben werden, ohne ihr eine ungesicherte Instrumentenbezeichnung zu geben.
 
@@ -598,6 +598,8 @@ Die Auswahl berücksichtigt nicht nur Motivtreue, sondern auch plausible Mechani
 Nach Retro-Synth-Wave und Arabian Trap sind nun auch die Requisiten für Cyber-Tribal, Cinematic Pop, Desert Dream Pop und Deutschpop Rock ausgewählt. Die [Backstage-Galerien](../backstage/README.md) zeigen 38 ausgewählte Einzelassets über sechs Musikwelt-Fundusgruppen. Namen mit Prompt- und Renderingnummer bleiben nachvollziehbar; die unveränderten Originale sowie nicht verwendete Renderings und Promptvarianten bleiben im privaten Produktionsarchiv. Die verwendeten Regievorgaben und Bildprompts werden öffentlich verlinkt. Das WebP-Exportskript übernimmt die Konvertierung. Die künstlerische Auswahl ist keine vollständige technische oder instrumentenbauliche Abnahme.
 
 Die kleine Geschichte des Musikers, der vor dem Auftritt zur Kantine geht, entstand aus einer praktischen Frage der Platzierung einer Rahmentrommel. So können Gestaltung, praktische Montage und Erzählung einander ergänzen. Das Theater wird gemütlich, auch wenn gerade keine Katze im Rampenlicht steht.
+
+[Zur Dokumentation](README.md) · [Zum Hauptprojekt](../README.md)
 
 ---
 

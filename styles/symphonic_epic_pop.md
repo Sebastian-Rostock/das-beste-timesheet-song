@@ -4,6 +4,8 @@
 
 ![Cover – Symphonic Epic Pop](covers/symphonic_epic_pop.webp)
 
+[Hinter die Kulissen](../backstage/symphonic_epic_pop.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Erzählerische Intros, kräftige melodische Verse und Chorantworten führen zu heroischen Höhepunkten. Orchestrale Steigerungen, dramatische Pausen und die Gemeinschaft der Stimmen bestimmen die musikalische Identität. Die vier Varianten unterscheiden sich in Besetzung, Phrasierung und Ausklang.
@@ -62,4 +64,4 @@ Cover, Ganzkörperfigur, Kostüm (1-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

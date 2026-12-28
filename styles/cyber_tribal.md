@@ -4,6 +4,8 @@
 
 ![Cover – Cyber-Tribal](covers/cyber_tribal.webp)
 
+[Hinter die Kulissen](../backstage/cyber_tribal.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Sanfte Melodien und Frauenstimmen begegnen treibenden Taiko-geprägten Rhythmen. Ohrnaher Sprechgesang und technisch wirkende Chorantworten verbinden Musik und Ritual; die beiden Varianten setzen unterschiedliche melodische Akzente.
@@ -48,4 +50,4 @@ Cover, Ganzkörperfigur, Kostüm (2-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)

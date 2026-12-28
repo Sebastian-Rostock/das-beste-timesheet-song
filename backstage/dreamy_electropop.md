@@ -2,7 +2,9 @@
 
 *Ein warmer Moment zwischen Herzschlag und Synthesizer.*
 
-[![Ausgewähltes Cover – Dreamy Electropop](../styles/covers/dreamy_electropop.webp)](../styles/dreamy_electropop.md)
+![Ausgewähltes Cover – Dreamy Electropop](../styles/covers/dreamy_electropop.webp)
+
+[Zur Musik](../styles/dreamy_electropop.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

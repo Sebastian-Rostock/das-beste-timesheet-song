@@ -71,7 +71,7 @@ Ein Flightcase, Notenpult, Verstärker oder eine Laterne dürfen mehrfach und ge
 
 ## Aufführungen statt bloßer Varianten
 
-Die 32 regulären Tracks sind unterschiedliche musikalische Ausprägungen desselben Stücks. Die [Höranalysen](../styles/styles.md) dokumentieren, was beim Hören auffällt. Mit der Katzenbrille können daraus fiktive Auftrittsgeschichten entstehen: Eine junge Retro-Synth-Wave-Sängerin trägt trotz Lampenfieber ihre Bridge nahezu allein; in Cinematic Pop hilft eine Duettpartnerin beim großen Finale; in Symphonic Epic Pop könnte einem Tonmeister am Schluss das Chorband entgleiten. Das sind erzählerische Möglichkeiten, keine Behauptungen über die Entstehung der KI-Aufnahmen oder verbindliche neue Besetzungen.
+Die 32 regulären Tracks sind unterschiedliche musikalische Ausprägungen desselben Stücks. Die [Höranalysen](../styles/README.md) dokumentieren, was beim Hören auffällt. Mit der Katzenbrille können daraus fiktive Auftrittsgeschichten entstehen: Eine junge Retro-Synth-Wave-Sängerin trägt trotz Lampenfieber ihre Bridge nahezu allein; in Cinematic Pop hilft eine Duettpartnerin beim großen Finale; in Symphonic Epic Pop könnte einem Tonmeister am Schluss das Chorband entgleiten. Das sind erzählerische Möglichkeiten, keine Behauptungen über die Entstehung der KI-Aufnahmen oder verbindliche neue Besetzungen.
 
 Auch der Zeitpunkt, zu dem eine Requisite erscheint, erzählt etwas: Sie kann schon vor dem Auftritt vorhanden sein, bewusst als Überbleibsel wirken oder erst vor dem sichtbaren Text das entstehende Bühnenbild ankündigen. Welche Variante passt, hängt von der jeweiligen Szene ab. Für die SVG-Bühne gilt zunächst eine reduzierte Ausstattung; der Fundus darf reicher sein.
 
@@ -85,6 +85,6 @@ Auch das digitale Theater kann einen solchen offenen Charakter bekommen: Fundus,
 
 Foyer, Probenraum, Kostümfundus, Werkstätten, Archiv oder Kantine sind mögliche spätere Orte. Keine vollständige Figurenliste, keine Pflicht zur Produktion weiterer Assets. Auch Nebenfiguren brauchen keinen eigenen Song.
 
-[Zum Backstage-Bereich](README.md) · [Zur Musikübersicht](../styles/styles.md) · [Zum Entwicklungsjournal](../docs/DEVELOPMENT_JOURNAL.md)
+[Zum Backstage-Bereich](README.md) · [Zur Musikübersicht](../styles/README.md) · [Zum Entwicklungsjournal](../docs/DEVELOPMENT_JOURNAL.md)
 
 **Mit größtmöglicher Ernsthaftigkeit. MIAU.**

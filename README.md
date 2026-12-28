@@ -4,6 +4,8 @@ Der Song **Das beste Timesheet – 7,8** ist eine augenzwinkernde Stadion-Hymne 
 
 Was sonst als trockene Pflichtaufgabe gilt, wird hier mit maximalem Pathos, großen Melodien und einer ordentlichen Portion Selbstironie als das größte Tageswerk gefeiert.
 
+**[Musik hören](styles/README.md)** · **[Hinter die Kulissen](backstage/README.md)** · **[Forschung & Entwicklung](docs/README.md)**
+
 ---
 
 ### Humor & Einordnung (Kein Grund zur Sorge)
@@ -49,7 +51,7 @@ Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigene
   * [➜ Songtext mit Interpretation](lyrics/lyrics_meaning.md) – *Alle Insider rund um 7,8 Stunden, SAP CATS, usw.*
   * [➜ Songtext als Prompt](lyrics/lyrics_prompt.md) – *Die phonetisch angepasste Version für die Audio-Generierung.*
 
-* [➜ Musikrichtungen](styles/styles.md) – *Alle Stile, Cover und Workflows.*
+* [➜ Musikrichtungen](styles/README.md) – *Alle Stile, Cover und Workflows.*
 
 ---
 

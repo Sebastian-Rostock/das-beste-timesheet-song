@@ -1,13 +1,13 @@
 # Sitemap – Räume des Timesheet-Theaters
 
-*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr. Planungsgrundlage, keine neue Navigation. Requisitenübersicht nach der Auswahlrunde vom selben Tag ergänzt.*
+*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr; um die Besucherführung ergänzt. Requisitenübersicht nach der Auswahlrunde vom selben Tag ergänzt.*
 
 ## Vorhandene Seiten und Bereiche
 
 | Bereich | Einstieg / Seitenfamilie | Inhalt |
 |---|---|---|
 | Eingang | [Hauptdokument](../README.md) | Projekt, Preview, Einordnung, Links, Lizenz |
-| Musik | [Musikrichtungen](../styles/styles.md) | Elf realisierte Genre-Seiten mit 32 Tracks, acht Ideenraum-Seiten, [historischer Prototyp](../styles/prototyp.md) |
+| Musik | [Musikrichtungen](../styles/README.md) | Elf realisierte Genre-Seiten mit 32 Tracks, acht Ideenraum-Seiten, [historischer Prototyp](../styles/prototyp.md) |
 | Preview | [Preview-Motive](../styles/preview.md) | Historische Panorama-Prompts, Bilder |
 | Songtext | [Formatierter Text](../lyrics/lyrics_format.md), [Interpretation](../lyrics/lyrics_meaning.md), [Prompt](../lyrics/lyrics_prompt.md) | Drei Ebenen desselben Textes |
 | Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie; Requisitenübersicht mit sechs ausgewählten Musikwelt-Fundusgruppen |
@@ -18,6 +18,18 @@
 | SVG-Bühne | [Architektur](../ensemble/SVG_ARCHITECTURE.md) | Technische Spezifikation; eine eigenständige ausführbare Bühnen-Webseite ist in diesem ZIP nicht enthalten |
 
 Medien, Workflows und TXT-Aufträge sind verlinkte Produktionsressourcen, keine eigenständigen Besucherräume. Die MP3-Dateien fehlen im Arbeits-ZIP absichtlich.
+
+## Besucherführung
+
+Der Eingang bietet drei direkte Wege, je nach Interesse der Besucher:
+
+- **Musik:** vom [Eingang](../README.md) zur [Musikübersicht](../styles/README.md), weiter zum Genre, einzelnen Tracks, Höranalyse und Songtext.
+- **Backstage:** vom [Fundus](../backstage/README.md) zu den einzelnen Garderoben, Figuren, Requisiten und Bühnenbildern; das [Theateruniversum](../backstage/THEATER_UNIVERSE.md) erschließt die Geschichten und Werkstätten.
+- **Werkstatt:** über [Forschung & Entwicklung](README.md) zur Entstehung, Gestaltung, Technik und [Produktion](../prompts/README.md).
+
+In Übersichten führen Vorschaubild und Titel zum selben Detaildokument. Auf Detailseiten dienen die großen Bilder der Betrachtung; beschriftete Links machen andere Ziele erkennbar. Musik und Backstage bleiben zwei gleichwertige Perspektiven derselben Musikwelt, zwischen denen direkt gewechselt werden kann. Die Höranalyse bleibt ein eigener Abschnitt der Musikseite. Audio- und Produktionslinks sind ausdrücklich als solche gekennzeichnet. Am Ende längerer Dokumente ermöglichen Rückwege die Orientierung; die Songtexte sind untereinander verbunden.
+
+Die Musikübersicht heißt nun wie die übrigen Bereichseinstiege `README.md`. Die vorhandenen Räume und Inhalte bleiben bestehen. Die Besucherführung benötigt weder neue Seiten noch CSS.
 
 ## Mögliche räumliche Gestaltung
 

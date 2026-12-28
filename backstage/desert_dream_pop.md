@@ -2,7 +2,9 @@
 
 *Arabian Trap tanzt durch die Nacht. Desert Dream Pop träumt in ihr.*
 
-[![Ausgewähltes Cover – Desert Dream Pop](../styles/covers/desert_dream_pop.webp)](../styles/desert_dream_pop.md)
+![Ausgewähltes Cover – Desert Dream Pop](../styles/covers/desert_dream_pop.webp)
+
+[Zur Musik](../styles/desert_dream_pop.md) · [Zum Fundus](README.md)
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 

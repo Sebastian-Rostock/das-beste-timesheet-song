@@ -46,4 +46,6 @@ Bei Bedarf den [optionalen Korrekturzusatz](BACKGROUND_COHERENCE.md) an den genr
 
 Die Weltbegrenzung und gegebenenfalls das Goldornament werden später im SVG erzeugt. Bildformat, Kamera- und Bodenanker sowie Textpositionen werden je Genre erst bei der Komposition in `ensemble/` festgelegt (siehe [SVG-Architektur](../../ensemble/SVG_ARCHITECTURE.md)).
 
+[Zur Produktionsübersicht](../README.md)
+
 **MIAU.**

@@ -4,6 +4,8 @@
 
 ![Cover – Deutschpop-Rock](covers/deutschpop_rock.webp)
 
+[Hinter die Kulissen](../backstage/deutschpop_rock.md) · [Alle Musikrichtungen](README.md)
+
 ## Musikalische Identität und Inszenierung
 
 Die Style-Tags beschreiben klaviergetriebenen Deutschpop-Rock mit treibendem Bass, Schlagzeug und hymnischem Refrain. Die realisierten Tracks vermitteln mit freundlichem, klarem Männergesang die Wärme eines deutschen Liebeslieds, einer Ballade oder eines angenehmen Schlagers.
@@ -50,4 +52,4 @@ Cover, Ganzkörperfigur, Kostüm (1-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](styles.md) · [➜ Hauptdokument](../README.md)
+[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)
