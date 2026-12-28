@@ -8,3 +8,8 @@
   word-wrap: break-word !important;
   overflow-x: visible !important;
 }
+
+.markdown-body img {
+  background-color: unset;
+  vertical-align: center;
+}
