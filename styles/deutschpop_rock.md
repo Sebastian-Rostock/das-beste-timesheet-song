@@ -52,4 +52,4 @@ Cover, Ganzkörperfigur, Kostüm (1-2), Hintergrund und beide Expressionen sind 
 
 ---
 
-[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)
+[Alle Musikrichtungen](README.md) · [Hauptdokument](../README.md)

@@ -38,12 +38,12 @@ alles freigeben und sichern kommt zum Schluss.
 
 #### Tracks & Workflow (Archiv – 3 Varianten)
 
-* [➜ Track 1 anhören](../audio/prototyp_1.mp3)
-* [➜ Track 2 anhören](../audio/prototyp_2.mp3)
-* [➜ Track 3 anhören](../audio/prototyp_3.mp3)
-* [➜ ComfyUI-Workflow](../workflows/prototyp.json)
+* [Track 1 anhören](../audio/prototyp_1.mp3)
+* [Track 2 anhören](../audio/prototyp_2.mp3)
+* [Track 3 anhören](../audio/prototyp_3.mp3)
+* [ComfyUI-Workflow](../workflows/prototyp.json)
 * [Historische Musikprompts](../prompts/music/prototyp.md)
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

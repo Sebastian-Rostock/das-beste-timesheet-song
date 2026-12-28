@@ -69,4 +69,4 @@ Was trägt die Darstellerin? Wie sieht ihre Smartcard aus? Wo wartet die Kulisse
 
 ---
 
-[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)
+[Alle Musikrichtungen](README.md) · [Hauptdokument](../README.md)

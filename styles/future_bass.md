@@ -21,4 +21,4 @@ Mood: epic, uplifting, mainstage stadium euphoria. Blown-out supersaw highlights
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

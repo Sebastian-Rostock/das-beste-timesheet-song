@@ -10,7 +10,7 @@ Jeden Monat aufs Neue dürfen (und müssen) unterschiedliche Kätzchen ihr ganz 
 
 Auch hinter den Kulissen leben viele Kätzchen: Kostümbildner, Maskenbildner, Requisiteure, Bühnenbauer, Beleuchter, Tonmeister und weitere Mitwirkende. Sie ermöglichen die Auftritte, ohne selbst im Mittelpunkt stehen zu müssen.
 
-[➜ Das Theateruniversum – Werkstätten, Besetzungen und unerzählte Geschichten](THEATER_UNIVERSE.md)
+[Das Theateruniversum – Werkstätten, Besetzungen und unerzählte Geschichten](THEATER_UNIVERSE.md)
 
 ## Der Kostümfundus
 
@@ -77,7 +77,7 @@ Die Requisiten stehen in einem gemeinsamen Fundus. Sie dürfen Spuren früherer 
 
 Unsere Piktogramme entstehen nach den [CATICONS Design Guidelines v7.8](../caticons/DESIGN_GUIDELINES.md). Die Katzenisierung erfolgt mit größtmöglicher Ernsthaftigkeit.
 
-[➜ CATICONS entdecken](../caticons/README.md) · [➜ Übergreifende Corporate Design Guidelines](../docs/CORPORATE_DESIGN_GUIDELINES.md)
+[CATICONS entdecken](../caticons/README.md) · [Übergreifende Corporate Design Guidelines](../docs/CORPORATE_DESIGN_GUIDELINES.md)
 
 ---
 
@@ -87,4 +87,4 @@ Der nächste Monatsabschluss kommt bestimmt.
 
 **7,8. AGAIN?**
 
-[Zu den Musikrichtungen](../styles/README.md) · [➜ Hauptdokument](../README.md)
+[Zu den Musikrichtungen](../styles/README.md) · [Hauptdokument](../README.md)

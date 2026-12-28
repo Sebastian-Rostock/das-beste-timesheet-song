@@ -34,9 +34,9 @@ Es folgt keinem wirtschaftlichen Auftrag und keinem vorgegebenen Entwicklungszie
 
 Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigenen Rechner mit ACE-Step in ComfyUI** gerendert.
 
-* **Entstehung & Vorgeschichte:** Die Tradition begann vor über einem Jahr mit den monatlichen Kätzchen-Bildern für unsere CATS-Erinnerungsmails. Anfang 2026 entdeckte ich dann **ACE-Step in ComfyUI** für mich und spielte viel damit. Der allererste musikalische Versuch zur Zeiterfassung war noch ein [➜ kurzes, vertontes Gedicht](styles/prototyp.md). Parallel dazu arbeitete ich an einem anderen Song-Projekt und konnte alles, was ich dabei über Arrangement, Phonetik und Workflows gelernt habe, direkt hier anwenden – so wuchs aus der kleinen Idee schließlich dieses ausgewachsene Spaß-Projekt.
+* **Entstehung & Vorgeschichte:** Die Tradition begann vor über einem Jahr mit den monatlichen Kätzchen-Bildern für unsere CATS-Erinnerungsmails. Anfang 2026 entdeckte ich dann **ACE-Step in ComfyUI** für mich und spielte viel damit. Der allererste musikalische Versuch zur Zeiterfassung war noch ein [kurzes, vertontes Gedicht](styles/prototyp.md). Parallel dazu arbeitete ich an einem anderen Song-Projekt und konnte alles, was ich dabei über Arrangement, Phonetik und Workflows gelernt habe, direkt hier anwenden – so wuchs aus der kleinen Idee schließlich dieses ausgewachsene Spaß-Projekt.
 
-* **KI-gestützter Workflow:** Songtext, Struktur und Prompts wurden in einem iterativen Dialog mit Google Gemini verfeinert, bis Reimfluss, Rhythmus und die Phonetik von Fachbegriffen wie *SAP CATS* oder *PSP-Element* perfekt saßen. *(Meine Erkenntnisse zur psychologischen Gesprächsführung mit Sprachmodellen habe ich in einem eigenen [➜ Experiment-Repository](https://sebastian-rostock.github.io/llm-prompt-psychology/) dokumentiert.)*
+* **KI-gestützter Workflow:** Songtext, Struktur und Prompts wurden in einem iterativen Dialog mit Google Gemini verfeinert, bis Reimfluss, Rhythmus und die Phonetik von Fachbegriffen wie *SAP CATS* oder *PSP-Element* perfekt saßen. *(Meine Erkenntnisse zur psychologischen Gesprächsführung mit Sprachmodellen habe ich in einem eigenen [Experiment-Repository](https://sebastian-rostock.github.io/llm-prompt-psychology/) dokumentiert.)*
 
 * **Modulare ComfyUI-Workflows:** Um alles schlank und performant zu halten, besitzt jede der Stilrichtungen einen **eigenen ComfyUI-Workflow mit anpassbaren Subgraphs**. Die einzelnen Track-Varianten entstehen durch Variation der Parameter und lassen sich per Drag-and-Drop der MP3-Dateien direkt wieder in ComfyUI laden.
 
@@ -47,11 +47,11 @@ Die Audio-Tracks von *Das beste Timesheet – 7,8* wurden **lokal auf dem eigene
 ## Songtext, Musikrichtungen & Workflows
 
 * **Songtext: *Das beste Timesheet – 7,8*** – *Auf drei Ebenen aufbereitet:*
-  * [➜ Formatierter Songtext](lyrics/lyrics_format.md) – *Pur zum Lesen und Mitsingen.*
-  * [➜ Songtext mit Interpretation](lyrics/lyrics_meaning.md) – *Alle Insider rund um 7,8 Stunden, SAP CATS, usw.*
-  * [➜ Songtext als Prompt](lyrics/lyrics_prompt.md) – *Die phonetisch angepasste Version für die Audio-Generierung.*
+  * [Formatierter Songtext](lyrics/lyrics_format.md) – *Pur zum Lesen und Mitsingen.*
+  * [Songtext mit Interpretation](lyrics/lyrics_meaning.md) – *Alle Insider rund um 7,8 Stunden, SAP CATS, usw.*
+  * [Songtext als Prompt](lyrics/lyrics_prompt.md) – *Die phonetisch angepasste Version für die Audio-Generierung.*
 
-* [➜ Musikrichtungen](styles/README.md) – *Alle Stile, Cover und Workflows.*
+* [Musikrichtungen](styles/README.md) – *Alle Stile, Cover und Workflows.*
 
 ---
 
@@ -65,8 +65,8 @@ Aus der kleinen CATS-Erinnerungsmail wurde eine persönliche Abenteuerreise: Aus
 
 Hinter der Bühne öffnet sich nun das [Timesheet-Theateruniversum](backstage/THEATER_UNIVERSE.md): eine Welt auch für diejenigen, die den Auftritt der Sänger erst ermöglichen.
 
-* <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [➜ Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
-* <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [➜ CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
+* <img src="caticons/icons/backstage.svg" width="20" height="20" alt=""> [Ein Blick hinter die Kulissen](backstage/README.md) – *Kostümfundus, Requisiten und mehr.*
+* <img src="caticons/icons/cat.svg" width="20" height="20" alt=""> [CATICONS](caticons/README.md) – *Katzenisierte Piktogramme mit größtmöglicher Ernsthaftigkeit.*
 
 [Retro-Synth-Wave](styles/retro_synth_wave.md) ist die erste vollständig neu aufbereitete musikalische Bildwelt. Arabian Trap folgte; die Cover und Ganzkörperfiguren der übrigen neun gerenderten Musikrichtungen sind inzwischen künstlerisch ausgewählt. Die [Ensemble-Galerie](backstage/README.md) zeigt ihre individuellen Persönlichkeiten; Alle elf Hauptkostüme, Bühnenbilder und Schriftzugpaare liegen vor. Der Requisitenfundus wächst nach Bedarf; die technische Ensemble-Integration bleibt ein eigener Schritt. Im [Backstage-Making-of](backstage/retro_synth_wave.md) lassen sich die einzelnen Bausteine entdecken – vom Kätzchen bis zum Kleiderbügel mit Katzenohren.
 
@@ -74,9 +74,9 @@ Hinter der Bühne öffnet sich nun das [Timesheet-Theateruniversum](backstage/TH
 
 Aus den ursprünglichen Cover-Prompts entwickelte sich ein kreatives Experiment über die Verbindung von Musik, Bildsprache, Inszenierung und nachvollziehbarer KI-gestützter Produktion.
 
-* [➜ Entwicklungsjournal](docs/DEVELOPMENT_JOURNAL.md) – Entstehung, Experimente und Erkenntnisse.
-* [➜ Bildprompts & Produktionsvorlagen](prompts/README.md) – Vom musikalischen Style-Tag zum eigenständigen Bildasset.
-* [➜ Richtlinien und technische Dokumentation](docs/README.md) – Corporate Design, feline Qualitätssicherung und interaktive SVG-Bühne.
+* [Entwicklungsjournal](docs/DEVELOPMENT_JOURNAL.md) – Entstehung, Experimente und Erkenntnisse.
+* [Bildprompts & Produktionsvorlagen](prompts/README.md) – Vom musikalischen Style-Tag zum eigenständigen Bildasset.
+* [Richtlinien und technische Dokumentation](docs/README.md) – Corporate Design, feline Qualitätssicherung und interaktive SVG-Bühne.
 
 ---
 

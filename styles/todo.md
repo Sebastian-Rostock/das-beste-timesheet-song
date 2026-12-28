@@ -23,4 +23,4 @@ Spell all text exactly as written, no additional text.
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

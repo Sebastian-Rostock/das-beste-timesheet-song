@@ -57,4 +57,4 @@ Wie wird aus einer Smartcard eine goldene Trophäe? Was hat die Trommel mit der 
 
 ---
 
-[➜ Alle Musikrichtungen](README.md) · [➜ Hauptdokument](../README.md)
+[Alle Musikrichtungen](README.md) · [Hauptdokument](../README.md)

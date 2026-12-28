@@ -21,4 +21,4 @@ Mood: zuckersüß, hyper-happy, energetic festival euphoria. Shimmering confetti
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

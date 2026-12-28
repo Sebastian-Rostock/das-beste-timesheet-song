@@ -21,4 +21,4 @@ Mood: euphoric, rowdy, communal toast at peak evening. Warm tungsten glow, golde
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

@@ -21,4 +21,4 @@ Mood: delirious, overloaded, peak-time euphoria. Strobe-lit, blown highlights, s
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).

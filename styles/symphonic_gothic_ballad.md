@@ -21,4 +21,4 @@ Mood: majestic, intensely emotional, vulnerable yet triumphant. Dark dramatic bl
 
 ---
 
-Zurück zur [➜ Übersicht der Musikrichtungen](README.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Zurück zur [Übersicht der Musikrichtungen](README.md) oder zurück zum [Hauptdokument](../README.md).
