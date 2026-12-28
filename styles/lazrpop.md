@@ -33,7 +33,7 @@ Der Track beginnt energetisch und fröhlich; eine junge Frau singt alle Abschnit
 
 ### Track 3
 
-Der Hey-Yeah-Ruf des Intros ist mit mehreren Tönen melodisch verziert. Der erste Vers wechselt in Sprechgesang, der Refrain zurück zu einer schönen Melodie. Eine kurze Pause hebt „perfekt gemacht“ hervor. Vers 2 bleibt Sprechgesang mit kleinen Textabweichungen, besonders bei den schwierigen Abkürzungen. Die Frauenstimme erscheint zusätzlich als instrumentartige melodische Ebene. Der energische Schlussrefrain mündet in wiederholtes „We’re done“, bis der Synthesizer ausklingt.
+Der „Hey-Yeah“-Ruf des Intros ist mit mehreren Tönen melodisch verziert. Der erste Vers wechselt in Sprechgesang, der Refrain zurück zu einer schönen Melodie. Eine kurze Pause hebt „perfekt gemacht“ hervor. Vers 2 bleibt Sprechgesang mit kleinen Textabweichungen, besonders bei den schwierigen Abkürzungen. Die Frauenstimme erscheint zusätzlich als instrumentartige melodische Ebene. Der energische Schlussrefrain mündet in wiederholtes „We’re done“, bis der Synthesizer ausklingt.
 
 ### Track 4
 
@@ -48,9 +48,9 @@ Die frech-selbstbewusste, etwas sassier wirkende Interpretation beginnt den Vers
 
 ## Hinter den Kulissen
 
-<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/lazrpop.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/lazrpop.md)** – ausgewählte Besetzung, Kostümfundus, Bühnenbild, Expressionen und Requisitenregie.
 
-Cover (2-1) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover, Ganzkörperfigur, Kostüm (1-2), Hintergrund und beide Expressionen sind abgelegt. Weitere Requisiten werden nach Bedarf entwickelt. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

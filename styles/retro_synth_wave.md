@@ -21,6 +21,34 @@ Die vier Varianten teilen dieselbe musikalische Identität, unterscheiden sich a
 
 Kleine Abweichungen zwischen gesungenem und vorgesehenem Text können in den generierten Varianten vorkommen.
 
+## Höranalyse der realisierten Tracks
+
+Die [Style-Tags](../prompts/music/retro_synth_wave.md) dokumentieren die musikalische Vorgabe. Die folgenden persönlichen Hörbeobachtungen beschreiben die realisierten Versionen; kursiv gekennzeichnete Theaterdeutungen sind fiktive Lesarten.
+
+Treibende Synth-Beats, ein verspieltes Keyboard und emotionale Frauenstimmen prägen die vier Varianten.
+
+### Track 1
+
+Treibende Synth-Beats und verspielte Keyboard-Motive begleiten eine freundliche, melodische Frauenstimme. Ihre Phrasierung wirkt stellenweise beinahe verführerisch, mit leicht gehauchtem bzw. seufzendem Stimmklang. Die Style-Tags nennen elegante, helle, euphorische und emotionale Frauenstimmen, aber keine solche konkrete Gesangsnuance. Der Refrain ist eingängig. Die hohe Note am Ende der Bridge reicht in den Übergang zum Refrain; im Outro folgt bei „Alles perfekt gemacht“ eine weitere schöne hohe Note, danach ein improvisiert wirkendes „Bye-bye“.
+
+*Höreindruck:* Mein Favorit. Besonders diese kleinen, nicht ausdrücklich vorgegebenen Details machen die Interpretation lebendig.
+
+### Track 2
+
+Auch hier tragen treibende Synth-Beats und ein verspieltes Keyboard das Stück. Das Intro wird von einer tiefer klingenden Frauenstimme gesungen, die Verse von einer jungen, fröhlichen Stimme. Bei „im ganzen Jahr“ setzen die Instrumente zur Betonung aus. Auch in der Bridge treten sie zurück und lassen der Stimme Raum. Die Künstlerin singt alle vorgesehenen Zeilen und ergänzt im Outro ein schön hoch gesungenes, improvisiert wirkendes „Uh“.
+
+### Track 3
+
+Eine junge Frau ruft „Hey-Yeah“ mit viel Echo; erst danach setzen die Instrumente ein. Bei „PSP-Element“ und dem englischen „Supreme“ fallen kleine Text- bzw. Aussprachefehler auf. Die Bridge wird nur von vier Keyboard-Anschlägen begleitet: Die Stimme allein trägt die Emotion und bereitet den Refrain vor. Ein eigenständiger unterstützender Chor ist nicht deutlich wahrnehmbar; allenfalls wirkt eine Stimme im Hintergrund wie eine weitere Aufnahme der Sängerin selbst. „Im ganzen Jahr“ erhält eine schöne hohe Note.
+
+*Mit der Katzenbrille:* Vielleicht ist es ihr erster Auftritt und sie ist noch nervös. Fast allein trägt sie das Stück – einfach wunderschön und eine tolle Leistung.
+
+### Track 4
+
+Das Intro ähnelt Track 1, klingt aber etwas blechern. Der erste Vers wird melodisch gesungen; in seiner letzten Zeile werden die Instrumente fast still und schaffen Platz für die Sängerin und den Übergang zum Refrain. Ein ebenfalls etwas blechern klingender Chor übernimmt die Hey-Ho-Einwürfe. Der zweite Vers ist Sprechgesang und verstärkt dadurch den Kontrast zur melodischen Bridge. Der Schlussrefrain ist ebenso schön wie der erste. Im Outro fällt eine Betonung beim Komma von „7,8“ auf.
+
+*Mit der Katzenbrille:* Sie musste wohl kurz Luft holen.
+
 ## Produktion & Making-of
 
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/retro_synth_wave.md)

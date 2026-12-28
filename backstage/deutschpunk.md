@@ -33,7 +33,11 @@ Ausgefranste Jeansweste mit Schachbrett- und Sternbuttons, schwarzes Motivshirt 
 
 **Fundus und alternative Besetzungen:** Die Werkstatt kann den DIY-Look einschließlich der bewusst hergestellten Gebrauchsspuren dokumentieren. Alternative Buttons und Sneakers sind Fundusoptionen.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/deutschpunk.webp" width="340" alt="Deutschpunk – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 2-2 (28. Dezember 2026).** Oberteil und Hose hängen nebeneinander statt übereinander – weniger erhaben, passend zum Punk. Gebrauchsspuren, Mikrofon und die offene bzw. stoffartige Rückwand lassen eine Werkstattwelt dahinter erahnen.
+
+- [Kostüm-Bildprompt](../prompts/costumes/deutschpunk.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -51,15 +55,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/deutschpunk.webp" width="460" alt="Deutschpunk – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
 
 Kleiner, rauer Club mit rotem Licht links und Amber rechts, abgenutztem Boden und erhöhtem hinterem Podest. Der kleine Punk kann vor dem Podest näher am Publikum stehen; Bandinstrumente können erhöht hinter ihm stehen. Zwei getrennte Spielebenen sind eine Option für die Montage.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/deutschpunk.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/deutschpunk-lets_go.webp" width="320" alt="LET’S GO! – Deutschpunk">
+
+<img src="../assets/typography/deutschpunk-again.webp" width="250" alt="AGAIN? – Deutschpunk">
+
 Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich; AGAIN? kleiner und kontrastreich.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/deutschpunk.md)
 
 ## Produktionsstand
 
@@ -67,10 +81,10 @@ Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

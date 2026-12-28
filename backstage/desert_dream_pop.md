@@ -33,7 +33,11 @@ Fließendes elfenbeinfarbenes, goldbesticktes Gewand mit weitem Schnitt, rosé- 
 
 **Fundus und alternative Besetzungen:** Die sitzende Variante 2-2 wirkt besonders bequem und bleibt eine mögliche spätere Erzählszene; die hellen Schuhe können im Fundus wiederkehren. Ein separates Sitzkissen ist optional.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/desert_dream_pop.webp" width="340" alt="Desert Dream Pop – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 2-2 (28. Dezember 2026).** Die offenen Ärmel stimmen mit der Figur überein. Das Querformat der Smartcard ist korrekt; die Laterne unterstützt die warme Lichtstimmung.
+
+- [Kostüm-Bildprompt](../prompts/costumes/desert_dream_pop.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -51,15 +55,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/desert_dream_pop.webp" width="460" alt="Desert Dream Pop – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 1-2 (26. Dezember 2026).**
 
 Warme, offene Terrasse mit rosafarbenen Blüten und weitem Wüstenprospekt. Das Licht fällt von links. Die schmale Stufe und der offene Rand lassen Raum für einen gedachten Zugang; keine nicht sichtbare Treppe als vorhanden behaupten.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/desert_dream_pop.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/desert_dream_pop-lets_go.webp" width="320" alt="LET’S GO! – Desert Dream Pop">
+
+<img src="../assets/typography/desert_dream_pop-again.webp" width="250" alt="AGAIN? – Desert Dream Pop">
+
 Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; AGAIN? leise und klar.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/desert_dream_pop.md)
 
 ## Produktionsstand
 
@@ -67,10 +81,10 @@ Elegante goldene Serifenschrift, feine Ornamente und fließende Stoffanmutung; A
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

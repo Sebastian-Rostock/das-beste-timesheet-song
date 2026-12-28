@@ -21,6 +21,22 @@ Die beiden veröffentlichten Varianten teilen dieselbe musikalische Identität u
 
 Kleine Abweichungen zwischen gesungenem und vorgesehenem Text können in den generierten Varianten vorkommen.
 
+## Höranalyse der realisierten Tracks
+
+Die [Style-Tags](../prompts/music/arabian_trap.md) dokumentieren die musikalische Vorgabe. Die folgenden persönlichen Hörbeobachtungen beschreiben die realisierten Versionen; kursiv gekennzeichnete Theaterdeutungen sind fiktive Lesarten.
+
+Der hypnotische Beat und unterschiedliche vokale Rollen prägen die beiden Varianten; ihre ausgedehnten Ausklänge lassen die Musik über das eigentliche Textende hinaus weiterleben.
+
+### Track 1
+
+Die bereits besprochene erste Variante verbindet die rhythmische Energie der Percussion mit männlichem Hauptgesang und ergänzender Frauenstimme. Besonders auffällig ist das etwa 45 Sekunden lange, improvisiert wirkende vokale und instrumentale Outro: Die Musik darf über den eigentlichen Textschluss hinaus weiterfeiern.
+
+### Track 2
+
+Eine junge Frau eröffnet den Track mit einem kräftig gesungenen „Hey-Yeah“. Zwei unterschiedlich hoch klingende Trommeln bilden den treibenden Beat. Ein junger Mann rappt die Verse schnell und verhaspelt sich dabei stellenweise. In der Bridge singt er kurz langsamer. Beide Refrains trägt er allein; einige Textzeilen fehlen. Das Outro dauert etwa 30 Sekunden.
+
+*Mit der Katzenbrille:* Er liebt diesen Beat einfach und möchte noch nicht von der Bühne.
+
 ## Produktion & Making-of
 
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/arabian_trap.md)

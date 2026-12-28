@@ -33,7 +33,11 @@ Patinierte braune Jacke mit hochgeschobenen Ärmeln, lockeres beige-graues T-Shi
 
 **Fundus und alternative Besetzungen:** Die Stoff-Sneaker aus der zweiten Promptfamilie sind mögliche Probenschuhe. Die geschlossenen Augen der ursprünglichen Varianten bleiben für eine spätere emotionale Auftrittsszene denkbar.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/deutschpop_rock.webp" width="340" alt="Deutschpop-Rock – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 1-2 (28. Dezember 2026).** Vollständiger Schmuck, Tageslicht und weniger geknitterte Kleidung überzeugen. Das katzenisierte Holztablett passt zur schlichten Garderobe.
+
+- [Kostüm-Bildprompt](../prompts/costumes/deutschpop_rock.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -51,15 +55,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/deutschpop_rock.webp" width="460" alt="Deutschpop-Rock – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 1-1a (26. Dezember 2026).**
 
 Warmer industrieller Altbau mit Ziegeln, verwittertem Putz, Holzdielen und großen Stadtfenstern. Das Sonnenlicht von links hinten entspricht der Beleuchtung des Sängers. Der Generator lieferte zusätzliche Varianten; 1-1a wurde ausgewählt.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/deutschpop_rock.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/deutschpop_rock-lets_go.webp" width="320" alt="LET’S GO! – Deutschpop-Rock">
+
+<img src="../assets/typography/deutschpop_rock-again.webp" width="250" alt="AGAIN? – Deutschpop-Rock">
+
 Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut lesbar auf dunkler Patina.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/deutschpop_rock.md)
 
 ## Produktionsstand
 
@@ -67,10 +81,10 @@ Raue cremefarbene Schrift mit rotem Farbauftrag; AGAIN? zurückhaltender, gut le
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
 | Figur | Künstlerisch ausgewählt (1b-1); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (1-1a); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

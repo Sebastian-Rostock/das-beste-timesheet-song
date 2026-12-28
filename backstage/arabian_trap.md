@@ -19,6 +19,8 @@ Die Figur besitzt einen transparenten Hintergrund und kann unabhängig von der K
 
 ---
 
+[Höranalyse der einzelnen Tracks](../styles/arabian_trap.md#höranalyse-der-realisierten-tracks)
+
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung – Der Fundus
 
 <img src="../assets/costumes/arabian_trap.webp" width="460" alt="Champagnergoldener Mantel mit violettem Innenfutter, ornamentierter Pluderhose, goldenen Accessoires und Stiefeletten im Kostümfundus">
@@ -34,7 +36,7 @@ Das Kostüm ist geliehen. Der Triumph bleibt persönlich.
 
 ---
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Drei Gegenstände, drei Aufgaben
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
 ### <img src="../caticons/icons/smartcard.svg" width="20" height="20" alt=""> Smartcard – Hero Prop
 
@@ -42,7 +44,7 @@ Das Kostüm ist geliehen. Der Triumph bleibt persönlich.
 
 Eine tiefviolette Karte mit goldenem Kontaktchip und einer geometrischen Goldrosette. Das zentrale Arbeitsmittel aller musikalischen Welten erhält seine eigene genrespezifische Erscheinung. Ihr Design orientiert sich an der Smartcard in der Pfote des freigegebenen Characters.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Smartcard-Prompt](../prompts/props/arabian_trap-smartcard-direction.txt)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Smartcard-Bildprompt](../prompts/props/arabian_trap-smartcard.md) · [Regievorgabe](../prompts/props/arabian_trap-smartcard-direction.txt)
 
 ### Darbuka – Musical Prop
 
@@ -50,7 +52,7 @@ Eine tiefviolette Karte mit goldenem Kontaktchip und einer geometrischen Goldros
 
 Die auf dem Cover sichtbare Bühnentrommel stellt eine Verbindung zwischen der Bildwelt und der hörbaren Percussion her. Ihr violetter Körper, goldene Verzierungen und das hell schimmernde Trommelfell greifen die Material- und Farbwelt des Kostüms auf. Die im Cover teilweise verdeckte Form wurde als eigenständige, Darbuka-inspirierte Requisite ausgestaltet.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Darbuka-Prompt](../prompts/props/arabian_trap-darbuka-direction.txt)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Darbuka-Bildprompt](../prompts/props/arabian_trap-darbuka.md) · [Regievorgabe](../prompts/props/arabian_trap-darbuka-direction.txt)
 
 ### Laterne – Atmospheric Prop
 
@@ -58,13 +60,25 @@ Die auf dem Cover sichtbare Bühnentrommel stellt eine Verbindung zwischen der B
 
 Warm leuchtendes Gold, Sternornamente und eine violett akzentuierte Kuppel übersetzen die Kostümfarben in atmosphärisches Licht. Die Laterne verleiht der nächtlichen Bühne Wärme und Tiefe.
 
-- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Laternen-Prompt](../prompts/props/arabian_trap-lantern-direction.txt)
+- <img src="../caticons/icons/image-prompt.svg" width="20" height="20" alt=""> [Laternen-Bildprompt](../prompts/props/arabian_trap-lantern.md) · [Regievorgabe](../prompts/props/arabian_trap-lantern-direction.txt)
 
-Alle drei Objekte wurden einzeln als modular verwendbare Requisiten entwickelt. Welche davon auf der gemeinsamen SVG-Bühne eingesetzt werden, entscheidet die Inszenierung.
+### Bodensitzkissen – Scenic Prop
+
+<img src="../assets/props/arabian_trap-floor_cushion-1-1.webp" width="250" alt="Violettes Samtkissen mit goldener Borte">
+
+<img src="../assets/props/arabian_trap-floor_cushion-2-1.webp" width="250" alt="Bodensitzkissen, zweite Promptfamilie, erste Ausrichtung">
+
+<img src="../assets/props/arabian_trap-floor_cushion-2-2.webp" width="250" alt="Bodensitzkissen, zweite Promptfamilie, alternative Ausrichtung">
+
+Drei ausgewählte Einzelkissen in tiefviolettem Samt mit Goldstickerei stehen zur Verfügung. Unterschiedliche Ornamente und Blickrichtungen machen den Fundus lebendig; jedes Kissen bleibt modular positionierbar. Die zweite Promptfamilie lieferte zwei unterschiedliche Ausrichtungen. Desert Dream Pop erhält bei Bedarf eigene Kissen, passend zu seiner eigenen Material- und Farbwelt.
+
+- [Bildprompt 1](../prompts/props/arabian_trap-floor_cushion-1.md) · [Bildprompt 2](../prompts/props/arabian_trap-floor_cushion-2.md) · [Regievorgabe](../prompts/props/arabian_trap-floor_cushion-direction.txt)
+
+Alle vier Requisitentypen (sechs Einzelassets) wurden modular entwickelt. Welche davon auf der gemeinsamen SVG-Bühne eingesetzt werden, entscheidet die Inszenierung.
 
 - <img src="../caticons/icons/workflow.svg" width="20" height="20" alt=""> [Prop Manual](../prompts/props/PROP_MANUAL.md)
 
-Die gleichzeitige Bedienung aller drei Gegenstände ist aufgrund begrenzter Pfotenkapazität nicht vorgesehen.
+Die gleichzeitige Bedienung aller Gegenstände ist aufgrund begrenzter Pfotenkapazität nicht vorgesehen.
 
 ---
 
@@ -109,7 +123,7 @@ Für die interaktive Montage ist die Übernahme der in Retro-Synth-Wave erprobte
 
 ## Produktionsstand
 
-Cover, Figur, Kostüm, drei Requisiten, Hintergrund und beide Expressionen wurden künstlerisch ausgewählt. Die zugehörigen Bildprompts dokumentieren die Produktionsgrundlage. Die statische Komposition wurde erprobt; die interaktive Ensemble-Integration und abschließende technische Asset-Prüfungen bleiben davon getrennt.
+Cover, Figur, Kostüm, sechs Requisitenassets (vier Typen), Hintergrund und beide Expressionen wurden künstlerisch ausgewählt. Die zugehörigen Bildprompts dokumentieren die Produktionsgrundlage. Die statische Komposition wurde erprobt; die interaktive Ensemble-Integration und abschließende technische Asset-Prüfungen bleiben davon getrennt.
 
 ---
 

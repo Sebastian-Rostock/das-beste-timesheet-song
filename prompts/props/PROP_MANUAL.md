@@ -19,6 +19,12 @@ Zu jedem ausgewählten Gegenstand genügen Name/Asset-ID, Funktion, Herkunft der
 
 Vorbereitung, Aufführung, Umbau und Überbleibsel sind mögliche Zustände, keine Pflicht zu vier Renderings. Ein vertrauter Gegenstand darf in einer anderen Musikwelt wieder auftauchen. Wo sich die Silhouette tatsächlich ändert (z. B. gerollter gegenüber ausgebreitetem Teppich), kann ein zweites Masterasset sinnvoll sein. Verschiebung, Skalierung, Verdeckung, Bodenschatten und gegebenenfalls Licht werden bei der Montage gesteuert.
 
+### Regievorgabe als eigene Datei
+
+Für eine neue Requisite zunächst die konkrete objektspezifische Regie als Klartext unter `prompts/props/<genre-id>-<asset-id>-direction.txt` vorbereiten. Darin stehen Gegenstand, Rekonstruktion oder Erweiterung, gewünschte Form, Material, Farbe, Maßstab, Gebrauchszustand und gegebenenfalls besondere Perspektive oder Funktion. Nur das beschreiben, was für diesen Gegenstand zusätzlich zur allgemeinen Vorlage nötig ist. Die Datei enthält **keinen fertigen Bildprompt**, sondern den Zusatz zum Generator-Auftrag. Im privaten Workspace kann daran gearbeitet werden; die verwendete Fassung kommt zur Produktionsdokumentation ins öffentliche Repository.
+
+Beispiel: [Arabian-Trap-Bodenkissen – Direction](arabian_trap-floor_cushion-direction.txt).
+
 ## 1. Text-Chat – Bildprompt entwickeln
 
 Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 fortfahren. Andernfalls in einem frischen Text-Chat die folgenden Eingabeparameter bereitstellen:
@@ -29,11 +35,11 @@ Existiert bereits ein geeigneter genrespezifischer Prompt, direkt mit Schritt 2 
 - Bei der Auswahl neuer Gegenstände: `prompts/music/retro_synth_wave.md` und `styles/retro_synth_wave.md` — Style-Tags, Hörnotizen und ergänzende Regie als Chat-Text; Bühnenbild und bestehende Requisiten nur soweit erforderlich beifügen.
 - Bei mehreren Requisiten: gewünschtes Objekt ausdrücklich in der Chat-Nachricht benennen.
 
-Den Inhalt von [`prompts/render-queries/prop-generation.txt`](../render-queries/prop-generation.txt) als Chat-Nachricht senden. Optionale Regievorgaben bei Bedarf an den Auftrag anhängen. Keine allgemeine Vorlage überschreiben.
+Den Inhalt von [`prompts/render-queries/prop-generation.txt`](../render-queries/prop-generation.txt) als Chat-Nachricht senden. Den Inhalt der vorbereiteten `...-direction.txt` **an den Text derselben Chatnachricht anhängen**, unterhalb des allgemeinen Prop-Generation-Auftrags. Die Datei nicht bloß als Anlage beifügen und nicht mit dem fertigen Bildprompt verwechseln. Keine allgemeine Vorlage überschreiben.
 
 Für den bestehenden Retro-Synth-Wave-Pilot ist die Smartcard die bisher ausgearbeitete Requisite. Form, Chip, Farben, Materialien und Motive aus den freigegebenen Referenzen ableiten. Für neu vereinbarte Requisiten gilt stattdessen deren ausdrücklich festgelegte Beschreibung. Keine Pfote, Halterung oder Umgebung mitrendern.
 
-Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/props/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
+Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Für neue Requisiten diesen unter `prompts/props/<genre-id>-<asset-id>.md` speichern (die historische Retro-Synth-Wave-Datei bleibt `prompts/props/retro_synth_wave.md`). Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
 ## 2. Bild-Chat – Requisitenproduktion
 
@@ -55,6 +61,16 @@ Den Inhalt von [`prompts/render-queries/props.txt`](../render-queries/props.txt)
 - Die optimierte, freigegebene WebP-Datei unter `assets/props/retro_synth_wave.webp` ablegen. Bei erforderlicher Transparenz den Alphakanal nach dem Export prüfen.
 
 Für neue Genres mit mehreren Requisiten gilt die erprobte Namenskonvention `<genre-id>-<asset-id>.webp` und entsprechend `.md` für den Render-Prompt. Bestehende Ein-Requisiten-Dateien bleiben unverändert.
+
+### Mehrere verwendbare Ergebnisse
+
+Ein Fundus darf mehrere Gegenstände derselben Art enthalten, z. B. Kissen mit unterschiedlichen Borten oder Smartcards in verschiedenen Ausführungen. Wenn mehrere Promptfamilien tatsächlich verwendete Assets liefern, wird jeder zugehörige Bildprompt dokumentiert:
+
+- `prompts/props/arabian_trap-floor_cushion-direction.txt` – gemeinsame Regievorgabe.
+- `prompts/props/arabian_trap-floor_cushion-1.md` und `...-2.md` – unterschiedliche fertig erzeugte Bildprompts.
+- `assets/props/arabian_trap-floor_cushion-1-1.webp`, `...-2-1.webp` und `...-2-2.webp` – ausgewählte Renderings (Promptnummer–Renderingnummer).
+
+Ein Prompt kann mehrere brauchbare Renderings in unterschiedlichen Ausrichtungen liefern. Bei nur einem verwendeten Prompt genügt die unnummerierte Markdown-Datei; nicht eingesetzte Alternativen dürfen im privaten Workspace verbleiben. Mehrere Renderings sind nicht automatisch unterschiedliche Designs, und die Nummern sind keine Rangfolge. Bei der Bühnenmontage nur die tatsächlich für die Szene erforderlichen Requisiten einsetzen.
 
 Große szenische Requisiten (z. B. Taiko-Trommel, Klavier, Standarte oder Terminal) dürfen funktional notwendige Standfüße oder Gestelle beinhalten. Diese sind Teil des Objekts, keine zusätzliche Präsentationshalterung. Boden und Bodenschatten bleiben getrennt. Bei Bedarf diese Vorgabe als konkrete Regie dem Render-Auftrag anhängen; ein textlich eingebettetes Objekt wird nicht zusätzlich als separate Requisite an derselben Position platziert.
 

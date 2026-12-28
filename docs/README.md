@@ -8,6 +8,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 |---|---|
 | [Bühnenregie – Auswahl 26. Dezember](STAGE_SELECTION_20261226.md) | Künstlerische Hintergrundauswahl und Regieerkenntnisse |
 | [Technische Bestandsaufnahme](ASSET_INVENTORY.md) | Dateibestand, Medienprüfung und Audio-Messwerte |
+| [Sitemap und Raumkonzept](SITEMAP.md) | Seitenbestand und offene Ideen für die räumliche Gestaltung |
 | [Entwicklungsjournal](DEVELOPMENT_JOURNAL.md) | Entstehungsgeschichte, Experimente und Erkenntnisse |
 | [Corporate Design Guidelines v7.8](CORPORATE_DESIGN_GUIDELINES.md) | Gemeinsame Projektidentität und medienübergreifende Gestaltung |
 | [Theateruniversum](../backstage/THEATER_UNIVERSE.md) | Erzählerische Identität, Werkstätten und historische Besetzungen |
@@ -17,7 +18,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 | [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
 | [CATICONS Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Katzenisierte Piktogramme und Ohrenspezifikation |
 
-Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl. Persönliche Hörnotizen liegen nun für alle elf realisierten Musikrichtungen vor. Die ausführlichen Track-Notizen der zuletzt gehörten sechs Musikrichtungen stehen auf den jeweiligen [Musikseiten](../styles/styles.md); die Backstage-Seiten greifen ihre Bedeutung für die musikalische und visuelle Regie auf.
+Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl. Persönliche Hörnotizen liegen nun für alle elf realisierten Musikrichtungen vor. Die individuellen Hörnotizen zu allen 32 regulären Tracks stehen auf den jeweiligen [Musikseiten](../styles/styles.md); die Backstage-Seiten greifen ihre Bedeutung für die musikalische und visuelle Regie auf.
 
 Die vollständige Dokumentationspflicht bleibt freiwillig.
 

@@ -571,6 +571,22 @@ Unsere kleine Fantasie zur Zeiterfassung ist lebendig – zumindest soll sie im 
 
 Die Produktionsregeln für Rekonstruktion und neu vereinbarte Gegenstände sind im [Prop Manual](../prompts/props/PROP_MANUAL.md) dokumentiert. Die typografischen Expressionen entstehen parallel nach den bereits abgestimmten Vorgaben und Dateinamen. Es besteht weiterhin keine Verpflichtung, jede mögliche Idee zu rendern.
 
+## Kostüme als Teil einer bewohnten Welt – 28. Dezember 2026
+
+Die Kostümexploration unterscheidet zwei unabhängige Dimensionen: zwei Bildprompt-Entwürfe und je zwei Renderings. Ein erster Render darf gewinnen; der Vergleich selbst ist der Gewinn. Bei späterer Automatisierung wäre ein 3×3-Feld denkbar, ohne die künstlerische Auswahl zu automatisieren.
+
+Alle elf Hauptgarderoben liegen vor. Bei der Auswahl erwies sich die räumliche Verbindung zum Backstage-Bereich als wertvoll: angeschnittene Kisten, Vorhänge, Spiegel und Stoffe über dem Schrankrand. Katzenisierte Schmucktabletts und Kopfhörerhalter erweitern die bisherige Formensprache des Kleiderbügels. Genretypische Ornamente dürfen dezent auf das Mobiliar übergehen. Die [Backstage-Seiten](../backstage/README.md) dokumentieren die konkreten Auswahlen.
+
+## Alte Bildideen, heutige Kätzchen – 28. Dezember 2026
+
+Historische Bildprompts lassen sich gemeinsam mit dem heutigen Visual Canon neu interpretieren. Die Wiedererkennbarkeit der Kätzchen trotz alter Motive ist eine qualitative Beobachtung des Projektinhabers. Die alten Bilder mit unsicherer Herkunft wurden aus dem aktuellen öffentlichen Bestand entfernt und privat archiviert; die alten Textprompts bleiben erhalten. Eine Neugenerierung ist als solche von einem historischen Original zu unterscheiden.
+
+## Die Katzenbrille beim Wiederhören – 28. Dezember 2026
+
+Die individuellen Hörnotizen zu allen 32 regulären Tracks sind auf den Musikseiten dokumentiert. Kleine hörbare Unvollkommenheiten können in der fiktiven Theaterwelt zu Lampenfieber, einem zu frühen Einsatz oder einer kleinen technischen Panne werden. Die Beobachtung und die Geschichte bleiben unterscheidbar. Aus alternativen Renderings desselben Liedes werden in der Vorstellung unterschiedliche Aufführungen desselben Stückes.
+
+Die Bühne braucht nur wenige Requisiten; im Fundus dürfen weitere Varianten und ihre Geschichten warten. Die Idee eines über den Auftritt hinaus geöffneten Theaters ist im [Theateruniversum](../backstage/THEATER_UNIVERSE.md) festgehalten.
+
 ---
 
 *Das beste Timesheet ist ein Meisterwerk.*

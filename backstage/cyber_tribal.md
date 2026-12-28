@@ -6,11 +6,13 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Sanfte Melodien und eine klare gesungene Frauenstimme begegnen treibenden Taiko-geprägten Rhythmen. Im ersten Track verändern sich an einer wichtigen Textstelle die instrumentale Stimmung und die Stimme wechselt zu einem ernsten gesprochenen Ausdruck; das lang melodisch gezogene Outro lässt den Erfolg nachklingen. Im zweiten Track wird auch der ernste vokale Part melodisch – die Stimme lässt sich gewissermaßen vom Beat anstecken.
+Sanfte Melodien und Frauenstimmen begegnen treibenden Taiko-geprägten Rhythmen. Ohrnaher Sprechgesang und technisch wirkende Chorantworten verbinden Musik und Ritual; die beiden Varianten setzen unterschiedliche melodische Akzente.
 
 Die Sängerin lächelt mit geschlossenen Augen, während sie die Smartcard an einem zeremoniellen Terminal präsentiert. Kirschblüten, Taiko-Trommeln und japanisch inspirierte Architektur verbinden Nachtblau, Kupfergold und gedecktes Rot mit ruhiger, technischer Erhabenheit.
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
+
+[Höranalyse der einzelnen Tracks](../styles/cyber_tribal.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 
@@ -29,7 +31,11 @@ Nachtblaues, japanisch inspiriertes Schichtgewand mit gold-rosafarbenen Kirschbl
 
 **Fundus und alternative Besetzungen:** Ein optionaler zusätzlicher Kleiderständer mit mehreren Gewandvarianten und Schuhpaaren kann frühere oder zukünftige Aufführungen andeuten. Die alternative kurze Silhouette ist keine aktive Hauptreferenz.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/cyber_tribal.webp" width="340" alt="Cyber-Tribal – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 2-2 (28. Dezember 2026).** Das katzenisierte Tablett bietet Schmuck und Smartcard eine plausible waagerechte Ablage. Das Kostüm bleibt im Mittelpunkt; ein Blick in die Garderobe schafft Tiefe. Die Laterne aus 2-1 bleibt eine mögliche Regieidee.
+
+- [Kostüm-Bildprompt](../prompts/costumes/cyber_tribal.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -48,15 +54,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/cyber_tribal.webp" width="460" alt="Cyber-Tribal – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 1-2 (26. Dezember 2026).**
 
 Kupfergoldenes Licht von links oben, Kirschblüten, Wasserfälle und Architektur mit Bannern, deren Farbklang die Garderobe aufnimmt. Feierliche, ausgewogene Raumwirkung statt übergroßer Prozessionskulisse. Die Figur bringt bereits eigene Konturbeleuchtung mit.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/cyber_tribal.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/cyber_tribal-lets_go.webp" width="320" alt="LET’S GO! – Cyber-Tribal">
+
+<img src="../assets/typography/cyber_tribal-again.webp" width="250" alt="AGAIN? – Cyber-Tribal">
+
 Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zurückhaltend, nicht in Neon ertränken.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/cyber_tribal.md)
 
 ## Produktionsstand
 
@@ -64,10 +80,10 @@ Ruhige technische Geometrie in Kupfergold; LET’S GO! entschlossen, AGAIN? zur�
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (1-2); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

@@ -6,11 +6,13 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Ein junger Sänger beginnt mit kräftigem Chant, führt durch beinahe gerappte Verse zu einem mitreißenden melodischen Chant-Refrain und steigert die Bridge emotional bis zur hohen Note. Den zweiten Refrain übernimmt eine Frauenstimme; im Outro folgen gesprochene Männerstimme und Männerchor. Die orchestrale Hybridproduktion verbindet jugendlichen Aufbruch mit großer Kinogeste.
+Die orchestrale Hybridproduktion verbindet jugendlichen Aufbruch mit großer Kinogeste. Rhythmisch gesprochene Verse, melodische Pop-Refrains, Chorantworten und wechselnde Hauptstimmen steigern die Energie; die konkrete Besetzung variiert zwischen den Tracks.
 
 Offene Arme, fröhliche Mimik, festliche elfenbeinfarbene Stoffe, königsblauer Umhang und goldene Verzierungen laden zum Mitfeiern ein. Orchester, Brücke und ferne Stadt ergänzen die Bildtiefe, ohne den jungen Helden zu überdecken.
 
 Die künstlerische Auswahl fiel auf Cover **1-2**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
+
+[Höranalyse der einzelnen Tracks](../styles/cinematic_pop.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 
@@ -29,7 +31,11 @@ Elfenbeinfarbener, goldbestickter Festmantel über königsblauer Weste mit Goldk
 
 **Fundus und alternative Besetzungen:** Die blauen Hosen und creme-blauen Stiefeletten der zweiten Promptfamilie bleiben als mögliche Ersatzgarderobe oder Kostüm einer anderen Aufführung erhalten.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/cinematic_pop.webp" width="340" alt="Cinematic Pop – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 2-1a (28. Dezember 2026).** Breite, relativ kurze Hosen passen zur Körperform; der Kleiderbügel ist glaubwürdig konstruiert.
+
+- [Kostüm-Bildprompt](../prompts/costumes/cinematic_pop.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -47,15 +53,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/cinematic_pop.webp" width="460" alt="Cinematic Pop – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 1-1 (26. Dezember 2026).**
 
 Freundliche, gold-elfenbeinfarbene Konzertterrasse mit seitlichen Treppen, Bögen, Brücke und ferner Stadt. Warmes Licht von links. Der Verzicht auf blaue Banner lässt den Sänger mit seinem Blau selbst feiern; die Bühne wirkt nah und als Bühnenszenerie vor Prospekt baubar.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/cinematic_pop.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/cinematic_pop-lets_go.webp" width="320" alt="LET’S GO! – Cinematic Pop">
+
+<img src="../assets/typography/cinematic_pop-again.webp" width="250" alt="AGAIN? – Cinematic Pop">
+
 Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leichter und kleiner.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/cinematic_pop.md)
 
 ## Produktionsstand
 
@@ -63,10 +79,10 @@ Goldene, geschwungene, schwungvolle Schrift; LET’S GO! expressiv, AGAIN? leich
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (1-1); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (2-1a); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

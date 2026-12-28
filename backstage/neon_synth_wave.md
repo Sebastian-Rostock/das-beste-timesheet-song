@@ -33,7 +33,11 @@ Violette, locker ausgestellte Hose mit cyanfarbenen Seitenlinien, holografische 
 
 **Fundus und alternative Besetzungen:** Die schmaleren Hosen und alternativen Stiefeletten aus der ersten Reihe können aus dem Fundus stammen. Die eigene Retro-Silhouette bleibt von der Cargo-Streetwear der Lazrpop-Figur unterscheidbar.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/neon_synth_wave.webp" width="340" alt="Neon-Synth-Wave – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 1-1 (28. Dezember 2026).** Die weite Hose fällt fast wie ein Mantel. Cyan- und Magentalicht des Kostüms beleuchten das Holz. V-Ausschnitt, glaubwürdige Katzenohren und die angeschnittene Requisitenkiste verbinden Kostümtreue und Backstage-Atmosphäre.
+
+- [Kostüm-Bildprompt](../prompts/costumes/neon_synth_wave.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -51,15 +55,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/neon_synth_wave.webp" width="460" alt="Neon-Synth-Wave – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
 
 Nächtliche Stadt mit geschwungenen Hochstraßen, integrierten Bäumen und leuchtender Bodenringlinie. Die Bepflanzung vermittelt eine bewohnte Welt statt einer reinen Konzertarena. Boden und Komposition im späteren SVG nochmals prüfen.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/neon_synth_wave.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/neon_synth_wave-lets_go.webp" width="320" alt="LET’S GO! – Neon-Synth-Wave">
+
+<img src="../assets/typography/neon_synth_wave-again.webp" width="250" alt="AGAIN? – Neon-Synth-Wave">
+
 Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? klarer cyanfarbener Kontrast.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/neon_synth_wave.md)
 
 ## Produktionsstand
 
@@ -67,10 +81,10 @@ Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? 
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (1-1); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

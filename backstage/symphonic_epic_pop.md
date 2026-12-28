@@ -6,11 +6,13 @@
 
 ## <img src="../caticons/icons/cat.svg" width="20" height="20" alt=""> Casting und musikalische Regie
 
-Mehrere Männerstimmen wechseln sich im Intro ab. Ein kräftiger melodischer Vers führt in einen klar gesungenen Refrain mit Chorantworten. Der zweite Vers beginnt zurückhaltender und nimmt ab der Ortszeile über die Bridge spürbar Anlauf bis zur hohen Note. Im zweiten Refrain tragen ein männlich-weibliches Duett und Chor den Höhepunkt; eine eintaktige Generalpause lässt die Spannung bewusst stehen. Diese Hörbeobachtung beschreibt die besprochene Fassung, nicht automatisch jede der vier Varianten.
+Erzählerische Intros, kräftige melodische Verse und Chorantworten führen zu heroischen Höhepunkten. Orchestrale Steigerungen, dramatische Pausen und die Gemeinschaft der Stimmen bestimmen die musikalische Identität. Die vier Varianten unterscheiden sich in Besetzung, Phrasierung und Ausklang.
 
 Die Hauptfigur zeigt stille, stolze Zufriedenheit. Der bordeauxrote Umhang, elfenbeinfarbene goldbestickte Gewänder und der sichtbare Katzenchor mit Orchester und Dirigent machen die Gemeinschaft zur eigentlichen Größe dieses Augenblicks.
 
 Die künstlerische Auswahl fiel auf Cover **1-1**. Das ausgewählte Cover bestimmt die Identität dieser Besetzung; alternative Renderings bleiben im privaten Archiv und werden nicht ungeprüft als Produktionsreferenz verwendet.
+
+[Höranalyse der einzelnen Tracks](../styles/symphonic_epic_pop.md#höranalyse-der-realisierten-tracks)
 
 ### Die Figur im Ensemble
 
@@ -29,7 +31,11 @@ Elfenbeinfarbenes mehrlagiges Festgewand mit goldener floraler Stickerei, nachvo
 
 **Fundus und alternative Besetzungen:** Die längeren Gewänder und hellen bzw. weinroten flachen Schuhe der ersten Reihe bleiben mögliche Garderoben vergangener oder zukünftiger Aufführungen. Chor, Duett, Orchester und Dirigent sind gesonderte mögliche Besetzungen.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/symphonic_epic_pop.webp" width="340" alt="Symphonic Epic Pop – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 1-2 (28. Dezember 2026).** Der schwere Mantel breitet sich links über den Schrankrand aus; der Blick in die Garderobe bleibt offen. Der goldene Lorbeerzweig am Rahmen entspricht der heroischen Formensprache von Kostüm und Smartcard.
+
+- [Kostüm-Bildprompt](../prompts/costumes/symphonic_epic_pop.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -48,15 +54,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/symphonic_epic_pop.webp" width="460" alt="Symphonic Epic Pop – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 2b-2 (26. Dezember 2026).**
 
 Feierlicher Konzertpalast in Elfenbein, Bordeaux und Gold mit großer Treppe und seitlicher Galerie als möglichem Chorplatz. Die rot-goldenen Banner bleiben im Schatten zurückhaltend. Warmer Bühnenstrahler von links und Sonnenuntergang im Prospekt rechts sind als getrennte Lichtquellen lesbar. Nicht jede Architektur ist perfekt; die Variante überzeugt als Theaterkulisse nach einer gezielten Korrekturrunde.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/symphonic_epic_pop.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/symphonic_epic_pop-lets_go.webp" width="320" alt="LET’S GO! – Symphonic Epic Pop">
+
+<img src="../assets/typography/symphonic_epic_pop-again.webp" width="250" alt="AGAIN? – Symphonic Epic Pop">
+
 Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruhig, gemeinsamer Farb- und Materialbezug.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/symphonic_epic_pop.md)
 
 ## Produktionsstand
 
@@ -64,10 +80,10 @@ Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruh
 |---|---|
 | Cover | Künstlerisch ausgewählt (1-1) |
 | Figur | Künstlerisch ausgewählt (2-2); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (2b-2); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

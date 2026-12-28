@@ -25,11 +25,11 @@ Die melodische Frauenstimme und männlicher Sprechgesang bzw. Chant wechseln sic
 
 ### Track 1
 
-Ein kräftiger „Hey yeah“-Ruf einer jungen Frau eröffnet den Track. Im Intro wechselt die Stimme zum jungen Mann, in der Mitte des ersten Verses wieder zur Frau. Ein kurzes Schlagzeugmotiv kündigt den Refrain an; Männer übernehmen den Hey-Hey-Ho-Chant, die Frau den restlichen Gesang. Der Einsatz von „Lass die Zeit raus“ wirkt besonders kraftvoll: Der Akzent auf „Lass“ vermittelt den Impuls einer Bewegung, als müsse etwas mit spürbarer Anstrengung schwungvoll hinausgeworfen werden. Vers 2 beginnt mit dem Mann. Über etwa ein bis zwei Takte verändert sich die Stimmfarbe gleitend zur Frauenstimme, ohne dass zwei gleichzeitig singende Stimmen deutlich wahrnehmbar werden. Der Übergang wirkt wie ein „perfektes Duett“ innerhalb einer einzigen Gesangslinie. Das Outro wirkt wie ein hastiger Abschiedsgruß von der Bühne, mit zweimaligem „We’re done“.
+Ein kräftiger „Hey-Yeah“-Ruf einer jungen Frau eröffnet den Track. Im Intro wechselt die Stimme zum jungen Mann, in der Mitte des ersten Verses wieder zur Frau. Ein kurzes Schlagzeugmotiv kündigt den Refrain an; Männer übernehmen den Hey-Hey-Ho-Chant, die Frau den restlichen Gesang. Der Einsatz von „Lass die Zeit raus“ wirkt besonders kraftvoll: Der Akzent auf „Lass“ vermittelt den Impuls einer Bewegung, als müsse etwas mit spürbarer Anstrengung schwungvoll hinausgeworfen werden. Vers 2 beginnt mit dem Mann. Über etwa ein bis zwei Takte verändert sich die Stimmfarbe gleitend zur Frauenstimme, ohne dass zwei gleichzeitig singende Stimmen deutlich wahrnehmbar werden. Der Übergang wirkt wie ein „perfektes Duett“ innerhalb einer einzigen Gesangslinie. Das Outro wirkt wie ein hastiger Abschiedsgruß von der Bühne, mit zweimaligem „We’re done“.
 
 ### Track 2
 
-Das weiche „Hey yeah, attention“ bildet eine Textvariation im Intro. Eine Frau singt melodisch und führt in einen energischen, eingängigen Refrain. Den zweiten Vers übernimmt ein Mann im Sprechgesang. Die Frau steigert sich in der Bridge bis zu einer hohen Note, ruft „Ab geht’s“ und singt den Schlussrefrain und das Outro.
+Das weiche „Hey-Yeah, attention“ bildet eine Textvariation im Intro. Eine Frau singt melodisch und führt in einen energischen, eingängigen Refrain. Den zweiten Vers übernimmt ein Mann im Sprechgesang. Die Frau steigert sich in der Bridge bis zu einer hohen Note, ruft „Ab geht’s“ und singt den Schlussrefrain und das Outro.
 
 ### Track 3
 
@@ -44,9 +44,9 @@ Das weiche „Hey yeah, attention“ bildet eine Textvariation im Intro. Eine Fr
 
 ## Hinter den Kulissen
 
-<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/neon_synth_wave.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/neon_synth_wave.md)** – ausgewählte Besetzung, Kostümfundus, Bühnenbild, Expressionen und Requisitenregie.
 
-Cover (1-2) und Ganzkörperfigur (2-1) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover, Ganzkörperfigur, Kostüm (1-1), Hintergrund und beide Expressionen sind abgelegt. Weitere Requisiten werden nach Bedarf entwickelt. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

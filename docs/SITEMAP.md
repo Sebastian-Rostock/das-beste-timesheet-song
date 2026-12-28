@@ -1,0 +1,35 @@
+# Sitemap – Räume des Timesheet-Theaters
+
+*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr. Planungsgrundlage, keine neue Navigation.*
+
+## Vorhandene Seiten und Bereiche
+
+| Bereich | Einstieg / Seitenfamilie | Inhalt |
+|---|---|---|
+| Eingang | [Hauptdokument](../README.md) | Projekt, Preview, Einordnung, Links, Lizenz |
+| Musik | [Musikrichtungen](../styles/styles.md) | Elf realisierte Genre-Seiten mit 32 Tracks, acht Ideenraum-Seiten, [historischer Prototyp](../styles/prototyp.md) |
+| Preview | [Preview-Motive](../styles/preview.md) | Historische Panorama-Prompts, Bilder |
+| Songtext | [Formatierter Text](../lyrics/lyrics_format.md), [Interpretation](../lyrics/lyrics_meaning.md), [Prompt](../lyrics/lyrics_prompt.md) | Drei Ebenen desselben Textes |
+| Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie |
+| Theateruniversum | [Werkstätten und Geschichten](../backstage/THEATER_UNIVERSE.md) | Fiktive Welt, Abteilungen und mögliche weitere Räume |
+| CATICONS | [Galerie](../caticons/README.md), [Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Piktogramme und Gestaltungsregeln |
+| Forschung & Entwicklung | [Dokumentationsübersicht](README.md) | Journal, Corporate Design, Bestandsaufnahme, Bühnenauswahl |
+| Produktion | [Prompt-Übersicht](../prompts/README.md) | Kanon, Manuals, FAQA, Generator- und Render-Aufträge samt Genre-Prompts, historische Cover- und Musikprompts |
+| SVG-Bühne | [Architektur](../ensemble/SVG_ARCHITECTURE.md) | Technische Spezifikation; eine eigenständige ausführbare Bühnen-Webseite ist in diesem ZIP nicht enthalten |
+
+Medien, Workflows und TXT-Aufträge sind verlinkte Produktionsressourcen, keine eigenständigen Besucherräume. Die MP3-Dateien fehlen im Arbeits-ZIP absichtlich.
+
+## Mögliche räumliche Gestaltung
+
+| Bereich | Idee | Abgrenzung |
+|---|---|---|
+| Eingang und Musik | Ruhige gemeinsame Grundgestaltung, Cover als Hauptbilder | Kein Genre-Hintergrund hinter allen Musikrichtungen |
+| Backstage | Dezenter warmer Holz-, Stoff- oder Garderobenhintergrund als gemeinsame Raumidentität | Kostüme und Figuren müssen klar lesbar bleiben |
+| Einzelne Garderoben | Kleine genrebezogene Licht- oder Materialakzente | Keine komplette Konkurrenz zum jeweiligen Kostümbild |
+| Werkstatt und Requisitenfundus | Eigene Werkstatt- bzw. Lagerästhetik, später einzelne erzählerische Objekte | Noch keine neuen Seiten oder Assets beschlossen |
+| Dokumentation, Songtext und Prompts | Ruhiger, lesefreundlicher Hintergrund | Funktion und Lesbarkeit vor Atmosphäre |
+| Interaktive Bühne | Eigenständige musikalische Bühnenbilder | Nicht durch ein zusätzliches Seitenhintergrundbild überlagern |
+
+Zuerst den Backstage-Bereich als möglichen Testfall ansehen. Hintergrundbilder bleiben optional, subtil und dekorativ; Kontrast, mobile Darstellung und Ladezeit später prüfen. Keine Bildgenerierung, CSS-Änderung oder neue Website-Struktur wird mit dieser Bestandsaufnahme vorweggenommen.
+
+[Zur Dokumentation](README.md) · [Zum Theater](../backstage/README.md)

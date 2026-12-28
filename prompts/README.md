@@ -48,13 +48,13 @@ Die Manuals beschreiben den Ablauf, die Eingabeparameter und die Ablageorte. Fü
 
 Die neun neuen Ganzkörperfiguren und ihre Produktionsprompts sind unter den kanonischen Dateinamen abgelegt. Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die getrennten Cover- und Figurenentscheidungen. Die jeweilige Backstage-Seite hält Kostümdetails, Varianten und Requisitenregie fest.
 
-## Produktionsrunde – Requisitenfundus und Typografie
+## Produktionsrunde – Kostümfundus, Requisiten und Typografie
 
-Alle elf Bühnenbilder sind laut Projektinhaber künstlerisch ausgewählt; die [Auswahlnotizen](../docs/STAGE_SELECTION_20261226.md) dokumentieren die abschließende Runde. Die nächste gemeinsame Arbeit ist die Requisitenregie pro Genre anhand von Cover, Figur, Bühne, Musikseite, Style-Tags, Hörnotizen und vorhandenem Fundus.
+Alle elf Bühnenbilder sind laut Projektinhaber künstlerisch ausgewählt; die [Auswahlnotizen](../docs/STAGE_SELECTION_20261226.md) dokumentieren die abschließende Runde. Alle elf Hauptkostüme und beide typografischen Expressionen je Genre liegen ebenfalls vor. Die individuellen Hörnotizen stehen auf den Musikseiten. Die weitere Requisitenregie erfolgt pro Genre anhand von Cover, Figur, Bühne, Musikseite, Style-Tags, Hörnotizen und vorhandenem Fundus.
 
 1. Vorhandene Requisiten und Regievorschläge prüfen; Wiederverwendung oder gezielte Neuproduktion entscheiden.
-2. Pro ausgewähltem Gegenstand separaten englischsprachigen Prompt nach [Prop Manual](props/PROP_MANUAL.md) erstellen, die Backstage-Seite entsprechend fortschreiben.
-3. Der Projektinhaber rendert die typografischen Expressionen parallel nach den bereits abgestimmten Vorgaben und Dateinamen.
+2. Pro ausgewähltem Gegenstand die Regievorgabe als `...-direction.txt` vorbereiten, ihren Inhalt an die Generator-Chatnachricht anhängen und den erzeugten englischsprachigen Bildprompt als `<genre-id>-<asset-id>.md` nach [Prop Manual](props/PROP_MANUAL.md) ablegen. Die Backstage-Seite entsprechend fortschreiben.
+3. Die abgelegten typografischen Expressionen und ausgewählten Kostüme bei Bedarf in der Montage prüfen. Die 2×2-Kostümexploration ist im [Costume Manual](costumes/COSTUME_MANUAL.md) beschrieben.
 4. Künstlerische Auswahl, Referenzfreigabe, technische Prüfung und Publikation weiterhin getrennt behandeln.
 
 Alternative Garderoben, Zweitbesetzungen und große Bühnenobjekte bleiben Möglichkeiten, keine Renderquote. Die vorhandene technische SVG-Architektur bleibt unverändert. [Historische Cover-Prompts](covers/historical/README.md) bleiben getrennt von den aktiven Produktionsreferenzen erhalten.

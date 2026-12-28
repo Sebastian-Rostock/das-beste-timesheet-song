@@ -2,6 +2,12 @@
 
 Die folgenden Texte stammen unverändert (abgesehen von LF-Zeilenenden) aus den früheren Genre-Seiten. Sie sind Zeitdokumente, keine aktiven Referenzen für die neue modulare Produktion. Die neuen Cover-Prompts liegen im übergeordneten Verzeichnis.
 
+### Historische Bildideen mit dem heutigen Kanon
+
+Die früheren Bilder mit unsicherer Herkunft wurden nach Angaben des Projektinhabers aus dem aktuellen öffentlichen Bestand entfernt und im privaten Produktionsarchiv gesichert. Die historischen Texte bleiben unverändert als Zeitdokumente erhalten.
+
+Eine historische Bildidee kann mit dem damaligen Textprompt und dem heutigen [Visual Canon](../../VISUAL_CANON.md) neu gerendert werden, ohne das frühere Bild als Referenz zu verwenden. Die beobachtete Wiedererkennbarkeit der Kätzchen zeigt, wie die gemeinsame Bildsprache auch ältere Motive zusammenhält. Neue Renderings sind heutige Neuinterpretationen, nicht die ursprünglichen historischen Bilddateien. Für die [Preview-Motive](../../../styles/preview.md) gilt dieselbe Unterscheidung. Herkunft, Referenzfreigaben und Veröffentlichung nach FAQA dokumentieren.
+
 ## Deutschpop-Rock
 
 [Zur aktuellen Musikrichtung](../../../styles/deutschpop_rock.md) · [Aktueller Cover-Prompt](../deutschpop_rock.md)

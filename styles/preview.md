@@ -1,6 +1,8 @@
 ## Preview Image
 
-#### Variante 01:  Das 6-teiliges Style-Panorama (6 Kätzchen nebeneinander)
+Die folgenden Bildprompts dokumentieren frühere Panorama-Ideen. Bei Neugenerierungen wird der historische Prompt zusammen mit dem heutigen [Visual Canon](../prompts/VISUAL_CANON.md) verwendet. Solche Bilder sind neue Interpretationen der historischen Motive und keine unveränderten historischen Originalbilder.
+
+#### Variante 01:  Das 6-teilige Style-Panorama (6 Kätzchen nebeneinander)
 
 ![](covers/preview_2.webp)
 

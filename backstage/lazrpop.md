@@ -33,7 +33,11 @@ Kurze holografische Jacke, schwarzes Oberteil mit pinkem Pixel-Katzenmotiv, weit
 
 **Fundus und alternative Besetzungen:** Die glänzenden High-Top-Sneaker der zweiten Reihe dürfen als alternative Bühnenschuhe im Fundus bleiben.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/lazrpop.webp" width="340" alt="Lazrpop – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 1-2 (28. Dezember 2026).** Vollständiger Schmuck, passende Fingeranzahl der Handschuhe und der Stern am Reißverschluss links im Bild sind wichtiger als die etwas zu großen Kopfhörer.
+
+- [Kostüm-Bildprompt](../prompts/costumes/lazrpop.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -51,15 +55,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/lazrpop.webp" width="460" alt="Lazrpop – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 1-1 (26. Dezember 2026).**
 
 Konzertbühne mit LED-Equalizern, Lichttraversen und Magenta/Cyan. Die ruhige, schlüssigere Bodenfläche und nachvollziehbare Raumstruktur waren ausschlaggebend gegenüber Varianten mit widersprüchlicher Fugengeometrie.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/lazrpop.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/lazrpop-lets_go.webp" width="320" alt="LET’S GO! – Lazrpop">
+
+<img src="../assets/typography/lazrpop-again.webp" width="250" alt="AGAIN? – Lazrpop">
+
 Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? als kleinere digitale Sprechblase oder kompakter Schriftzug.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/lazrpop.md)
 
 ## Produktionsstand
 
@@ -67,10 +81,10 @@ Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? a
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

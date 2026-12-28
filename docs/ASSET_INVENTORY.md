@@ -72,3 +72,7 @@ Die integrierte Lautheit liegt zwischen −12,4 und −11,1 LUFS; die Spitzenwer
 Die technische Prüfung ersetzt weder die persönliche Höranalyse noch FAQA-Freigaben, Rechteklärung, visuelle Detailprüfung oder einen Live-Test der interaktiven SVG-Bühne. Style-Tags dokumentieren Produktionsvorgaben; die Hörnotizen auf den [Musikseiten](../styles/styles.md) beschreiben die klangliche Realisierung. Die technische Messung bestätigt nicht die wahrgenommenen Stimmen, Übergänge oder einzelnen Instrumente.
 
 [Zur Entwicklungsdokumentation](README.md) · [Zum Hauptprojekt](../README.md)
+
+## Nachtrag – Archivstand 28. Dezember 2026, 02:00 Uhr
+
+Das neue Arbeitsarchiv enthält absichtlich keine Audiodateien. Alle elf Hauptkostüme, Figuren, Hintergründe und je zwei typografische Expressionen sind als WebP vorhanden; die zugehörigen genrespezifischen Bildprompts sind abgelegt. Im Requisitenfundus liegen sieben WebP-Dateien: eine Retro-Synth-Wave-Smartcard und sechs Arabian-Trap-Assets (vier Requisitentypen). Die bisherigen Audio-Messwerte oben bleiben historische Messwerte vom 25. Dezember; es wurde keine erneute Audioprüfung durchgeführt.

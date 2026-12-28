@@ -61,6 +61,18 @@ Die Folge der Aufführungen bleibt offen. Genreübergreifende Nutzung bedeutet n
 
 **Die Kätzchen dürfen Fehler machen – der Bildgenerator möglichst nicht.**
 
+## Aufführungen statt bloßer Varianten
+
+Die 32 regulären Tracks sind unterschiedliche musikalische Ausprägungen desselben Stücks. Die [Höranalysen](../styles/styles.md) dokumentieren, was beim Hören auffällt. Mit der Katzenbrille können daraus fiktive Auftrittsgeschichten entstehen: Eine junge Retro-Synth-Wave-Sängerin trägt trotz Lampenfieber ihre Bridge nahezu allein; in Cinematic Pop hilft eine Duettpartnerin beim großen Finale; in Symphonic Epic Pop könnte einem Tonmeister am Schluss das Chorband entgleiten. Das sind erzählerische Möglichkeiten, keine Behauptungen über die Entstehung der KI-Aufnahmen oder verbindliche neue Besetzungen.
+
+Auch der Zeitpunkt, zu dem eine Requisite erscheint, erzählt etwas: Sie kann schon vor dem Auftritt vorhanden sein, bewusst als Überbleibsel wirken oder erst vor dem sichtbaren Text das entstehende Bühnenbild ankündigen. Welche Variante passt, hängt von der jeweiligen Szene ab. Für die SVG-Bühne gilt zunächst eine reduzierte Ausstattung; der Fundus darf reicher sein.
+
+## Theater über den Auftritt hinaus
+
+Eine persönliche Inspiration stammt vom Waldtheater: Nach der Vorstellung blieb das Gelände geöffnet. Grill, Lagerfeuer, Begegnungen mit den Schauspielern in Kostümen und die Idee eines kleinen kostenlosen Bastelstands im Eingangsbereich machten den Besuch zu mehr als dem eigentlichen Stück. Kinder konnten sich selbst an theaterinspirierten Requisiten versuchen.
+
+Auch das digitale Theater kann einen solchen offenen Charakter bekommen: Fundus, Werkstätten und Begegnungen sind eigenständige Erlebnisse. Ein späterer Bastelbereich ist eine Möglichkeit, keine bereits umgesetzte Funktion. Ebenso bleibt der Kirschbaum eine offene Requisitenidee für Cyber-Tribal.
+
 ## Die Welt darf wachsen
 
 Foyer, Probenraum, Kostümfundus, Werkstätten, Archiv oder Kantine sind mögliche spätere Orte. Keine vollständige Figurenliste, keine Pflicht zur Produktion weiterer Assets. Auch Nebenfiguren brauchen keinen eigenen Song.

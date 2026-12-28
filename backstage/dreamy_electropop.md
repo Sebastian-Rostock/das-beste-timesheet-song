@@ -33,7 +33,11 @@ Weiche mauvefarbene Kapuzen-Strickjacke mit Sternapplikation und pfirsichfarbene
 
 **Fundus und alternative Besetzungen:** Die kuscheligen Hosenanzüge aus der ersten Promptfamilie bleiben als Alternativgarderobe im Fundus. Die große Schwester hat ein eigenes, verwandtes Kostüm; eine separate Galerie oder Bühnenrolle kann später eingerichtet werden.
 
-Das Kostümbild ist noch zu produzieren. Grundlage ist die ausgewählte Ganzkörperfigur; die Varianten werden für die Hauptgarderobe nicht vermischt.
+<img src="../assets/costumes/dreamy_electropop.webp" width="340" alt="Dreamy Electropop – ausgewähltes Kostüm im Fundus">
+
+**Kostümauswahl: 1-1 (28. Dezember 2026).** Farben und flauschige Materialien passen zur Figur. Die langen Strümpfe hängen bereits über dem Regalrand, Katzenohren schmücken sowohl Kleiderbügel als auch Kopfhörerhalter. Der Stern sitzt an der richtigen Seite; die Smartcard darf nicht gespiegelt werden.
+
+- [Kostüm-Bildprompt](../prompts/costumes/dreamy_electropop.md)
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
@@ -53,15 +57,25 @@ Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zus�
 
 ## <img src="../caticons/icons/background.svg" width="20" height="20" alt=""> Bühnenbild
 
+<img src="../assets/backgrounds/dreamy_electropop.webp" width="460" alt="Dreamy Electropop – ausgewähltes Bühnenbild">
+
 **Künstlerisch ausgewählte Variante: 2-1 (26. Dezember 2026).**
 
 Pastellfarbene Blumenterrasse über den Wolken. Der Weg rechts um die Blumen, weitere Blüten hinter der kleinen Mauer und benachbarte Arkaden auf ähnlicher Höhe vermitteln Zugang, Sicherheit und räumliche Tiefe für die kleine Sängerin.
 
 Die spätere technische Komposition und Freigabe bleiben getrennt.
 
+- [Hintergrund-Bildprompt](../prompts/backgrounds/dreamy_electropop.md)
+
 ## <img src="../caticons/icons/typography.svg" width="20" height="20" alt=""> Typografische Expressionen
 
+<img src="../assets/typography/dreamy_electropop-lets_go.webp" width="320" alt="LET’S GO! – Dreamy Electropop">
+
+<img src="../assets/typography/dreamy_electropop-again.webp" width="250" alt="AGAIN? – Dreamy Electropop">
+
 Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter und ruhig.
+
+- [Typografie-Bildprompt für beide Expressionen](../prompts/typography/dreamy_electropop.md)
 
 ## Produktionsstand
 
@@ -69,10 +83,10 @@ Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter u
 |---|---|
 | Cover | Künstlerisch ausgewählt (2-1a) |
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
-| Kostüm | Garderobe spezifiziert; eigenständiges Fundusbild und Render-Prompt offen |
+| Kostüm | Künstlerisch ausgewählt (1-1); Fundusbild und Bildprompt abgelegt |
 | Requisiten | Regie und Auswahlvorschläge dokumentiert |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
-| LET'S GO! / AGAIN? | Regie vorbereitet, einzelne Render-Prompts folgen |
+| LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |
 
 Weitere Freigaben zur Referenznutzung, technischen Eignung und Veröffentlichung sind separat gemäß [FAQA](../prompts/FAQA_GUIDELINES.md) zu dokumentieren.

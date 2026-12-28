@@ -17,6 +17,8 @@ Die Ganzkörperfigur wurde aus dem neuen Cover-Master entwickelt. Sie besitzt ei
 
 ---
 
+[Höranalyse der einzelnen Tracks](../styles/retro_synth_wave.md#höranalyse-der-realisierten-tracks)
+
 ## <img src="../caticons/icons/wardrobe.svg" width="20" height="20" alt=""> Kostümabteilung – Der Fundus
 
 <img src="../assets/costumes/retro_synth_wave.webp" width="460" alt="Schillerndes Retro-Synth-Wave-Kostüm auf einem Holzbügel mit Katzenohren, mit Schuhen, Schmuck und Kopfhörern">

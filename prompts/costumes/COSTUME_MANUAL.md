@@ -21,9 +21,17 @@ Das vollständige Kostüm, seine Materialien, Accessoires und den katzenohrigen 
 
 Erwartetes Ergebnis: ausschließlich ein eigenständiger englischsprachiger Bildprompt als Markdown. Diesen unter `prompts/costumes/retro_synth_wave.md` speichern. Noch kein Bild rendern. Die Referenzen gelten nur innerhalb des beschriebenen Geltungsbereichs. Ein bestehender Prompt einer anderen Musikrichtung darf als Strukturvorlage dienen, nicht als Quelle für Kostüm, Umgebung, Farben oder Figur.
 
+### Exploration in zwei unabhängigen Dimensionen
+
+Für die Kostümauswahl hat sich ein 2×2-Verfahren bewährt: zwei unabhängige Bildprompts aus demselben Generator-Auftrag und denselben freigegebenen Referenzen (erste Ziffer), je zwei unabhängige Bildrenderings pro Prompt (zweite Ziffer). Beispiel: `1-2` ist der zweite Render des ersten Prompts. Ergänzende Buchstaben kennzeichnen nachträgliche Bearbeitungen oder Varianten, sofern im jeweiligen Produktionsprotokoll festgelegt.
+
+Eine Exploration ist auch dann sinnvoll abgeschlossen, wenn 1-1 gewinnt. Die Alternativen ermöglichen eine begründete Wahl; sie sind keine Pflicht zur Verbesserung eines bereits überzeugenden Bildes. Bei späterer Automatisierung ist 3×3 eine mögliche Erweiterung, keine Voraussetzung. Die künstlerische Auswahl bleibt beim Menschen. Private Alternativen und ihre Prompts sichern; der kanonische öffentliche Bildprompt dokumentiert die ausgewählte Produktion, ohne die verworfenen Varianten zwingend mitzuveröffentlichen.
+
 ### Hauptgarderobe und erweiterter Fundus
 
-Das kanonische Fundusbild zeigt die tatsächlich ausgewählte Kleidung einschließlich Schuhe und Accessoires in nachvollziehbarer Aufhängung. Die Kleidung darf ungetragen andere Falten werfen, ihr Schnitt, Material und ihre wesentlichen Details bleiben jedoch erhalten.
+Das kanonische Fundusbild zeigt die tatsächlich ausgewählte Kleidung einschließlich Schuhe und Accessoires in nachvollziehbarer Aufhängung. Die Kleidung darf ungetragen andere Falten werfen, ihr Schnitt, Material und ihre wesentlichen Details bleiben jedoch erhalten. Hängende Kleidung folgt der Schwerkraft; die Aufhängung ist funktional. Hosen und Oberteile dürfen nebeneinander hängen, wenn das zu Maßstab, Charakter oder Stimmung besser passt. Handschuhe müssen zur tatsächlichen Pfotenanatomie passen. Asymmetrische Details (Stern, Verschluss, Schmuck) und Chipseite bzw. Format der Smartcard prüfen; eine globale Spiegelung ist dafür kein pauschales Korrekturmittel.
+
+Der Schrank ist Bestandteil des Theaters, kein isolierter Ausstellungskasten. Dezente Einblicke in Schminkplätze, benachbarte Garderoben, Werkstatt oder Requisitenkisten sind willkommen, sofern das Kostüm die Hauptsache bleibt. Stoff darf sich glaubwürdig über den Schrankrand hinaus ausbreiten. Schmucktabletts, Kästchen, Truhen, Regale und Kopfhörerhalter dürfen konstruktiv katzenisiert werden; dezente Ornamentik aus der jeweiligen Musikwelt darf auch am Mobiliar auftauchen. Funktionalität und gemeinsame warme Materialwelt bleiben erhalten. Nicht jeder Gegenstand muss katzenisiert sein, und hierfür werden keine neuen Gegenstände erzwungen.
 
 Schöne, nicht ausgewählte Kostümvarianten können in einer zusätzlichen Fundusszene auf einem Kleiderständer mit dazugehörigen Schuhen erscheinen. Sie können aus vergangenen oder zukünftigen Aufführungen stammen, als Proben- oder Ersatzkostüm dienen oder zu einer anderen Besetzung gehören. Die Auswahl der dafür zugelassenen Referenzen erfolgt ausdrücklich; die Hauptgarderobe wird nicht aus unkontrolliert vermischten Varianten rekonstruiert.
 
@@ -42,7 +50,7 @@ Den Inhalt von [`prompts/render-queries/costumes.txt`](../render-queries/costume
 
 ## Auswahl, Prüfung und Ablage
 
-- Zunächst bis zu zwei unabhängige Renderings mit demselben Prompt und denselben freigegebenen Referenzen erzeugen; ein überzeugendes erstes Ergebnis genügt.
+- Bei Exploration das 2×2-Verfahren aus Schritt 1 anwenden; für eine gezielte Wiederholung genügt ein überzeugender Render.
 - Kostümtreue und Zubehör prüfen: Schwerkraft, funktionierende Aufhängung, sichtbare Katzenohren und anatomisch passende Handschuhe, sofern vorhanden. Die Kulisse darf als Fundus sichtbar bleiben.
 - Nur geeignete Ergebnisse zur Referenznutzung bzw. Veröffentlichung freigeben; die [FAQA-Richtlinien](../FAQA_GUIDELINES.md) und bei Bedarf das [Asset-Prüfprotokoll](../ASSET_REVIEW_TEMPLATE.md) verwenden.
 - Unbearbeitetes Masterbild, alternative Renderings und gegebenenfalls Promptvarianten im privaten Produktionsarchiv sichern. Keine abgelehnten Bilder als neue Referenzen verwenden.

@@ -40,9 +40,9 @@ Das Intro steht im Sprechgesang. Ein Mann führt mit einfacher Melodie durch den
 
 ## Hinter den Kulissen
 
-<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/deutschpunk.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/deutschpunk.md)** – ausgewählte Besetzung, Kostümfundus, Bühnenbild, Expressionen und Requisitenregie.
 
-Cover (1-1) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover, Ganzkörperfigur, Kostüm (2-2), Hintergrund und beide Expressionen sind abgelegt. Weitere Requisiten werden nach Bedarf entwickelt. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 

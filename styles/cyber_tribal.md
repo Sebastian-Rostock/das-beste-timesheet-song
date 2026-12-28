@@ -6,7 +6,7 @@
 
 ## Musikalische Identität und Inszenierung
 
-Sanfte Melodien und eine klare gesungene Frauenstimme begegnen treibenden Taiko-geprägten Rhythmen. Im ersten Track verändern sich an einer wichtigen Textstelle die instrumentale Stimmung und die Stimme wechselt zu einem ernsten gesprochenen Ausdruck; das lang melodisch gezogene Outro lässt den Erfolg nachklingen. Im zweiten Track wird auch der ernste vokale Part melodisch – die Stimme lässt sich gewissermaßen vom Beat anstecken.
+Sanfte Melodien und Frauenstimmen begegnen treibenden Taiko-geprägten Rhythmen. Ohrnaher Sprechgesang und technisch wirkende Chorantworten verbinden Musik und Ritual; die beiden Varianten setzen unterschiedliche melodische Akzente.
 
 Die Sängerin lächelt mit geschlossenen Augen, während sie die Smartcard an einem zeremoniellen Terminal präsentiert. Kirschblüten, Taiko-Trommeln und japanisch inspirierte Architektur verbinden Nachtblau, Kupfergold und gedecktes Rot mit ruhiger, technischer Erhabenheit.
 
@@ -17,6 +17,22 @@ Die Sängerin lächelt mit geschlossenen Augen, während sie die Smartcard an ei
 
 Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arrangement können voneinander abweichen. Kleine Abweichungen zwischen gesungenem und vorgesehenem Text sind möglich.
 
+## Höranalyse der realisierten Tracks
+
+Die [Style-Tags](../prompts/music/cyber_tribal.md) dokumentieren die musikalische Vorgabe. Die folgenden persönlichen Hörbeobachtungen beschreiben die realisierten Versionen; kursiv gekennzeichnete Theaterdeutungen sind fiktive Lesarten.
+
+Die musikalische Idee entstand in Anlehnung an die ritualhafte Stimmung des Anime-Intros von *Ghost in the Shell*. Hier begegnen sich ohrnaher Gesang, ritualhafte Wiederholung und treibende Trommeln.
+
+### Track 1
+
+Eine weiche Frauenstimme eröffnet melodisch. Die beiden Verse bewegen sich in einer langsam schwingenden Melodie. Im Refrain verändert sich der Tempoeindruck zur Betonung; „Fraunhofer rockt“ erklingt im Chor. Die Zeile über das beste Timesheet wechselt in einen ohrnahen, beinahe geflüsterten Sprechgesang. Die Bridge erreicht bei „Ab geht’s“ eine hohe, lange Note; im weiteren Refrain wirkt der Chor monoton und technisch verfremdet. Im Outro werden die Zeilen melodisch lang gezogen.
+
+### Track 2
+
+Eine Frauenstimme beginnt mit melodischen „oh“- und „ah“-Vokalisen. Der erste Vers wirkt ohrnah und beinahe geflüstert. Ein monotoner, technisch wirkender Chor trägt die Hey-Ho-Einwürfe. Die Melodie bleibt im gesamten Stück vorhanden, aber mit kleinem Tonumfang und wenigen verschiedenen Tönen. Ritualhafter Sprechgesang und die durchgehend treibenden Trommeln bestimmen den Eindruck. Im Outro verstummen die Trommeln; die Instrumente klingen aus und der Text wird lockerer gesprochen.
+
+*Mit der Katzenbrille:* Das Ritual ist geschafft.
+
 ## Produktion & Making-of
 
 - <img src="../caticons/icons/music-prompt.svg" width="20" height="20" alt=""> [Musikprompt](../prompts/music/cyber_tribal.md)
@@ -26,9 +42,9 @@ Die Varianten teilen dieselbe musikalische Identität; Gesang, Betonung und Arra
 
 ## Hinter den Kulissen
 
-<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/cyber_tribal.md)** – ausgewählte Besetzung, Figurenspezifikation und geplanter Fundus.
+<img src="../caticons/icons/backstage.svg" width="20" height="20" alt=""> **[Ein Blick hinter die Kulissen](../backstage/cyber_tribal.md)** – ausgewählte Besetzung, Kostümfundus, Bühnenbild, Expressionen und Requisitenregie.
 
-Cover (1-2) und Ganzkörperfigur (1-2) künstlerisch ausgewählt; Kostümfundus, Requisiten, Hintergrund und Expressionen folgen. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
+Cover, Ganzkörperfigur, Kostüm (2-2), Hintergrund und beide Expressionen sind abgelegt. Weitere Requisiten werden nach Bedarf entwickelt. Die Freigabe zur Referenznutzung und Veröffentlichung ist getrennt nach FAQA zu dokumentieren.
 
 ---
 
