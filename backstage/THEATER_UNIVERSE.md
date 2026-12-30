@@ -81,6 +81,25 @@ Eine persönliche Inspiration stammt vom Waldtheater: Nach der Vorstellung blieb
 
 Auch das digitale Theater kann einen solchen offenen Charakter bekommen: Fundus, Werkstätten und Begegnungen sind eigenständige Erlebnisse. Ein späterer Bastelbereich ist eine Möglichkeit, keine bereits umgesetzte Funktion. Die beiden ausgewählten Cyber-Tribal-Kirschbäume zeigen bereits, wie eine Requisite zugleich Bühnenobjekt und Dekoration sein kann.
 
+## Künstler auch jenseits der Bühne
+
+Die Kätzchen haben Interessen, die nicht mit der letzten Zugabe enden. Im Lazrpop-Fundus steht ein Arcade-Automat für Einzelspiel und persönliche Übung; die Spielekonsole ermöglicht gemeinsames Spielen und stärkt den Zusammenhalt. Musik, Tanz, Malerei, Gespräche, Fellstyling, Blumenschmuck, Origami, Nähen, Holzspielzeug, Schnitzen, Metall- und Steinskulpturen, Keramik, Glasgestaltung und andere kreative und handwerkliche Tätigkeiten können weitere kleine Szenen anregen. In der Werkstatt könnte eine Katze an einer Skulptur arbeiten, während andere in der Garderobe gemeinsam Spaß haben. Künstler und Requisiteure dürfen vielseitig sein; auf eine einzelne Tätigkeit wird niemand festgelegt.
+
+Die Kätzchen dürfen Neues entdecken, Fähigkeiten entwickeln, experimentieren, voneinander lernen und Werke schaffen, in denen sich ihre Persönlichkeit ausdrückt. Auch die dabei entstehenden Gegenstände können Teil der Theaterwelt werden, Räume schmücken, verschenkt, gemeinsam genutzt oder zu Erinnerungsstücken werden. Die genannten Tätigkeiten sind bewusst nicht abschließend. Die Vielfalt menschlicher Kreativität und persönlicher Entfaltung ist eine Inspirationsquelle für das Theateruniversum.
+
+Diese möglichen Szenen entstehen aus der gemeinsamen kreativen Erfahrung und den vorhandenen Figuren, nicht aus einer Pflicht, alle denkbaren Hobbys als neue Musikwelt oder als zusätzliches Asset anzulegen. Licht, Materialsprache, sichtbare Nutzungsspuren und wiedererkennbare Gegenstände verbinden die Orte.
+
+## Zwei Formen der Inszenierung
+
+Der modulare Fundus und spätere gerenderte Backstage-Erlebniswelten folgen demselben visuellen Kanon, aber nicht denselben technischen Anforderungen:
+
+- Auf der SVG-Bühne sind freigestellte, platzierbare Assets mit passenden Kontaktpunkten, Perspektiven, Licht und Maßstab nötig.
+- Im Fundus ist auch ein Gegenstand wertvoll, dessen Einzelansicht nicht zur aktuellen Bühne passt.
+- Für ein zusammenhängendes Szenenrendering können ausgewählte Props oder Möbel als Referenz dienen. Der Generator darf ihre Ausrichtung, Perspektive und Beleuchtung aus dem neuen Raum ableiten, sofern die gestalterische Identität und plausible Funktion erhalten bleiben.
+- Die beiden Orchesterstuhl-Varianten aus [Symphonic Epic Pop](symphonic_epic_pop.md) bleiben erhalten. Daraus entsteht keine Verpflichtung, jedes Möbel oder jeden Gegenstand in allen erdenklichen Richtungen vorab zu rendern.
+
+Die erste Fundusrunde deckt alle elf Musikwelten ab. Kleine Erlebnisse in Garderobe, Probenraum, Werkstatt, Kantine oder Spielecke sind eine mögliche künftige Erweiterung, keine bereits fertiggestellte Website-Funktion.
+
 ## Die Welt darf wachsen
 
 Foyer, Probenraum, Kostümfundus, Werkstätten, Archiv oder Kantine sind mögliche spätere Orte. Keine vollständige Figurenliste, keine Pflicht zur Produktion weiterer Assets. Auch Nebenfiguren brauchen keinen eigenen Song.

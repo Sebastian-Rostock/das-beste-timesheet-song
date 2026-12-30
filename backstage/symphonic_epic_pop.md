@@ -41,16 +41,61 @@ Elfenbeinfarbenes mehrlagiges Festgewand mit goldener floraler Stickerei, nachvo
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Nachtblaue Karte mit goldener Lorbeerornamentik. |
-| `music_stand` | Notenständer mit Notenbuch | Musikalisch | Schlichter funktionaler Ständer mit offenem Buch; keine lesbaren fremden Noten. |
-| `violin` | Violine | Musikalisch | Warmes Holz und glaubwürdige Instrumentenform. |
-| `conductor_podium` | Dirigentenpult | Szenisch, optional | Eigenständiges, standfestes Pult für die spätere Besetzung. |
+Cello, Chormappe, Taktstock, Dirigentenpodest und Orchesterstühle erweitern das Zusammenspiel von Chor, Einzelstimmen und Orchester. Die Smartcard bleibt das zentrale Motiv. Die Ausstattung ist an der musikalischen und visuellen Welt orientiert, nicht als vollständige Auflistung der tatsächlich hörbaren Instrumente zu verstehen.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `symphonic_epic_pop-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/symphonic_epic_pop-smartcard-2-2.webp" width="340" alt="Smartcard – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Überzeugende Karte für die Musikwelt.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/symphonic_epic_pop-smartcard-2.md)
+
+### Cello – Musical Prop
+
+<img src="../assets/props/symphonic_epic_pop-cello-2-2.webp" width="340" alt="Cello – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Wertige Materialwirkung.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-cello-direction.txt) · [Bildprompt 2](../prompts/props/symphonic_epic_pop-cello-2.md)
+
+### Chormappe – Musical Prop
+
+<img src="../assets/props/symphonic_epic_pop-choir_folder-1-1.webp" width="340" alt="Chormappe – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Plausible Chormappe.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-choir_folder-direction.txt) · [Bildprompt 1](../prompts/props/symphonic_epic_pop-choir_folder-1.md)
+
+### Taktstock – Musical Prop
+
+<img src="../assets/props/symphonic_epic_pop-conductor_baton-1-1.webp" width="340" alt="Taktstock – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Stimmig im Zusammenspiel mit dem Cello.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-conductor_baton-direction.txt) · [Bildprompt 1](../prompts/props/symphonic_epic_pop-conductor_baton-1.md)
+
+### Dirigentenpodest – Scenic Prop
+
+<img src="../assets/props/symphonic_epic_pop-conductor_podium-2-2.webp" width="340" alt="Dirigentenpodest – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Plausible Höhe, Sicherung und Nutzungsspuren.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-conductor_podium-direction.txt) · [Bildprompt 2](../prompts/props/symphonic_epic_pop-conductor_podium-2.md)
+
+### Orchesterstuhl – Scenic Prop
+
+<img src="../assets/props/symphonic_epic_pop-orchestra_chair-1-1.webp" width="260" alt="Orchesterstuhl – Auswahl 1-1"> <img src="../assets/props/symphonic_epic_pop-orchestra_chair-2-2.webp" width="260" alt="Orchesterstuhl – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-1, 2-2.** 1-1: Ruhiges, überzeugendes Möbel. 2-2: Zusätzlich ausgewählte Variante; ihr Einsatz bleibt offen.
+
+[Regievorgabe](../prompts/props/symphonic_epic_pop-orchestra_chair-direction.txt) · [Bildprompt 1](../prompts/props/symphonic_epic_pop-orchestra_chair-1.md) · [Bildprompt 2](../prompts/props/symphonic_epic_pop-orchestra_chair-2.md)
+
+Die Größe der Inszenierung entsteht auch aus dem Zusammenspiel vieler kleiner Künstler. Chormappe, Taktstock, Podium und Orchestermöbel lassen Proben und gemeinsame Arbeit erahnen. Notenpulte, Violinen, Waldhorn und Pauke aus [Cinematic Pop](cinematic_pop.md) können bei Bedarf wiederverwendet werden. Beide Orchesterstuhl-Ansichten bleiben im Fundus, ohne dass für jedes weitere Möbelstück mehrere Perspektiven hergestellt werden müssen.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Mitgeführte Gegenstände werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -83,7 +128,7 @@ Würdevolle goldene Serifenschrift mit feiner Ornamentik; AGAIN? kleiner und ruh
 | Cover | Künstlerisch ausgewählt (1-1) |
 | Figur | Künstlerisch ausgewählt (2-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 7 Assets (6 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (2b-2); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

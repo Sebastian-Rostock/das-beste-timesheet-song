@@ -599,6 +599,24 @@ Nach Retro-Synth-Wave und Arabian Trap sind nun auch die Requisiten für Cyber-T
 
 Die kleine Geschichte des Musikers, der vor dem Auftritt zur Kantine geht, entstand aus einer praktischen Frage der Platzierung einer Rahmentrommel. So können Gestaltung, praktische Montage und Erzählung einander ergänzen. Das Theater wird gemütlich, auch wenn gerade keine Katze im Rampenlicht steht.
 
+## Der Fundus ist kein Selbstzweck – 30. Dezember 2026
+
+Mit Deutschpunk, Dreamy Electropop, Lazrpop, Neon-Synth-Wave und Symphonic Epic Pop ist die erste Requisitenrunde aller elf realisierten Musikwelten abgeschlossen. 32 weitere Einzelassets erweitern den [Fundus](../backstage/README.md) auf insgesamt 70 Bilder (57 Requisitentypen innerhalb der jeweiligen Musikwelten). Die [Bestandsaufnahme](ASSET_INVENTORY.md) dokumentiert den geprüften Dateibestand; die einzelnen Garderoben bewahren die Auswahlgründe und Originalnummern.
+
+Das automatisierte Erzeugen der jeweils zwei Promptvarianten und zwei Renderings unterstützt die kleine Exploration, nicht die Auswahl selbst. Perspektive, Gebrauchsspuren, mechanische Plausibilität, die Möglichkeit einer glaubwürdigen Ablage und das Licht sind zunehmend wichtig. Neutraler beleuchtete Punk-Instrumente bieten mehr Freiheit für die spätere Lichtregie. Dreamy Electropop zeigt, wie ein gleichmäßig beleuchtetes Instrument eine weitere Platzierungsoption eröffnet; Neon-Synth-Wave, wie eine Lichtsäule zu neuen musikalischen Experimenten anregen kann. Die Musik inspiriert Bilder, und Bilder inspirieren Musik. Die zweite Orchesterstuhl-Variante bleibt bewusst erhalten, ohne dass künftig jedes Möbelstück aus mehreren Blickrichtungen als Einzelasset entstehen muss.
+
+Mit Arcade und Spielekonsole kommt eine andere Seite der Künstler zum Vorschein: die Freude an persönlicher Übung und am gemeinsamen Spiel. Die Kätzchen können nach dem Auftritt auch malen, tanzen, reden, sich gegenseitig frisieren, Blumen binden, Origami falten, nähen, Holzspielzeug basteln, schnitzen, Metallskulpturen schweißen, Steinskulpturen erschaffen oder anderen gestalterischen und handwerklichen Tätigkeiten nachgehen. Sie können Neues ausprobieren, Fähigkeiten entwickeln, voneinander lernen und Werke schaffen, in denen sich ihre Persönlichkeit ausdrückt. Diese Beispiele sind bewusst nicht abschließend. Die Vielfalt menschlicher Kreativität und persönlicher Entfaltung ist eine Inspirationsquelle für das Theateruniversum. Aus dem Anlass der Zeiterfassung ist in kurzer Zeit ein gemeinsames Abenteuer geworden, dessen Welt organisch aus den bisherigen Ideen herauswächst.
+
+Das [Theateruniversum](../backstage/THEATER_UNIVERSE.md) unterscheidet künftig zwischen modularen Bühnenassets und möglichen gerenderten Backstage-Erlebniswelten. Ein Gegenstand darf dort als gestalterische Referenz dienen, auch wenn seine vorhandene Einzelansicht für die SVG-Bühne ungeeignet ist. Die vorhandenen Assets bilden keinen vollständigen Katalog sämtlicher Gegenstände aus sämtlichen Blickrichtungen. Die Geschichten, Orte und Perspektiven dürfen sich weiterentwickeln, ohne eine neue Produktionspflicht auszulösen.
+
+## Vom Geometrieversuch zum Regiepult – 30. Dezember 2026
+
+Im privaten Entwicklungsbereich liegen der Ensemble-Prototyp 06 und die eigenständige Geometriestudie Regiepult 01 vor. Die elf Darsteller können im gemeinsamen Bühnenraum betrachtet werden; das Regiepult erlaubt die Abstimmung von Bühnenrahmen, Fußlinie, Figurenhöhe, Hintergrunddeckung und seitlicher Reserve mit speicherbarer JSON-Konfiguration. Es ersetzt die funktionierende SVG-Engine noch nicht.
+
+Die nächste Entwicklungsrichtung ergibt sich aus der gemeinsamen Regiearbeit: ein Editor, der die gestalterischen Einstellungen live zugänglich macht und eine reproduzierbare Konfiguration an Generator beziehungsweise SVG-Engine übergibt. Reihenfolge der Musikwelten, Requisitenpositionen und Lichtgestaltung sollen dabei mit der Geometrie zusammenspielen. Harmonische Farbfolgen ebenso wie bewusste Kontraste können erprobt werden; eine endgültige Reihenfolge ist noch nicht entschieden. Auch die Frage einer Beleuchtung der Requisitenoberfläche, nicht nur ihres Saums und ihrer Aura, gehört in diese nächste Untersuchung. Die [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) hält Ziel und Prüfgrenzen fest.
+
+Die Bild- und Textdokumentation wird abgeschlossen, bevor die Arbeit an Engine und Regiepult weitergeht. Die neuen technischen Funktionen sind noch nicht umgesetzt.
+
 [Zur Dokumentation](README.md) · [Zum Hauptprojekt](../README.md)
 
 ---

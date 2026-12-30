@@ -43,17 +43,61 @@ Weiche mauvefarbene Kapuzen-Strickjacke mit Sternapplikation und pfirsichfarbene
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Rosa-pfirsichfarben mit Chip, Herzschlaglinie und Häkchen. |
-| `cup` | Tasse | Atmosphärisch | Warme Keramiktasse mit dezentem Motiv; optional ohne separate Dampfeffekte. |
-| `orb_lamp` | Globuslampe | Atmosphärisch | Weich glühende Kugellampe statt grellem Neon. |
-| `launchpad` | Launchpad | Musikalisch | Kompaktes Pad-Controller-Gerät mit sanft beleuchteten Tasten. |
-| `headphones` | Kopfhörer | Musikalisch, Fundus | Gepolsterte rosa-lila Kopfhörer, separat für den Fundus. |
+Die warme Smartcard, die weich gepolsterten Kopfhörer und die Kugellampe knüpfen an Kostüm und Bühnenwelt an. Launchpad und Analogsynthesizer erweitern die musikalische Ausstattung; die Tasse gehört ebenso selbstverständlich in den gemütlichen Fundus.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `dreamy_electropop-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/dreamy_electropop-smartcard-1-1.webp" width="340" alt="Smartcard – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Die wärmste und schönste Variante; die zweite Promptfamilie hat perspektivische Schwächen.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-smartcard-direction.txt) · [Bildprompt 1](../prompts/props/dreamy_electropop-smartcard-1.md)
+
+### Analogsynthesizer – Musical Prop
+
+<img src="../assets/props/dreamy_electropop-analog_synth-1-1.webp" width="340" alt="Analogsynthesizer – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Gleichmäßig beleuchtet. Eine Spiegelung in der Engine ist als Platzierungsoption denkbar, sofern Bedienelemente und Motiv dadurch nicht sachlich falsch werden.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-analog_synth-direction.txt) · [Bildprompt 1](../prompts/props/dreamy_electropop-analog_synth-1.md)
+
+### Tasse – Atmospheric Prop
+
+<img src="../assets/props/dreamy_electropop-cup-1-1.webp" width="340" alt="Tasse – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Hübsche, glaubwürdige Ansicht; bei den anderen Varianten stimmen Seiten- und Aufsicht teilweise nicht überein.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-cup-direction.txt) · [Bildprompt 1](../prompts/props/dreamy_electropop-cup-1.md)
+
+### Kopfhörer – Musical Prop
+
+<img src="../assets/props/dreamy_electropop-headphones-2-1.webp" width="340" alt="Kopfhörer – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Nicht deformiert, überzeugende Ausrichtung.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-headphones-direction.txt) · [Bildprompt 2](../prompts/props/dreamy_electropop-headphones-2.md)
+
+### Launchpad – Musical Prop
+
+<img src="../assets/props/dreamy_electropop-launchpad-2-2.webp" width="340" alt="Launchpad – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Überzeugende Gesamtgestaltung.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-launchpad-direction.txt) · [Bildprompt 2](../prompts/props/dreamy_electropop-launchpad-2.md)
+
+### Kugellampe – Atmospheric Prop
+
+<img src="../assets/props/dreamy_electropop-orb_lamp-2-2.webp" width="340" alt="Kugellampe – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Mehr Kontrast; die Perspektive passt eher in den Bühnenhintergrund.
+
+[Regievorgabe](../prompts/props/dreamy_electropop-orb_lamp-direction.txt) · [Bildprompt 2](../prompts/props/dreamy_electropop-orb_lamp-2.md)
+
+Der flauschige Kostümfundus, sanftes Licht, eine Tasse und elektronische Instrumente lassen nicht nur eine Aufführung, sondern auch einen gemütlichen Ort zum Komponieren und Verweilen entstehen. Die Kugellampe kann zugleich eine Requisite und eine sichtbare Lichtquelle sein.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Mitgeführte Gegenstände werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -86,7 +130,7 @@ Leicht geschwungene, weiche Glühschrift in warmem Rosa/Creme; AGAIN? dezenter u
 | Cover | Künstlerisch ausgewählt (2-1a) |
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (1-1); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 6 Assets (6 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

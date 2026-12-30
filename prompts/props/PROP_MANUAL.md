@@ -74,6 +74,14 @@ Ein Prompt kann mehrere brauchbare Renderings in unterschiedlichen Ausrichtungen
 
 Große szenische Requisiten (z. B. Taiko-Trommel, Klavier, Standarte oder Terminal) dürfen funktional notwendige Standfüße oder Gestelle beinhalten. Diese sind Teil des Objekts, keine zusätzliche Präsentationshalterung. Boden und Bodenschatten bleiben getrennt. Bei Bedarf diese Vorgabe als konkrete Regie dem Render-Auftrag anhängen; ein textlich eingebettetes Objekt wird nicht zusätzlich als separate Requisite an derselben Position platziert.
 
+### Einzelasset und gerenderte Erlebniswelt
+
+Ein freigestelltes Einzelasset ist für die modulare SVG-Montage entwickelt, darf aber auch ausschließlich im Fundus verwendet werden. Bei einer späteren zusammenhängend gerenderten Backstage-Szene kann ein ausgewähltes Objekt als Designreferenz dienen. Perspektive, Lage und Beleuchtung dürfen der Szene entsprechend neu erzeugt werden; Wiedererkennbarkeit und plausible Handhabung sind anschließend zu prüfen. Es besteht kein Bedarf, alle Möbel in mehreren Blickrichtungen vorzuproduzieren. Zusätzliche Varianten werden nur dann ausgewählt, wenn sie einen gestalterischen oder funktionalen Mehrwert bieten.
+
+Neutral beleuchtete Objekte schaffen mehr Freiheit bei der späteren Lichtmontage. Eigenlicht und materialtypische Reflexe dürfen sichtbar bleiben. Die Requisitendatei selbst bleibt unangetastet, wenn Licht, Aura oder Kontaktschatten in der Engine erprobt werden. Spiegelungen sind nur dann sinnvoll, wenn Motiv, Bedienelemente, funktionale Asymmetrie und Lichtrichtung glaubwürdig bleiben.
+
+Liefert der Renderer innerhalb eines Auftrags unverlangt zwei brauchbare Alternativen, kann ein Buchstabensuffix die zusätzliche Variante kenntlich machen (z. B. `1-1a`, `1-1b`). Die beiden Dimensionen der Exploration bleiben Promptfamilie und unabhängiges Rendering. Eine größere Matrix (etwa 3×3) ist ein Werkzeug bei erwartbarer zusätzlicher Varianz, kein Qualitätsmaß für die Anzahl der Ergebnisse.
+
 [Zur Produktionsübersicht](../README.md)
 
 **MIAU.**

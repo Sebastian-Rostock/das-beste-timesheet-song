@@ -18,7 +18,7 @@ Die folgenden Dokumente beschreiben die gemeinsame Identität des Projekts und d
 | [SVG-Architektur](../ensemble/SVG_ARCHITECTURE.md) | Interaktive Bühne, Masken, Kamera und Fokus |
 | [CATICONS Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Katzenisierte Piktogramme und Ohrenspezifikation |
 
-Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl. Persönliche Hörnotizen liegen nun für alle elf realisierten Musikrichtungen vor. Die individuellen Hörnotizen zu allen 32 regulären Tracks stehen auf den jeweiligen [Musikseiten](../styles/README.md); die Backstage-Seiten greifen ihre Bedeutung für die musikalische und visuelle Regie auf.
+Die [Ensemble-Galerie](../backstage/README.md) dokumentiert die abgeschlossene künstlerische Figurenauswahl und die erste vollständige Requisitenrunde mit 70 Einzelassets. Persönliche Hörnotizen liegen nun für alle elf realisierten Musikrichtungen vor. Die individuellen Hörnotizen zu allen 32 regulären Tracks stehen auf den jeweiligen [Musikseiten](../styles/README.md); die Backstage-Seiten greifen ihre Bedeutung für die musikalische und visuelle Regie auf.
 
 Die vollständige Dokumentationspflicht bleibt freiwillig.
 

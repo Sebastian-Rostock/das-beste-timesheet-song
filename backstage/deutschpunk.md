@@ -43,15 +43,53 @@ Ausgefranste Jeansweste mit Schachbrett- und Sternbuttons, schwarzes Motivshirt 
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Rotes Katzenmotiv, goldener Chip, cremefarbene Karte. |
-| `microphone` | Mikrofon | Musikalisch | Schwarzes Kabelmikrofon, separat für den Fundus; nicht doppelt in derselben Pose. |
-| `amplifier` | Gitarrenverstärker | Musikalisch | Gebrauchter schwarzer Verstärker, keine Marken; Clubpatina. |
+Smartcard und Kabelmikrofon greifen das Cover auf; E-Gitarre, Verstärker und Bühnenmonitor erweitern den rauen Club um die musikalische Arbeit hinter dem Auftritt. Die Style-Tags geben dafür Anhaltspunkte, ohne die konkrete Instrumentierung der fertigen Tracks festzulegen.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `deutschpunk-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/deutschpunk-smartcard-2-1.webp" width="340" alt="Smartcard – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Die Spitzen machen die Karte frecher. 1-2 erinnert stärker an das Cover, 2-1 passt besser zur rebellischen Eigenart des Fundus.
+
+[Regievorgabe](../prompts/props/deutschpunk-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/deutschpunk-smartcard-2.md)
+
+### Gitarrenverstärker – Musical Prop
+
+<img src="../assets/props/deutschpunk-amplifier-2-2.webp" width="340" alt="Gitarrenverstärker – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Neutraleres Licht; dadurch unabhängig von einer konkreten Lichtstimmung einsetzbar.
+
+[Regievorgabe](../prompts/props/deutschpunk-amplifier-direction.txt) · [Bildprompt 2](../prompts/props/deutschpunk-amplifier-2.md)
+
+### E-Gitarre – Musical Prop
+
+<img src="../assets/props/deutschpunk-electric_guitar-1-2.webp" width="340" alt="E-Gitarre – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-2.** Ebenfalls neutrales Licht; gut für wechselnde Positionen und Lichtstimmungen.
+
+[Regievorgabe](../prompts/props/deutschpunk-electric_guitar-direction.txt) · [Bildprompt 1](../prompts/props/deutschpunk-electric_guitar-1.md)
+
+### Kabelmikrofon – Musical Prop
+
+<img src="../assets/props/deutschpunk-microphone-1-1.webp" width="340" alt="Kabelmikrofon – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Liegt glaubwürdig flach. Kabel und Stecker der zweiten Promptfamilie schienen teilweise zu schweben.
+
+[Regievorgabe](../prompts/props/deutschpunk-microphone-direction.txt) · [Bildprompt 1](../prompts/props/deutschpunk-microphone-1.md)
+
+### Bühnenmonitor – Musical Prop
+
+<img src="../assets/props/deutschpunk-stage_monitor-1-1.webp" width="340" alt="Bühnenmonitor – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Als Lautsprecher eindeutig erkennbar.
+
+[Regievorgabe](../prompts/props/deutschpunk-stage_monitor-direction.txt) · [Bildprompt 1](../prompts/props/deutschpunk-stage_monitor-1.md)
+
+Ein kleiner, bespielter Club braucht keine makellose Ausstattung. Verstärker, Gitarre und Monitor bilden einen glaubwürdigen Arbeitsraum; das Kabelmikrofon darf nach der Probe auch einmal herumliegen. Neutrales Licht lässt bei der späteren Montage bewusst Raum für die Lichtregie.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Mitgeführte Gegenstände werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -84,7 +122,7 @@ Abgerissene Papierflächen, kräftiges Rot und Creme, handgemachter Pinselstrich
 | Cover | Künstlerisch ausgewählt (1-1) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (2-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 5 Assets (5 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

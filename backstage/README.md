@@ -44,8 +44,13 @@ Hier warten die Instrumente und übrigen Requisiten auf ihren nächsten Einsatz.
 | <img src="../assets/props/cyber_tribal-cherry_tree-2-2.webp" width="130" alt="Cyber-Tribal – Requisite"> | **[Cyber-Tribal](cyber_tribal.md)** – Smartcard, Kirschbäume, Taiko und Terminal | 5 |
 | <img src="../assets/props/desert_dream_pop-oud-2-2.webp" width="130" alt="Desert Dream Pop – Requisite"> | **[Desert Dream Pop](desert_dream_pop.md)** – Smartcard, Teppich, Qanun, Oud und Bodenkissen | 6 |
 | <img src="../assets/props/deutschpop_rock-bass_guitar-1-2.webp" width="130" alt="Deutschpop-Rock – Requisite"> | **[Deutschpop-Rock](deutschpop_rock.md)** – Smartcard, Klavier, Schlagzeug, E-Bässe, Verstärker und Flightcases | 9 |
+| <img src="../assets/props/deutschpunk-electric_guitar-1-2.webp" width="130" alt="Deutschpunk – Requisite"> | **[Deutschpunk](deutschpunk.md)** – Smartcard, Kabelmikrofon, Gitarrenverstärker, E-Gitarre und Bühnenmonitor | 5 |
+| <img src="../assets/props/dreamy_electropop-orb_lamp-2-2.webp" width="130" alt="Dreamy Electropop – Requisite"> | **[Dreamy Electropop](dreamy_electropop.md)** – Smartcard, Analogsynthesizer, Launchpad, Kopfhörer, Kugellampe und Tasse | 6 |
+| <img src="../assets/props/lazrpop-arcade-2-2.webp" width="130" alt="Lazrpop – Requisite"> | **[Lazrpop](lazrpop.md)** – Smartcard, Arcade-Automat, Spielekonsole, Kopfhörer, Lightstick, Sampler und Funkmikrofon | 7 |
+| <img src="../assets/props/neon_synth_wave-light_column-1-1.webp" width="130" alt="Neon-Synth-Wave – Requisite"> | **[Neon-Synth-Wave](neon_synth_wave.md)** – Smartcard, Goggles, Kopfhörer, Lichtsäule, Synthesizer und Stadtpflanzgefäße | 7 |
+| <img src="../assets/props/symphonic_epic_pop-cello-2-2.webp" width="130" alt="Symphonic Epic Pop – Requisite"> | **[Symphonic Epic Pop](symphonic_epic_pop.md)** – Smartcard, Cello, Chormappe, Taktstock, Dirigentenpodest und Orchesterstühle | 7 |
 
-**38 künstlerisch ausgewählte Einzelassets in sechs Musikwelt-Fundusgruppen.** Fünf weitere Genres warten auf ihre Requisitenrunde. Die gezählten Varianten sind nicht gleichbedeutend mit 38 unterschiedlichen Objekttypen. Die SVG-Montage ist ein eigener Arbeitsschritt.
+**70 künstlerisch ausgewählte Einzelassets (57 Requisitentypen) in elf Musikwelt-Fundusgruppen.** Die erste Fundusrunde ist abgeschlossen. Mehrere Varianten können unterschiedliche Gebrauchszustände, Ausrichtungen oder Ausführungen eines Gegenstands zeigen. Die SVG-Montage ist ein eigener Arbeitsschritt.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md) · [Theateruniversum](THEATER_UNIVERSE.md)
 

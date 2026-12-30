@@ -43,15 +43,61 @@ Violette, locker ausgestellte Hose mit cyanfarbenen Seitenlinien, holografische 
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Dunkle Karte mit goldfarbenem Chip und diagonalen Lichtbahnen. |
-| `headphones` | Kopfhörer | Musikalisch, Fundus | Runde Neonringe in Magenta und Cyan. |
-| `equalizer` | Equalizer-Anzeige | Grafisch, optional | Futuristische Lichtanzeige, bevorzugt SVG-Experiment statt zwingendem Render. |
+Smartcard, Kopfhörer und Goggles stammen gestalterisch aus der Besetzung. Synthesizer, Lichtsäule und Stadtpflanzgefäße erweitern die futuristische Musikwelt um musikalische Arbeit, Lichttechnik und lebendige Stadtdekoration.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `neon_synth_wave-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/neon_synth_wave-smartcard-2-2.webp" width="340" alt="Smartcard – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Energetisches Design; 1-2 wirkt im Vergleich schlichter.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-smartcard-direction.txt) · [Bildprompt 2](../prompts/props/neon_synth_wave-smartcard-2.md)
+
+### Goggles – Costume Prop
+
+<img src="../assets/props/neon_synth_wave-goggles-1-1.webp" width="340" alt="Goggles – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Überzeugendste Form; die gewünschte leichte Transparenz der Gläser fehlt.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-goggles-direction.txt) · [Bildprompt 1](../prompts/props/neon_synth_wave-goggles-1.md)
+
+### Kopfhörer – Musical Prop
+
+<img src="../assets/props/neon_synth_wave-headphones-2-2.webp" width="340" alt="Kopfhörer – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Wie bereits beim Kostüm sind die Formen nicht vollständig plausibel. Diese Variante wirkt am wenigsten störend und fast glaubwürdig.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-headphones-direction.txt) · [Bildprompt 2](../prompts/props/neon_synth_wave-headphones-2.md)
+
+### Lichtsäule – Scenic Prop
+
+<img src="../assets/props/neon_synth_wave-light_column-1-1.webp" width="340" alt="Lichtsäule – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Besonders prägnante futuristische Lichtrequisite; regt auch neue musikalische Experimente an.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-light_column-direction.txt) · [Bildprompt 1](../prompts/props/neon_synth_wave-light_column-1.md)
+
+### Performance-Synthesizer – Musical Prop
+
+<img src="../assets/props/neon_synth_wave-performance_synth-2-2.webp" width="340" alt="Performance-Synthesizer – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Als für die Kätzchen benutzbares Instrument vorstellbar.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-performance_synth-direction.txt) · [Bildprompt 2](../prompts/props/neon_synth_wave-performance_synth-2.md)
+
+### Stadtpflanzgefäß – Scenic Prop
+
+<img src="../assets/props/neon_synth_wave-urban_planter-1-2.webp" width="260" alt="Stadtpflanzgefäß – Auswahl 1-2"> <img src="../assets/props/neon_synth_wave-urban_planter-2-2.webp" width="260" alt="Stadtpflanzgefäß – Auswahl 2-2">
+
+**Künstlerische Auswahl: 1-2, 2-2.** 1-2: Pflanze im charakteristischen Gefäß mit Gesicht. 2-2: Zweite ausgewählte Ausführung desselben Motivs.
+
+[Regievorgabe](../prompts/props/neon_synth_wave-urban_planter-direction.txt) · [Bildprompt 1](../prompts/props/neon_synth_wave-urban_planter-1.md) · [Bildprompt 2](../prompts/props/neon_synth_wave-urban_planter-2.md)
+
+Neben elektronischen Geräten und künstlichem Licht gehört auch etwas Lebendiges zur Musikwelt. Die Gesichter auf den Pflanzengefäßen tragen die Katzenisierung in das Mobiliar. Die Lichtsäule regte unmittelbar neue musikalische Experimente an: Auch das Bild kann eine neue Musikidee auslösen. Eine separate Equalizer-Anzeige bleibt als SVG-Experiment offen.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Mitgeführte Gegenstände werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -84,7 +130,7 @@ Breite, dynamisch nach vorn geneigte Schrift mit hochwertigem Neonlicht; AGAIN? 
 | Cover | Künstlerisch ausgewählt (1-2) |
 | Figur | Künstlerisch ausgewählt (2-1); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (1-1); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 7 Assets (6 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (2-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

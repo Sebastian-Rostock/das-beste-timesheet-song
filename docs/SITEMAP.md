@@ -1,6 +1,6 @@
 # Sitemap – Räume des Timesheet-Theaters
 
-*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr; um die Besucherführung ergänzt. Requisitenübersicht nach der Auswahlrunde vom selben Tag ergänzt.*
+*Bestandsaufnahme des Repositorys vom 28. Dezember 2026, 02:00 Uhr; um die Besucherführung ergänzt. Requisitenübersicht nach Abschluss der ersten Fundusrunde am 30. Dezember 2026 fortgeschrieben.*
 
 ## Vorhandene Seiten und Bereiche
 
@@ -10,7 +10,7 @@
 | Musik | [Musikrichtungen](../styles/README.md) | Elf realisierte Genre-Seiten mit 32 Tracks, acht Ideenraum-Seiten, [historischer Prototyp](../styles/prototyp.md) |
 | Preview | [Preview-Motive](../styles/preview.md) | Historische Panorama-Prompts, Bilder |
 | Songtext | [Formatierter Text](../lyrics/lyrics_format.md), [Interpretation](../lyrics/lyrics_meaning.md), [Prompt](../lyrics/lyrics_prompt.md) | Drei Ebenen desselben Textes |
-| Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie; Requisitenübersicht mit sechs ausgewählten Musikwelt-Fundusgruppen |
+| Backstage | [Kostümfundus und Ensemble](../backstage/README.md) | Elf verlinkte Genre-Garderoben mit Casting, Kostümen, Requisiten, Kulissen und Typografie; Requisitenübersicht mit elf Musikwelt-Fundusgruppen (70 Einzelassets) |
 | Theateruniversum | [Werkstätten und Geschichten](../backstage/THEATER_UNIVERSE.md) | Fiktive Welt, Abteilungen und mögliche weitere Räume |
 | CATICONS | [Galerie](../caticons/README.md), [Design Guidelines](../caticons/DESIGN_GUIDELINES.md) | Piktogramme und Gestaltungsregeln |
 | Forschung & Entwicklung | [Dokumentationsübersicht](README.md) | Journal, Corporate Design, Bestandsaufnahme, Bühnenauswahl |
@@ -41,6 +41,10 @@ Die Musikübersicht heißt nun wie die übrigen Bereichseinstiege `README.md`. D
 | Werkstatt und Requisitenfundus | Eigene Werkstatt- bzw. Lagerästhetik, später einzelne erzählerische Objekte | Noch keine neuen Seiten oder Assets beschlossen |
 | Dokumentation, Songtext und Prompts | Ruhiger, lesefreundlicher Hintergrund | Funktion und Lesbarkeit vor Atmosphäre |
 | Interaktive Bühne | Eigenständige musikalische Bühnenbilder | Nicht durch ein zusätzliches Seitenhintergrundbild überlagern |
+
+## Mögliche Backstage-Erlebniswelten
+
+Spätere räumliche Szenen können die vorhandenen Garderoben und Fundusobjekte als gestalterische Referenzen nutzen: gemeinschaftliche Spielecke (Arcade und Konsole), Probenraum, Kantine, Mal- und Bastelbereich, Maske, Kostüm- und Handwerkswerkstätten. Die Künstler können dort zusammen und auch außerhalb ihrer Rollen erlebt werden. Die Auswahl der Räume und ihre Verknüpfung bleiben offen; es handelt sich noch nicht um separate vorhandene Seiten. Für solche zusammenhängenden Szenen sind nicht sämtliche Einrichtungsgegenstände vorab als freigestellte Assets erforderlich. Das [Theateruniversum](../backstage/THEATER_UNIVERSE.md) hält die inhaltlichen Ideen fest.
 
 Zuerst den Backstage-Bereich als möglichen Testfall ansehen. Hintergrundbilder bleiben optional, subtil und dekorativ; Kontrast, mobile Darstellung und Ladezeit später prüfen. Keine Bildgenerierung, CSS-Änderung oder neue Website-Struktur wird mit dieser Bestandsaufnahme vorweggenommen.
 

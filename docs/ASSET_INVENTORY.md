@@ -94,3 +94,26 @@ Das aktualisierte Arbeitsarchiv vom 28. Dezember 2026, 20:40 Uhr, enthält alle 
 Die Varianten sind auf den [Backstage-Seiten](../backstage/README.md) mit ihren Originalnummern oder den älteren kanonischen Dateinamen dokumentiert. Die neuen PNG-Renderings entstanden als freigestellte Assets; die WebP-Konvertierung und Ablage erfolgten laut Projektinhaber lokal. Alle 38 Requisiten-WebP-Dateien konnten vollständig mit Pillow decodiert werden. Sie besitzen einen Alphakanal mit tatsächlich transparenten Pixeln. Alle 38 Bilddateien sind in den Backstage-Genreseiten verlinkt; auch die zugehörigen ausgewählten Bildprompts und Regievorgaben sind im Archiv vorhanden. Die technische Prüfung ersetzt keine künstlerische Abnahme, Prüfung der Instrumentenmechanik oder Live-Prüfung der GitHub-Pages-Darstellung. Das Archiv enthält keine Audiodateien; die historischen Audiodaten bleiben unverändert.
 
 [Zur Dokumentation](README.md)
+
+## Abschluss der ersten Fundusrunde – Archivstand 30. Dezember 2026, 01:17 Uhr
+
+Das aktuelle öffentliche Arbeitsarchiv enthält alle 70 ausgewählten Requisiten-WebP-Dateien der elf realisierten Musikwelten. Die bisherigen 38 Dateien werden durch 32 weitere Einzelassets ergänzt.
+
+| Musikwelt | Requisitentypen | Ausgewählte Einzelassets |
+|---|---:|---:|
+| Retro-Synth-Wave | 1 | 1 |
+| Arabian Trap | 5 | 8 |
+| Cyber-Tribal | 4 | 5 |
+| Cinematic Pop | 6 | 9 |
+| Desert Dream Pop | 5 | 6 |
+| Deutschpop-Rock | 6 | 9 |
+| Deutschpunk | 5 | 5 |
+| Dreamy Electropop | 6 | 6 |
+| Lazrpop | 7 | 7 |
+| Neon-Synth-Wave | 6 | 7 |
+| Symphonic Epic Pop | 6 | 7 |
+| **Summe** | **57** | **70** |
+
+Alle 70 Requisiten-WebP-Dateien wurden mit Pillow vollständig decodiert; alle besitzen einen Alphakanal mit tatsächlich transparenten Pixeln. Die 32 neuen Originalnamen stimmen mit den Auswahlentscheidungen überein. Sämtliche zugehörigen Regievorgaben und ausgewählten Bildpromptfamilien sind vorhanden. In den [Backstage-Galerien](../backstage/README.md) sind die 70 Requisiten samt Produktionsverweisen dokumentiert. Die Zählung bezieht sich auf Typen innerhalb der jeweiligen Musikwelt, nicht auf 57 weltweit einzigartige Designs. Keine erneute Audio-Messung, keine technische Montagefreigabe oder Live-Abnahme in GitHub Pages.
+
+[Zur Dokumentation](README.md)

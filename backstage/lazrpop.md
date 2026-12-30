@@ -43,15 +43,69 @@ Kurze holografische Jacke, schwarzes Oberteil mit pinkem Pixel-Katzenmotiv, weit
 
 [Handbuch für Kostüme](../prompts/costumes/COSTUME_MANUAL.md)
 
-## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenplanung
+## <img src="../caticons/icons/props.svg" width="20" height="20" alt=""> Requisitenabteilung – Der Fundus
 
-| Asset-ID (Vorschlag) | Requisite | Funktion | Regie |
-|---|---|---|---|
-| `smartcard` | Smartcard | Zentral | Cyanfarbenes Katzen-/Hakenmotiv und goldener Chip. |
-| `headphones` | Kopfhörer | Musikalisch, Fundus | Leuchtendes Pfotenmotiv, holografischer Akzent. |
-| `award` | Digitale Auszeichnung | Grafisch, optional | 7,8 mit kleiner Krone und Lorbeer; als eigene Grafik oder SVG erproben. |
+Smartcard, Kopfhörer, Funkmikrofon, Lightstick und Sampler greifen die strahlende elektronische Bühnenwelt auf. Die gepixelte Katze auf Top und Bühnenmonitor regt zudem eine Erweiterung des Backstage-Bereichs um Arcade-Automat und Spielekonsole an.
 
-Nicht jede Requisite muss auf die Bühne. Mitgeführte Objekte werden nicht zusätzlich an derselben Stelle angezeigt. Technische Umsetzung und Ausrichtung werden im Verwendungskontext geprüft. Namensvorschlag für getrennte Requisiten: `lazrpop-<asset-id>.webp`.
+### Smartcard – Hero Prop
+
+<img src="../assets/props/lazrpop-smartcard-1-1.webp" width="340" alt="Smartcard – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Besonders gelungenes, detailliertes Katzenmotiv.
+
+[Regievorgabe](../prompts/props/lazrpop-smartcard-direction.txt) · [Bildprompt 1](../prompts/props/lazrpop-smartcard-1.md)
+
+### Arcade-Automat – Backstage Prop
+
+<img src="../assets/props/lazrpop-arcade-2-2.webp" width="340" alt="Arcade-Automat – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Schlanke futuristische Form, Hexagongitter und perlmuttartige Oberfläche.
+
+[Regievorgabe](../prompts/props/lazrpop-arcade-direction.txt) · [Bildprompt 2](../prompts/props/lazrpop-arcade-2.md)
+
+### Spielekonsole – Backstage Prop
+
+<img src="../assets/props/lazrpop-game_console-1-1.webp" width="340" alt="Spielekonsole – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Bespielt; Dekorationen und plausible Schalter und Anschlüsse.
+
+[Regievorgabe](../prompts/props/lazrpop-game_console-direction.txt) · [Bildprompt 1](../prompts/props/lazrpop-game_console-1.md)
+
+### Kopfhörer – Musical Prop
+
+<img src="../assets/props/lazrpop-headphones-1-2.webp" width="340" alt="Kopfhörer – Auswahl 1-2">
+
+**Künstlerische Auswahl: 1-2.** Stimmige Kopfhörer mit Gebrauchsspuren.
+
+[Regievorgabe](../prompts/props/lazrpop-headphones-direction.txt) · [Bildprompt 1](../prompts/props/lazrpop-headphones-1.md)
+
+### Lightstick – Atmospheric Prop
+
+<img src="../assets/props/lazrpop-lightstick-2-1.webp" width="340" alt="Lightstick – Auswahl 2-1">
+
+**Künstlerische Auswahl: 2-1.** Überzeugendes Objekt und brauchbare Lage.
+
+[Regievorgabe](../prompts/props/lazrpop-lightstick-direction.txt) · [Bildprompt 2](../prompts/props/lazrpop-lightstick-2.md)
+
+### Sampler – Musical Prop
+
+<img src="../assets/props/lazrpop-sampler-2-2.webp" width="340" alt="Sampler – Auswahl 2-2">
+
+**Künstlerische Auswahl: 2-2.** Harmonische Gestaltung.
+
+[Regievorgabe](../prompts/props/lazrpop-sampler-direction.txt) · [Bildprompt 2](../prompts/props/lazrpop-sampler-2.md)
+
+### Funkmikrofon – Musical Prop
+
+<img src="../assets/props/lazrpop-wireless_microphone-1-1.webp" width="340" alt="Funkmikrofon – Auswahl 1-1">
+
+**Künstlerische Auswahl: 1-1.** Liegt überzeugend und lässt sich dadurch an vielen Orten ablegen.
+
+[Regievorgabe](../prompts/props/lazrpop-wireless_microphone-direction.txt) · [Bildprompt 1](../prompts/props/lazrpop-wireless_microphone-1.md)
+
+Der Arcade-Automat steht für persönliche Übung und Einzelspiel, die moderne Konsole für gemeinsames Spielen und den Zusammenhalt der Künstlergruppe. Beides kann in späteren Backstage-Erlebniswelten seinen Platz finden, ohne auf der SVG-Bühne erscheinen zu müssen. Die digitale Auszeichnung aus der früheren Planung bleibt eine offene Grafik- bzw. SVG-Idee.
+
+Nicht jede ausgewählte Requisite muss in die SVG-Bühne wandern. Ein glaubwürdiges Fundusobjekt ist auch ohne unmittelbare Bühnenverwendung wertvoll. Mitgeführte Gegenstände werden nicht zusätzlich an derselben Stelle angezeigt. Technische Eignung, Referenz- und Publikationsfreigabe bleiben getrennt von der künstlerischen Auswahl.
 
 [Requisitenhandbuch](../prompts/props/PROP_MANUAL.md)
 
@@ -84,7 +138,7 @@ Energiegeladene Pop-Schrift mit holografischen Magenta-Cyan-Verläufen; AGAIN? a
 | Cover | Künstlerisch ausgewählt (2-1) |
 | Figur | Künstlerisch ausgewählt (1-2); Bild und Produktionsprompt abgelegt |
 | Kostüm | Künstlerisch ausgewählt (1-2); Fundusbild und Bildprompt abgelegt |
-| Requisiten | Regie und Auswahlvorschläge dokumentiert |
+| Requisiten | 7 Assets (7 Typen) künstlerisch ausgewählt; SVG-Montage offen |
 | Hintergrund | Künstlerisch ausgewählt (1-1); technische Komposition offen |
 | LET'S GO! / AGAIN? | Beide Bildassets und gemeinsamer Bildprompt abgelegt; Montage offen |
 | SVG-Integration | Geplant |

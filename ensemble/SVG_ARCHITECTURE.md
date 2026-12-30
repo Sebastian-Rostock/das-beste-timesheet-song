@@ -138,4 +138,30 @@ Noch nicht implementierte Gestaltungsoptionen aus der Hintergrundauswahl vom 26.
 - Gerichtete, getrennt parametrierbare Aura und Konturbeleuchtung: zwei unabhängige alpha-basierte Effektgruppen mit gerichteten Masken/Verläufen und bei Bedarf leicht versetzten Silhouetten. Stärke, Richtung, Farbe und gegebenenfalls zeitlicher Verlauf können pro Szene eingestellt werden. Die vorhandenen Lichtsäume der Figur sind Ausgangspunkt, nicht pauschal zu verstärken.
 - Vorhandene Architektur und Konfigurationsfelder bleiben unverändert, bis die tatsächlichen Anforderungen in weiteren Kompositionsstudien geprüft sind. Die vorstehenden Punkte sind Designoptionen, keine zugesagten technischen Funktionen.
 
+## 12. Regiepult, gemeinsamer Konfigurationsvertrag und Lichtregie
+
+**Stand 30. Dezember 2026: private Entwicklungsprototypen; gemeinsame Schnittstelle und zusätzliche Regiefunktionen noch offen.**
+
+Ensemble-Prototyp 06 enthält die erste gemeinsame Bühnenprobe aller elf Darsteller mit den ausgewählten Hintergründen und Expressionen. Die Grundbühne bleibt ohne separate Props. Das eigenständige Regiepult 01 bildet dagegen eine Geometriestudie mit JSON-Import und -Export: globale Rahmen-/Figurenhöhen, individueller CENTER-Ausschnitt, Fußlinie, Figurenhöhe, Hintergrunddeckung und Seitenreserve. Die Studie vergleicht CENTER, EVEN und LEFT/RIGHT, zeigt Geometriekonflikte und prüft rechteckige Masken als Näherung. Sie ist nicht die vollständige Engine und prüft noch keine Animationen, tatsächlichen geneigten Masken oder Requisiteneffekte.
+
+### Gemeinsames Datenmodell als nächster Schritt
+
+Das Regiepult soll in Richtung eines Editors für die SVG-Engine weiterentwickelt werden. Ein gemeinsamer deklarativer Konfigurationsvertrag soll kreative Eingabewerte eindeutig beschreiben, sie live in einer Vorschau wirksam werden lassen und als JSON für den Ensemble-Generator oder – bei geeigneter Einbindung – unmittelbar für die SVG-Bühne bereitstellen. Die bisherigen Eingabewerte der Geometriestudie sind ein Ausgangspunkt; ihre Übernahme in die Engine muss erst geprüft werden.
+
+| Regieebene | Mögliche Editor-Funktionen |
+|---|---|
+| Ensemble | Reihenfolge der Musikwelten ändern; weiche Farbübergänge und kontrastreiche dramaturgische Abfolgen vergleichen |
+| Geometrie | Globale und genrespezifische Rahmen, Kamera, Figurenposition, Größe und Bodenanker; Fehler bzw. unzulässige Kombinationen sichtbar machen |
+| Requisiten | Vorhandene Assets auswählen; Position, Größe, Ebenen, ggf. Spiegelung und Sichtbarkeit je Regiezustand erproben |
+| Licht | Oberfläche, Saum, Aura, Lichtausrichtung und Schatten unabhängig abstimmen |
+| Typografie und Bewegung | Vorhandene Expressionen, Positionen, Timing und Gestik im jeweiligen Bühnenzustand prüfen |
+
+Die Oberfläche sollte möglichst dieselbe Kompositionslogik verwenden wie der Export. Abgeleitete Transformationswerte und Effektparameter nicht als zweite, konkurrierende Regiekonfiguration pflegen. Die gemeinsame Konfiguration, Migration der vorhandenen Geometriedaten, Validierung und visuelle Regressionstests sind noch Gegenstand der nächsten Entwicklungsrunde. Keine endgültige Reihenfolge ist festgelegt.
+
+### Licht auf der Oberfläche einer Requisite
+
+Neben der separaten Kontur- und Aura-Regie soll eine 2D-Oberflächenbeleuchtung untersucht werden. Denkbar sind maskierte Farbüberlagerungen oder sanfte gerichtete Verläufe, auf die vorhandene Alphasilhouette begrenzt, sowie Änderungen von Helligkeit und Farbwirkung. Saum, Aura, Eigenlicht, Lichtwurf auf benachbarte Flächen und Kontakt- bzw. Bodenschatten sind davon getrennte Effekte. Die Lichtsäule aus Neon-Synth-Wave ist eine mögliche sichtbare Lichtquelle; neutraler beleuchtete Gitarren und Verstärker aus Deutschpunk bieten Raum für unterschiedlich gefärbtes Bühnenlicht.
+
+Eine SVG-Filterkette kann vorhandene Farben und Helligkeitsverteilungen beeinflussen, aber keine verdeckte 3D-Geometrie rekonstruieren oder eingebrannte Reflexe physikalisch korrekt neu berechnen. Lichtseite, Material, Alpha-Kanten, Farberhalt und Performance müssen an konkreten Assets erprobt werden. Die Masterbilder bleiben unverändert. Kein Asset muss allein aufgrund seiner Auswahl in die SVG-Bühne montiert werden.
+
 [Zur Dokumentation](../docs/README.md) · [Zum Theater](../backstage/README.md)

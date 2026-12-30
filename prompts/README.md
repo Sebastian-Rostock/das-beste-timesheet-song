@@ -51,7 +51,7 @@ Die neun neuen Ganzkörperfiguren und ihre Produktionsprompts sind unter den kan
 
 ## Produktionsrunde – Kostümfundus, Requisiten und Typografie
 
-Alle elf Bühnenbilder sind laut Projektinhaber künstlerisch ausgewählt; die [Auswahlnotizen](../docs/STAGE_SELECTION_20261226.md) dokumentieren die abschließende Runde. Alle elf Hauptkostüme und beide typografischen Expressionen je Genre liegen ebenfalls vor. Die individuellen Hörnotizen stehen auf den Musikseiten. Die weitere Requisitenregie erfolgt pro Genre anhand von Cover, Figur, Bühne, Musikseite, Style-Tags, Hörnotizen und vorhandenem Fundus.
+Alle elf Bühnenbilder sind laut Projektinhaber künstlerisch ausgewählt; die [Auswahlnotizen](../docs/STAGE_SELECTION_20261226.md) dokumentieren die abschließende Runde. Alle elf Hauptkostüme und beide typografischen Expressionen je Genre liegen ebenfalls vor. Die individuellen Hörnotizen stehen auf den Musikseiten. Die erste Requisitenrunde ist inzwischen für alle elf Genres abgeschlossen: 70 ausgewählte Einzelassets samt Regievorgaben und verwendeten Bildprompts. Weitere Requisitenregie erfolgt bei Bedarf anhand von Cover, Figur, Bühne, Musikseite, Style-Tags, Hörnotizen und vorhandenem Fundus.
 
 1. Vorhandene Requisiten und Regievorschläge prüfen; Wiederverwendung oder gezielte Neuproduktion entscheiden.
 2. Pro ausgewähltem Gegenstand die Regievorgabe als `...-direction.txt` vorbereiten, ihren Inhalt an die Generator-Chatnachricht anhängen und den erzeugten englischsprachigen Bildprompt als `<genre-id>-<asset-id>.md` nach [Prop Manual](props/PROP_MANUAL.md) ablegen. Die Backstage-Seite entsprechend fortschreiben.
